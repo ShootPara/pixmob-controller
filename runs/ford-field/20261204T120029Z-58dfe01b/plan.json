@@ -1,0 +1,66 @@
+{
+  "unit": "FF-GROUP",
+  "experiment": "first-light",
+  "created_utc": "2026-12-04T12:00:29.062499+00:00",
+  "seed": 93235302296811532048856803708387000700,
+  "cohort": "as-found, time since battery insertion unknown",
+  "pre_s": 2,
+  "post_s": 5,
+  "trials": [
+    {
+      "sham": false,
+      "requested_hz": 915327000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915327000.sub",
+      "sha256": "43d7ee35a71fd4084af48e9b75967478505a888a63fb1ec83e196fbf17c46985",
+      "id": "b8ad6a5a686d"
+    },
+    {
+      "sham": true,
+      "requested_hz": 915327000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915327000.sub",
+      "sha256": "43d7ee35a71fd4084af48e9b75967478505a888a63fb1ec83e196fbf17c46985",
+      "id": "c1f66c389ef6"
+    },
+    {
+      "sham": false,
+      "requested_hz": 915327000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915327000.sub",
+      "sha256": "43d7ee35a71fd4084af48e9b75967478505a888a63fb1ec83e196fbf17c46985",
+      "id": "20c18cde54b2"
+    },
+    {
+      "sham": true,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "3cb569f0263c"
+    },
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "2e279efb6453"
+    },
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "60c1d10f9714"
+    }
+  ],
+  "geometry": "owner's foil-lid shoebox; Flipper outside; relative distances unmeasured"
+}

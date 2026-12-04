@@ -1,0 +1,41 @@
+{
+  "geometry": "Current two-band box",
+  "optical_trace": "optical.csv",
+  "actions": "actions.json",
+  "fixture": {
+    "sha256": "7a59bcd08aa0b14d41504f87f960eca2c025607a5227a9fda9a2159d6ece5108",
+    "duration_s": 60.0,
+    "frequency_hz": 915000000,
+    "size": 70845
+  },
+  "half_to_full_red_clear_ratio": 0.499,
+  "fade_out_first_last_clear": [
+    1006,
+    3
+  ],
+  "fade_in_first_last_clear": [
+    3,
+    1004
+  ],
+  "strobe_observed_rises": 4,
+  "strobe_observed_falls": 5,
+  "final_clear_after_interrupt": [
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "demo_observed_dominant_channels": [
+    "blue",
+    "green",
+    "red"
+  ],
+  "demo_final_clear": [
+    3,
+    3,
+    3,
+    3,
+    3
+  ]
+}

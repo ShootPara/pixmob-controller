@@ -1,0 +1,12 @@
+{"utc": "2026-12-04T12:46:36.795472+00:00", "host_ns": 864365265000000, "event": "reset_to_dark", "trial": "1b11b9bc1c16"}
+{"utc": "2026-12-04T12:46:38.708300+00:00", "host_ns": 864367171000000, "event": "armed", "trial": "1b11b9bc1c16"}
+{"utc": "2026-12-04T12:46:41.226533+00:00", "host_ns": 864369687000000, "event": "dispatch", "trial": "1b11b9bc1c16"}
+{"utc": "2026-12-04T12:46:47.833097+00:00", "host_ns": 864376296000000, "event": "committed", "trial": "1b11b9bc1c16"}
+{"utc": "2026-12-04T12:46:47.853341+00:00", "host_ns": 864376312000000, "event": "reset_to_dark", "trial": "ca4c67d0abd0"}
+{"utc": "2026-12-04T12:46:49.766502+00:00", "host_ns": 864378234000000, "event": "armed", "trial": "ca4c67d0abd0"}
+{"utc": "2026-12-04T12:46:52.291071+00:00", "host_ns": 864380750000000, "event": "dispatch", "trial": "ca4c67d0abd0"}
+{"utc": "2026-12-04T12:46:58.890555+00:00", "host_ns": 864387359000000, "event": "committed", "trial": "ca4c67d0abd0"}
+{"utc": "2026-12-04T12:46:58.912757+00:00", "host_ns": 864387375000000, "event": "reset_to_dark", "trial": "e26f1dd1de55"}
+{"utc": "2026-12-04T12:47:00.826303+00:00", "host_ns": 864389281000000, "event": "armed", "trial": "e26f1dd1de55"}
+{"utc": "2026-12-04T12:47:03.335637+00:00", "host_ns": 864391796000000, "event": "sham", "trial": "e26f1dd1de55"}
+{"utc": "2026-12-04T12:47:09.358289+00:00", "host_ns": 864397828000000, "event": "committed", "trial": "e26f1dd1de55"}

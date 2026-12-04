@@ -1,0 +1,21 @@
+{
+  "stage": "blind",
+  "name": "yellow",
+  "dispatch_ns": 864953234000000,
+  "corrected": [
+    690.0,
+    366.0,
+    267.0
+  ],
+  "n": 30,
+  "clear_max": 1201,
+  "clear_min": 1196,
+  "coefficients": [
+    0.9602290886528476,
+    0.971292150885883,
+    0.0017490971478304035
+  ],
+  "relative_residual": 1.3772939818960983e-16,
+  "intended_ratio": 0.9886099540463236,
+  "passed": true
+}

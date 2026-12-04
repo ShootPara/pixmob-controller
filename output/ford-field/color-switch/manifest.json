@@ -1,0 +1,342 @@
+[
+  {
+    "sha256": "6499670cb3bf1449013f331fb74c1bc871fad08c88d8c55f83d937fa4c8ed738",
+    "duration_s": 2.8499,
+    "frequency_hz": 915000000,
+    "size": 2397,
+    "name": "alternate-400ms",
+    "path": "output/ford-field/color-switch/alternate-400ms-915000000.sub",
+    "duration_us": 2849900,
+    "spacing_us": 400000,
+    "frame_starts_us": [
+      0,
+      400000,
+      800000,
+      1200000,
+      1600000,
+      2000000,
+      2400000,
+      2800000
+    ],
+    "frames": 8,
+    "colors": [
+      "red",
+      "blue",
+      "red",
+      "blue",
+      "red",
+      "blue",
+      "red",
+      "blue"
+    ],
+    "body_hex": [
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00"
+    ],
+    "encoded_symbols_hex": [
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24"
+    ],
+    "cell_us": 510,
+    "final_guard_us": 4000,
+    "max_abs_pulse_us": 355120,
+    "source_fixtures": {
+      "red": {
+        "path": "output/ford-field/vectors/red-quick-915000000.sub",
+        "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "body_hex": "11 00 3f 00 00 07 00",
+        "symbols_hex": "51 4d 84 a6 84 84 24 84 4c"
+      },
+      "blue": {
+        "path": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+        "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+        "body_hex": "11 00 00 3f 00 07 00",
+        "symbols_hex": "51 4d 84 84 a6 84 24 84 24"
+      }
+    }
+  },
+  {
+    "sha256": "e40d5d3b8588f16f85f16442835f56177774ff5b9e97a914061ca384bc8d231f",
+    "duration_s": 1.4499,
+    "frequency_hz": 915000000,
+    "size": 2397,
+    "name": "alternate-200ms",
+    "path": "output/ford-field/color-switch/alternate-200ms-915000000.sub",
+    "duration_us": 1449900,
+    "spacing_us": 200000,
+    "frame_starts_us": [
+      0,
+      200000,
+      400000,
+      600000,
+      800000,
+      1000000,
+      1200000,
+      1400000
+    ],
+    "frames": 8,
+    "colors": [
+      "red",
+      "blue",
+      "red",
+      "blue",
+      "red",
+      "blue",
+      "red",
+      "blue"
+    ],
+    "body_hex": [
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00"
+    ],
+    "encoded_symbols_hex": [
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24"
+    ],
+    "cell_us": 510,
+    "final_guard_us": 4000,
+    "max_abs_pulse_us": 155120,
+    "source_fixtures": {
+      "red": {
+        "path": "output/ford-field/vectors/red-quick-915000000.sub",
+        "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "body_hex": "11 00 3f 00 00 07 00",
+        "symbols_hex": "51 4d 84 a6 84 84 24 84 4c"
+      },
+      "blue": {
+        "path": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+        "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+        "body_hex": "11 00 00 3f 00 07 00",
+        "symbols_hex": "51 4d 84 84 a6 84 24 84 24"
+      }
+    }
+  },
+  {
+    "sha256": "ae10ead4c24899233c2909683e29664278ee7685f9c2bc57e1f68005337e4780",
+    "duration_s": 0.7499,
+    "frequency_hz": 915000000,
+    "size": 2390,
+    "name": "alternate-100ms",
+    "path": "output/ford-field/color-switch/alternate-100ms-915000000.sub",
+    "duration_us": 749900,
+    "spacing_us": 100000,
+    "frame_starts_us": [
+      0,
+      100000,
+      200000,
+      300000,
+      400000,
+      500000,
+      600000,
+      700000
+    ],
+    "frames": 8,
+    "colors": [
+      "red",
+      "blue",
+      "red",
+      "blue",
+      "red",
+      "blue",
+      "red",
+      "blue"
+    ],
+    "body_hex": [
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00"
+    ],
+    "encoded_symbols_hex": [
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24"
+    ],
+    "cell_us": 510,
+    "final_guard_us": 4000,
+    "max_abs_pulse_us": 55120,
+    "source_fixtures": {
+      "red": {
+        "path": "output/ford-field/vectors/red-quick-915000000.sub",
+        "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "body_hex": "11 00 3f 00 00 07 00",
+        "symbols_hex": "51 4d 84 a6 84 84 24 84 4c"
+      },
+      "blue": {
+        "path": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+        "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+        "body_hex": "11 00 00 3f 00 07 00",
+        "symbols_hex": "51 4d 84 84 a6 84 24 84 24"
+      }
+    }
+  },
+  {
+    "sha256": "63311b17ca513e0c7d33cc38a8bd8e6b31df755c8cd6e628bd0bd19c62b2c41b",
+    "duration_s": 0.5749,
+    "frequency_hz": 915000000,
+    "size": 2390,
+    "name": "alternate-75ms",
+    "path": "output/ford-field/color-switch/alternate-75ms-915000000.sub",
+    "duration_us": 574900,
+    "spacing_us": 75000,
+    "frame_starts_us": [
+      0,
+      75000,
+      150000,
+      225000,
+      300000,
+      375000,
+      450000,
+      525000
+    ],
+    "frames": 8,
+    "colors": [
+      "red",
+      "blue",
+      "red",
+      "blue",
+      "red",
+      "blue",
+      "red",
+      "blue"
+    ],
+    "body_hex": [
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00"
+    ],
+    "encoded_symbols_hex": [
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24"
+    ],
+    "cell_us": 510,
+    "final_guard_us": 4000,
+    "max_abs_pulse_us": 30120,
+    "source_fixtures": {
+      "red": {
+        "path": "output/ford-field/vectors/red-quick-915000000.sub",
+        "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "body_hex": "11 00 3f 00 00 07 00",
+        "symbols_hex": "51 4d 84 a6 84 84 24 84 4c"
+      },
+      "blue": {
+        "path": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+        "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+        "body_hex": "11 00 00 3f 00 07 00",
+        "symbols_hex": "51 4d 84 84 a6 84 24 84 24"
+      }
+    }
+  },
+  {
+    "sha256": "174ec0ecc9697e53f71fbfee3e3c45cee78649c172b29dc7b169256958daa017",
+    "duration_s": 0.3999,
+    "frequency_hz": 915000000,
+    "size": 2383,
+    "name": "alternate-50ms",
+    "path": "output/ford-field/color-switch/alternate-50ms-915000000.sub",
+    "duration_us": 399900,
+    "spacing_us": 50000,
+    "frame_starts_us": [
+      0,
+      50000,
+      100000,
+      150000,
+      200000,
+      250000,
+      300000,
+      350000
+    ],
+    "frames": 8,
+    "colors": [
+      "red",
+      "blue",
+      "red",
+      "blue",
+      "red",
+      "blue",
+      "red",
+      "blue"
+    ],
+    "body_hex": [
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00",
+      "11 00 3f 00 00 07 00",
+      "11 00 00 3f 00 07 00"
+    ],
+    "encoded_symbols_hex": [
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24",
+      "51 4d 84 a6 84 84 24 84 4c",
+      "51 4d 84 84 a6 84 24 84 24"
+    ],
+    "cell_us": 510,
+    "final_guard_us": 4000,
+    "max_abs_pulse_us": 5120,
+    "source_fixtures": {
+      "red": {
+        "path": "output/ford-field/vectors/red-quick-915000000.sub",
+        "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "body_hex": "11 00 3f 00 00 07 00",
+        "symbols_hex": "51 4d 84 a6 84 84 24 84 4c"
+      },
+      "blue": {
+        "path": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+        "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+        "body_hex": "11 00 00 3f 00 07 00",
+        "symbols_hex": "51 4d 84 84 a6 84 24 84 24"
+      }
+    }
+  }
+]

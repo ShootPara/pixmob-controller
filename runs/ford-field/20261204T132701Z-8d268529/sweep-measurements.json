@@ -1,0 +1,1979 @@
+{
+  "schema_version": 1,
+  "session": "20261204T132701Z-8d268529",
+  "unit": "FF01",
+  "experiment": "frame-count",
+  "plan_sha256": "e968873243aadf7327bbb6017bd0f9c0f1cfcb6e595a00a59e63861f3f9d3d97",
+  "calibration_sha256": "8c6124d60da0ee604e59c23a70fc7bb59af709fb96a033d406de67e400f34354",
+  "arms": [
+    {
+      "recipe": {
+        "sha256": "a315b1836a744c02b80b8a1b292021e8b4642c38e07152c20ec97470523e0dde",
+        "duration_s": 0.050086,
+        "frequency_hz": 915000000,
+        "size": 401,
+        "name": "red-hold-short-1f",
+        "path": "output/ford-field/sweep/red-hold-short-1f-915000000.sub",
+        "body_hex": "00 00 2f 00 00 14 00",
+        "encoded_symbols_hex": "2d 84 84 b5 84 84 2d 84 24",
+        "frames": 1,
+        "cell_us": 512,
+        "duration_us": 50086,
+        "pulse_count": 56,
+        "template": "output/ford-field/vectors/detroit-white-915000000.sub",
+        "template_sha256": "9839fc93f077d08ad4094f255f6e2af25dab746db3dab7d83567ffa46950a1f8",
+        "frame_starts_us": [
+          0
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 0,
+        "red": 47,
+        "attack": 0,
+        "random": 0,
+        "release": 2,
+        "hold": 4,
+        "crc12": 468,
+        "guard_us": 4006,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 1,
+      "dark_sham_count": 1,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 100,
+          "repeats": [
+            {
+              "id": "13bc90c9f3cc",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            },
+            {
+              "id": "76173a1d8f86",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "measured": 2
+          },
+          "typical_ms": 500.0,
+          "rounding_step_ms": 50.0,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "13bc90c9f3cc",
+              "status": "measured",
+              "duration_bracket_ms": [
+                400,
+                500
+              ]
+            },
+            {
+              "id": "76173a1d8f86",
+              "status": "measured",
+              "duration_bracket_ms": [
+                450,
+                550
+              ]
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 100,
+          "repeats": [
+            {
+              "id": "13bc90c9f3cc",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            },
+            {
+              "id": "76173a1d8f86",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "13bc90c9f3cc",
+        "76173a1d8f86"
+      ],
+      "sham_trials": [
+        "0aff7062f425"
+      ],
+      "frame_responses": [
+        {
+          "id": "13bc90c9f3cc",
+          "red_bout_count": 1,
+          "dark_separations": 0,
+          "dip_recovery_count": 0,
+          "optical_envelope_bracket_s": [
+            0.55,
+            0.65
+          ]
+        },
+        {
+          "id": "76173a1d8f86",
+          "red_bout_count": 1,
+          "dark_separations": 0,
+          "dip_recovery_count": 0,
+          "optical_envelope_bracket_s": [
+            0.55,
+            0.65
+          ]
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "sha256": "cfe8b73bc762e86864e9c4479b809c153f37d438df991c246211d50f57df982b",
+        "duration_s": 0.250398,
+        "frequency_hz": 915000000,
+        "size": 1499,
+        "name": "red-hold-short-5f",
+        "path": "output/ford-field/sweep/red-hold-short-5f-915000000.sub",
+        "body_hex": "00 00 2f 00 00 14 00",
+        "encoded_symbols_hex": "2d 84 84 b5 84 84 2d 84 24",
+        "frames": 5,
+        "cell_us": 512,
+        "duration_us": 250398,
+        "pulse_count": 280,
+        "template": "output/ford-field/vectors/detroit-white-915000000.sub",
+        "template_sha256": "9839fc93f077d08ad4094f255f6e2af25dab746db3dab7d83567ffa46950a1f8",
+        "frame_starts_us": [
+          0,
+          50082,
+          100162,
+          150248,
+          200312
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 0,
+        "red": 47,
+        "attack": 0,
+        "random": 0,
+        "release": 2,
+        "hold": 4,
+        "crc12": 468,
+        "guard_us": 4006,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 1,
+      "dark_sham_count": 1,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 50,
+          "repeats": [
+            {
+              "id": "36aa11f30ac4",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            },
+            {
+              "id": "4d1d966ecf79",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "measured": 2
+          },
+          "typical_ms": 500.0,
+          "rounding_step_ms": 50.0,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "36aa11f30ac4",
+              "status": "measured",
+              "duration_bracket_ms": [
+                450,
+                550
+              ]
+            },
+            {
+              "id": "4d1d966ecf79",
+              "status": "measured",
+              "duration_bracket_ms": [
+                450,
+                550
+              ]
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 100,
+          "repeats": [
+            {
+              "id": "36aa11f30ac4",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            },
+            {
+              "id": "4d1d966ecf79",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "36aa11f30ac4",
+        "4d1d966ecf79"
+      ],
+      "sham_trials": [
+        "d8a210c4224b"
+      ],
+      "frame_responses": [
+        {
+          "id": "36aa11f30ac4",
+          "red_bout_count": 1,
+          "dark_separations": 0,
+          "dip_recovery_count": 0,
+          "optical_envelope_bracket_s": [
+            0.5,
+            0.6
+          ]
+        },
+        {
+          "id": "4d1d966ecf79",
+          "red_bout_count": 1,
+          "dark_separations": 0,
+          "dip_recovery_count": 0,
+          "optical_envelope_bracket_s": [
+            0.5,
+            0.6
+          ]
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa",
+        "duration_s": 1.001674,
+        "frequency_hz": 915000000,
+        "size": 5609,
+        "name": "red-hold-short",
+        "path": "output/ford-field/effects/red-hold-short-915000000.sub",
+        "body_hex": "00 00 2f 00 00 14 00",
+        "encoded_symbols_hex": "2d 84 84 b5 84 84 2d 84 24",
+        "frames": 20,
+        "cell_us": 512,
+        "duration_us": 1001674,
+        "pulse_count": 1120,
+        "template": "output/ford-field/vectors/detroit-white-915000000.sub",
+        "template_sha256": "9839fc93f077d08ad4094f255f6e2af25dab746db3dab7d83567ffa46950a1f8",
+        "frame_starts_us": [
+          0,
+          50082,
+          100162,
+          150248,
+          200312,
+          250412,
+          300480,
+          350568,
+          400662,
+          450746,
+          500850,
+          550934,
+          600998,
+          651084,
+          701176,
+          751266,
+          801338,
+          851462,
+          901522,
+          951588
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 0,
+        "red": 47,
+        "attack": 0,
+        "random": 0,
+        "release": 2,
+        "hold": 4,
+        "crc12": 468,
+        "guard_us": 4006,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 1,
+      "dark_sham_count": 1,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 100,
+          "repeats": [
+            {
+              "id": "f87b30d28414",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            },
+            {
+              "id": "821280b1a26b",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "ambiguous": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "f87b30d28414",
+              "status": "ambiguous",
+              "duration_bracket_ms": null,
+              "reason": "Red fell below 90% and recovered during the same bout"
+            },
+            {
+              "id": "821280b1a26b",
+              "status": "ambiguous",
+              "duration_bracket_ms": null,
+              "reason": "Red fell below 90% and recovered during the same bout"
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "measured": 1,
+            "sample_limited": 1
+          },
+          "typical_ms": 100,
+          "rounding_step_ms": 50,
+          "sample_limited_max_upper_ms": 100,
+          "repeats": [
+            {
+              "id": "f87b30d28414",
+              "status": "measured",
+              "duration_bracket_ms": [
+                50,
+                150
+              ]
+            },
+            {
+              "id": "821280b1a26b",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "f87b30d28414",
+        "821280b1a26b"
+      ],
+      "sham_trials": [
+        "a1b1e8b87b51"
+      ],
+      "frame_responses": [
+        {
+          "id": "f87b30d28414",
+          "red_bout_count": 1,
+          "dark_separations": 0,
+          "dip_recovery_count": 1,
+          "optical_envelope_bracket_s": [
+            1.151,
+            1.251
+          ]
+        },
+        {
+          "id": "821280b1a26b",
+          "red_bout_count": 1,
+          "dark_separations": 0,
+          "dip_recovery_count": 1,
+          "optical_envelope_bracket_s": [
+            1.151,
+            1.251
+          ]
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "sha256": "d7ae6762424b620410a4ccf0c3dd6e43120064d05c2fc938ba82b76d6a13e84b",
+        "duration_s": 0.050086,
+        "frequency_hz": 915000000,
+        "size": 410,
+        "name": "red-hold-long-1f",
+        "path": "output/ford-field/sweep/red-hold-long-1f-915000000.sub",
+        "body_hex": "00 00 2f 00 00 15 00",
+        "encoded_symbols_hex": "22 84 84 b5 84 84 29 84 8d",
+        "frames": 1,
+        "cell_us": 512,
+        "duration_us": 50086,
+        "pulse_count": 58,
+        "template": "output/ford-field/vectors/detroit-white-915000000.sub",
+        "template_sha256": "9839fc93f077d08ad4094f255f6e2af25dab746db3dab7d83567ffa46950a1f8",
+        "frame_starts_us": [
+          0
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 0,
+        "red": 47,
+        "attack": 0,
+        "random": 0,
+        "release": 2,
+        "hold": 5,
+        "crc12": 2122,
+        "guard_us": 4006,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 1,
+      "dark_sham_count": 1,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 50,
+          "repeats": [
+            {
+              "id": "47d575752dfd",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            },
+            {
+              "id": "579e7f92c06c",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "measured": 2
+          },
+          "typical_ms": 1000.0,
+          "rounding_step_ms": 50.0,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "47d575752dfd",
+              "status": "measured",
+              "duration_bracket_ms": [
+                901,
+                1001
+              ]
+            },
+            {
+              "id": "579e7f92c06c",
+              "status": "measured",
+              "duration_bracket_ms": [
+                951,
+                1051
+              ]
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 100,
+          "repeats": [
+            {
+              "id": "47d575752dfd",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            },
+            {
+              "id": "579e7f92c06c",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "47d575752dfd",
+        "579e7f92c06c"
+      ],
+      "sham_trials": [
+        "0aff7062f425"
+      ],
+      "frame_responses": [
+        {
+          "id": "47d575752dfd",
+          "red_bout_count": 1,
+          "dark_separations": 0,
+          "dip_recovery_count": 0,
+          "optical_envelope_bracket_s": [
+            1.001,
+            1.101
+          ]
+        },
+        {
+          "id": "579e7f92c06c",
+          "red_bout_count": 1,
+          "dark_separations": 0,
+          "dip_recovery_count": 0,
+          "optical_envelope_bracket_s": [
+            1.001,
+            1.101
+          ]
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "sha256": "1688cadff0efbdbdd5b3f73aab04d1172116cc14adff9b100183a0cf33502f05",
+        "duration_s": 0.250398,
+        "frequency_hz": 915000000,
+        "size": 1544,
+        "name": "red-hold-long-5f",
+        "path": "output/ford-field/sweep/red-hold-long-5f-915000000.sub",
+        "body_hex": "00 00 2f 00 00 15 00",
+        "encoded_symbols_hex": "22 84 84 b5 84 84 29 84 8d",
+        "frames": 5,
+        "cell_us": 512,
+        "duration_us": 250398,
+        "pulse_count": 290,
+        "template": "output/ford-field/vectors/detroit-white-915000000.sub",
+        "template_sha256": "9839fc93f077d08ad4094f255f6e2af25dab746db3dab7d83567ffa46950a1f8",
+        "frame_starts_us": [
+          0,
+          50082,
+          100162,
+          150248,
+          200312
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 0,
+        "red": 47,
+        "attack": 0,
+        "random": 0,
+        "release": 2,
+        "hold": 5,
+        "crc12": 2122,
+        "guard_us": 4006,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 1,
+      "dark_sham_count": 1,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 50,
+          "repeats": [
+            {
+              "id": "373f8cccfdd0",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            },
+            {
+              "id": "98ee5c08ad0d",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "measured": 2
+          },
+          "typical_ms": 1000.0,
+          "rounding_step_ms": 50.0,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "373f8cccfdd0",
+              "status": "measured",
+              "duration_bracket_ms": [
+                900,
+                1000
+              ]
+            },
+            {
+              "id": "98ee5c08ad0d",
+              "status": "measured",
+              "duration_bracket_ms": [
+                950,
+                1050
+              ]
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "measured": 1,
+            "sample_limited": 1
+          },
+          "typical_ms": 100.0,
+          "rounding_step_ms": 50.0,
+          "sample_limited_max_upper_ms": 100,
+          "repeats": [
+            {
+              "id": "373f8cccfdd0",
+              "status": "measured",
+              "duration_bracket_ms": [
+                50,
+                150
+              ]
+            },
+            {
+              "id": "98ee5c08ad0d",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "373f8cccfdd0",
+        "98ee5c08ad0d"
+      ],
+      "sham_trials": [
+        "d8a210c4224b"
+      ],
+      "frame_responses": [
+        {
+          "id": "373f8cccfdd0",
+          "red_bout_count": 1,
+          "dark_separations": 0,
+          "dip_recovery_count": 0,
+          "optical_envelope_bracket_s": [
+            1.0,
+            1.1
+          ]
+        },
+        {
+          "id": "98ee5c08ad0d",
+          "red_bout_count": 1,
+          "dark_separations": 0,
+          "dip_recovery_count": 0,
+          "optical_envelope_bracket_s": [
+            1.05,
+            1.15
+          ]
+        }
+      ]
+    },
+    {
+      "recipe": {
+        "sha256": "a8dbd8d4c0f3f6b2fadc1bac13c3a431e3bb007dfcacfaed50c61fc7a8a0610b",
+        "duration_s": 1.001674,
+        "frequency_hz": 915000000,
+        "size": 5789,
+        "name": "red-hold-long",
+        "path": "output/ford-field/effects/red-hold-long-915000000.sub",
+        "body_hex": "00 00 2f 00 00 15 00",
+        "encoded_symbols_hex": "22 84 84 b5 84 84 29 84 8d",
+        "frames": 20,
+        "cell_us": 512,
+        "duration_us": 1001674,
+        "pulse_count": 1160,
+        "template": "output/ford-field/vectors/detroit-white-915000000.sub",
+        "template_sha256": "9839fc93f077d08ad4094f255f6e2af25dab746db3dab7d83567ffa46950a1f8",
+        "frame_starts_us": [
+          0,
+          50082,
+          100162,
+          150248,
+          200312,
+          250412,
+          300480,
+          350568,
+          400662,
+          450746,
+          500850,
+          550934,
+          600998,
+          651084,
+          701176,
+          751266,
+          801338,
+          851462,
+          901522,
+          951588
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 0,
+        "red": 47,
+        "attack": 0,
+        "random": 0,
+        "release": 2,
+        "hold": 5,
+        "crc12": 2122,
+        "guard_us": 4006,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 1,
+      "dark_sham_count": 1,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 50,
+          "repeats": [
+            {
+              "id": "d7a2fa76ae14",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            },
+            {
+              "id": "f249910d785d",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "measured": 2
+          },
+          "typical_ms": 1000.0,
+          "rounding_step_ms": 50.0,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "d7a2fa76ae14",
+              "status": "measured",
+              "duration_bracket_ms": [
+                951,
+                1051
+              ]
+            },
+            {
+              "id": "f249910d785d",
+              "status": "measured",
+              "duration_bracket_ms": [
+                950,
+                1050
+              ]
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 100,
+          "repeats": [
+            {
+              "id": "d7a2fa76ae14",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            },
+            {
+              "id": "f249910d785d",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "d7a2fa76ae14",
+        "f249910d785d"
+      ],
+      "sham_trials": [
+        "a1b1e8b87b51"
+      ],
+      "frame_responses": [
+        {
+          "id": "d7a2fa76ae14",
+          "red_bout_count": 1,
+          "dark_separations": 0,
+          "dip_recovery_count": 0,
+          "optical_envelope_bracket_s": [
+            1.051,
+            1.151
+          ]
+        },
+        {
+          "id": "f249910d785d",
+          "red_bout_count": 1,
+          "dark_separations": 0,
+          "dip_recovery_count": 0,
+          "optical_envelope_bracket_s": [
+            1.0,
+            1.1
+          ]
+        }
+      ]
+    }
+  ],
+  "trials": [
+    {
+      "id": "0aff7062f425",
+      "cue": "red-hold-short-1f",
+      "sham": true,
+      "requested_hz": 915000000,
+      "duration_s": 0.050086,
+      "sha256": "a315b1836a744c02b80b8a1b292021e8b4642c38e07152c20ec97470523e0dde",
+      "valid": true,
+      "classification": "dark",
+      "phases": {
+        "rise": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        },
+        "near_peak_dwell": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        },
+        "decay": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        }
+      },
+      "evidence": {
+        "timing": "0aff7062f425/timing.json",
+        "optical": "0aff7062f425/optical.csv",
+        "off_playback": "0aff7062f425/off-playback.json"
+      },
+      "response": "dark",
+      "hit": false,
+      "peak_red_above_dark": 0.0,
+      "red_bout_count": 0,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [],
+      "board_interval_median_ms": 50,
+      "optical_sha256": "2b5b91928a4078045a2042abefb4e1be3cc9f593ab9787482004f9470f416bf4",
+      "optical_envelope_bracket_s": null
+    },
+    {
+      "id": "36aa11f30ac4",
+      "cue": "red-hold-short-5f",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 0.250398,
+      "sha256": "cfe8b73bc762e86864e9c4479b809c153f37d438df991c246211d50f57df982b",
+      "valid": true,
+      "classification": "resolved",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "measured",
+          "duration_bracket_ms": [
+            450,
+            550
+          ]
+        },
+        "decay": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        }
+      },
+      "evidence": {
+        "timing": "36aa11f30ac4/timing.json",
+        "optical": "36aa11f30ac4/optical.csv",
+        "playback": "36aa11f30ac4/playback.json",
+        "off_playback": "36aa11f30ac4/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 141.0,
+      "red_bout_count": 1,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [
+        {
+          "first": {
+            "seq": 294,
+            "tick_ms": 14757,
+            "red_above_dark": 141.0
+          },
+          "last": {
+            "seq": 304,
+            "tick_ms": 15257,
+            "red_above_dark": 28.0
+          },
+          "samples": 11
+        }
+      ],
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "dc14b35c116d0359ff177abecdf48574e92b3ad887697e32304628070a767c0f",
+      "optical_envelope_bracket_s": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "id": "f87b30d28414",
+      "cue": "red-hold-short",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.001674,
+      "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa",
+      "valid": true,
+      "classification": "ambiguous",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "ambiguous",
+          "duration_bracket_ms": null,
+          "reason": "Red fell below 90% and recovered during the same bout"
+        },
+        "decay": {
+          "status": "measured",
+          "duration_bracket_ms": [
+            50,
+            150
+          ]
+        }
+      },
+      "evidence": {
+        "timing": "f87b30d28414/timing.json",
+        "optical": "f87b30d28414/optical.csv",
+        "playback": "f87b30d28414/playback.json",
+        "off_playback": "f87b30d28414/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 141.0,
+      "red_bout_count": 1,
+      "dark_separations": 0,
+      "dip_recovery_count": 1,
+      "dip_recoveries": [
+        {
+          "left": {
+            "seq": 453,
+            "tick_ms": 22710,
+            "red_above_dark": 141.0
+          },
+          "trough": {
+            "seq": 462,
+            "tick_ms": 23160,
+            "red_above_dark": 16.0
+          },
+          "recovery": {
+            "seq": 463,
+            "tick_ms": 23211,
+            "red_above_dark": 77.0
+          },
+          "drop_fraction_of_lower_flank": 0.7922077922077922
+        }
+      ],
+      "red_bouts": [
+        {
+          "first": {
+            "seq": 451,
+            "tick_ms": 22610,
+            "red_above_dark": 120.0
+          },
+          "last": {
+            "seq": 474,
+            "tick_ms": 23761,
+            "red_above_dark": 16.0
+          },
+          "samples": 24
+        }
+      ],
+      "board_interval_median_ms": 50,
+      "optical_sha256": "06b91aec48ae4a14839c91028e22333b162b51d17e1b2108ba08782296245ebf",
+      "optical_envelope_bracket_s": [
+        1.151,
+        1.251
+      ]
+    },
+    {
+      "id": "13bc90c9f3cc",
+      "cue": "red-hold-short-1f",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 0.050086,
+      "sha256": "a315b1836a744c02b80b8a1b292021e8b4642c38e07152c20ec97470523e0dde",
+      "valid": true,
+      "classification": "resolved",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "measured",
+          "duration_bracket_ms": [
+            400,
+            500
+          ]
+        },
+        "decay": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        }
+      },
+      "evidence": {
+        "timing": "13bc90c9f3cc/timing.json",
+        "optical": "13bc90c9f3cc/optical.csv",
+        "playback": "13bc90c9f3cc/playback.json",
+        "off_playback": "13bc90c9f3cc/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 141.0,
+      "red_bout_count": 1,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [
+        {
+          "first": {
+            "seq": 623,
+            "tick_ms": 31214,
+            "red_above_dark": 102.0
+          },
+          "last": {
+            "seq": 634,
+            "tick_ms": 31764,
+            "red_above_dark": 7.0
+          },
+          "samples": 12
+        }
+      ],
+      "board_interval_median_ms": 50,
+      "optical_sha256": "3119f3ce916858b058fc49d870b0908ae2fd251fa4aaf4901f561d009cfd2cde",
+      "optical_envelope_bracket_s": [
+        0.55,
+        0.65
+      ]
+    },
+    {
+      "id": "373f8cccfdd0",
+      "cue": "red-hold-long-5f",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 0.250398,
+      "sha256": "1688cadff0efbdbdd5b3f73aab04d1172116cc14adff9b100183a0cf33502f05",
+      "valid": true,
+      "classification": "resolved",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "measured",
+          "duration_bracket_ms": [
+            900,
+            1000
+          ]
+        },
+        "decay": {
+          "status": "measured",
+          "duration_bracket_ms": [
+            50,
+            150
+          ]
+        }
+      },
+      "evidence": {
+        "timing": "373f8cccfdd0/timing.json",
+        "optical": "373f8cccfdd0/optical.csv",
+        "playback": "373f8cccfdd0/playback.json",
+        "off_playback": "373f8cccfdd0/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 141.0,
+      "red_bout_count": 1,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [
+        {
+          "first": {
+            "seq": 781,
+            "tick_ms": 39118,
+            "red_above_dark": 140.0
+          },
+          "last": {
+            "seq": 801,
+            "tick_ms": 40118,
+            "red_above_dark": 16.0
+          },
+          "samples": 21
+        }
+      ],
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "16df9665d1cfe5693af738263ccdc8ee183b40c8b174fd1399fbb3fd03c41bb8",
+      "optical_envelope_bracket_s": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "4d1d966ecf79",
+      "cue": "red-hold-short-5f",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 0.250398,
+      "sha256": "cfe8b73bc762e86864e9c4479b809c153f37d438df991c246211d50f57df982b",
+      "valid": true,
+      "classification": "resolved",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "measured",
+          "duration_bracket_ms": [
+            450,
+            550
+          ]
+        },
+        "decay": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        }
+      },
+      "evidence": {
+        "timing": "4d1d966ecf79/timing.json",
+        "optical": "4d1d966ecf79/optical.csv",
+        "playback": "4d1d966ecf79/playback.json",
+        "off_playback": "4d1d966ecf79/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 141.0,
+      "red_bout_count": 1,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [
+        {
+          "first": {
+            "seq": 938,
+            "tick_ms": 46972,
+            "red_above_dark": 139.0
+          },
+          "last": {
+            "seq": 948,
+            "tick_ms": 47472,
+            "red_above_dark": 50.0
+          },
+          "samples": 11
+        }
+      ],
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "a8b546048e2a6ca276e120293f5588a303080751d16958f5e2441475b145245f",
+      "optical_envelope_bracket_s": [
+        0.5,
+        0.6
+      ]
+    },
+    {
+      "id": "d7a2fa76ae14",
+      "cue": "red-hold-long",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.001674,
+      "sha256": "a8dbd8d4c0f3f6b2fadc1bac13c3a431e3bb007dfcacfaed50c61fc7a8a0610b",
+      "valid": true,
+      "classification": "resolved",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "measured",
+          "duration_bracket_ms": [
+            951,
+            1051
+          ]
+        },
+        "decay": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        }
+      },
+      "evidence": {
+        "timing": "d7a2fa76ae14/timing.json",
+        "optical": "d7a2fa76ae14/optical.csv",
+        "playback": "d7a2fa76ae14/playback.json",
+        "off_playback": "d7a2fa76ae14/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 141.0,
+      "red_bout_count": 1,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [
+        {
+          "first": {
+            "seq": 1095,
+            "tick_ms": 54825,
+            "red_above_dark": 141.0
+          },
+          "last": {
+            "seq": 1116,
+            "tick_ms": 55876,
+            "red_above_dark": 10.0
+          },
+          "samples": 22
+        }
+      ],
+      "board_interval_median_ms": 50,
+      "optical_sha256": "8e4c5f2c8f7662d475252800b73776dfd641ef5a6ab68762fcdb0ba68229ec68",
+      "optical_envelope_bracket_s": [
+        1.051,
+        1.151
+      ]
+    },
+    {
+      "id": "47d575752dfd",
+      "cue": "red-hold-long-1f",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 0.050086,
+      "sha256": "d7ae6762424b620410a4ccf0c3dd6e43120064d05c2fc938ba82b76d6a13e84b",
+      "valid": true,
+      "classification": "resolved",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "measured",
+          "duration_bracket_ms": [
+            901,
+            1001
+          ]
+        },
+        "decay": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        }
+      },
+      "evidence": {
+        "timing": "47d575752dfd/timing.json",
+        "optical": "47d575752dfd/optical.csv",
+        "playback": "47d575752dfd/playback.json",
+        "off_playback": "47d575752dfd/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 141.0,
+      "red_bout_count": 1,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [
+        {
+          "first": {
+            "seq": 1267,
+            "tick_ms": 63429,
+            "red_above_dark": 141.0
+          },
+          "last": {
+            "seq": 1287,
+            "tick_ms": 64430,
+            "red_above_dark": 12.0
+          },
+          "samples": 21
+        }
+      ],
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "92be159e7a2625aa647908d1a4a103fb22643a14ac064c7945fc03e2597181a2",
+      "optical_envelope_bracket_s": [
+        1.001,
+        1.101
+      ]
+    },
+    {
+      "id": "d8a210c4224b",
+      "cue": "red-hold-short-5f",
+      "sham": true,
+      "requested_hz": 915000000,
+      "duration_s": 0.250398,
+      "sha256": "cfe8b73bc762e86864e9c4479b809c153f37d438df991c246211d50f57df982b",
+      "valid": true,
+      "classification": "dark",
+      "phases": {
+        "rise": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        },
+        "near_peak_dwell": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        },
+        "decay": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        }
+      },
+      "evidence": {
+        "timing": "d8a210c4224b/timing.json",
+        "optical": "d8a210c4224b/optical.csv",
+        "off_playback": "d8a210c4224b/off-playback.json"
+      },
+      "response": "dark",
+      "hit": false,
+      "peak_red_above_dark": 0.0,
+      "red_bout_count": 0,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [],
+      "board_interval_median_ms": 50,
+      "optical_sha256": "46bdfd3ec1d2116e0cd090430213874a7e87fe339e3dc5cac02ce404bd57f433",
+      "optical_envelope_bracket_s": null
+    },
+    {
+      "id": "98ee5c08ad0d",
+      "cue": "red-hold-long-5f",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 0.250398,
+      "sha256": "1688cadff0efbdbdd5b3f73aab04d1172116cc14adff9b100183a0cf33502f05",
+      "valid": true,
+      "classification": "resolved",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "measured",
+          "duration_bracket_ms": [
+            950,
+            1050
+          ]
+        },
+        "decay": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        }
+      },
+      "evidence": {
+        "timing": "98ee5c08ad0d/timing.json",
+        "optical": "98ee5c08ad0d/optical.csv",
+        "playback": "98ee5c08ad0d/playback.json",
+        "off_playback": "98ee5c08ad0d/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 141.0,
+      "red_bout_count": 1,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [
+        {
+          "first": {
+            "seq": 1569,
+            "tick_ms": 78536,
+            "red_above_dark": 135.0
+          },
+          "last": {
+            "seq": 1590,
+            "tick_ms": 79586,
+            "red_above_dark": 5.0
+          },
+          "samples": 22
+        }
+      ],
+      "board_interval_median_ms": 50,
+      "optical_sha256": "0ceabce9d73add255337f95fd4d515848322825964d1389a44ca4c0c5f20c4b8",
+      "optical_envelope_bracket_s": [
+        1.05,
+        1.15
+      ]
+    },
+    {
+      "id": "76173a1d8f86",
+      "cue": "red-hold-short-1f",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 0.050086,
+      "sha256": "a315b1836a744c02b80b8a1b292021e8b4642c38e07152c20ec97470523e0dde",
+      "valid": true,
+      "classification": "resolved",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "measured",
+          "duration_bracket_ms": [
+            450,
+            550
+          ]
+        },
+        "decay": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        }
+      },
+      "evidence": {
+        "timing": "76173a1d8f86/timing.json",
+        "optical": "76173a1d8f86/optical.csv",
+        "playback": "76173a1d8f86/playback.json",
+        "off_playback": "76173a1d8f86/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 141.0,
+      "red_bout_count": 1,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [
+        {
+          "first": {
+            "seq": 1727,
+            "tick_ms": 86440,
+            "red_above_dark": 139.0
+          },
+          "last": {
+            "seq": 1738,
+            "tick_ms": 86990,
+            "red_above_dark": 5.0
+          },
+          "samples": 12
+        }
+      ],
+      "board_interval_median_ms": 50,
+      "optical_sha256": "82d60783d4dddaee7590604b25f739ec5fc2af51116721fcde0fafcccf0b7624",
+      "optical_envelope_bracket_s": [
+        0.55,
+        0.65
+      ]
+    },
+    {
+      "id": "f249910d785d",
+      "cue": "red-hold-long",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.001674,
+      "sha256": "a8dbd8d4c0f3f6b2fadc1bac13c3a431e3bb007dfcacfaed50c61fc7a8a0610b",
+      "valid": true,
+      "classification": "resolved",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "measured",
+          "duration_bracket_ms": [
+            950,
+            1050
+          ]
+        },
+        "decay": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        }
+      },
+      "evidence": {
+        "timing": "f249910d785d/timing.json",
+        "optical": "f249910d785d/optical.csv",
+        "playback": "f249910d785d/playback.json",
+        "off_playback": "f249910d785d/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 141.0,
+      "red_bout_count": 1,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [
+        {
+          "first": {
+            "seq": 1885,
+            "tick_ms": 94344,
+            "red_above_dark": 139.0
+          },
+          "last": {
+            "seq": 1905,
+            "tick_ms": 95344,
+            "red_above_dark": 54.0
+          },
+          "samples": 21
+        }
+      ],
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "a40cfd067f3f6f98f215b787b3e2c981a8ffe29f2dc79cf68b1a9229305863ad",
+      "optical_envelope_bracket_s": [
+        1.0,
+        1.1
+      ]
+    },
+    {
+      "id": "579e7f92c06c",
+      "cue": "red-hold-long-1f",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 0.050086,
+      "sha256": "d7ae6762424b620410a4ccf0c3dd6e43120064d05c2fc938ba82b76d6a13e84b",
+      "valid": true,
+      "classification": "resolved",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "measured",
+          "duration_bracket_ms": [
+            951,
+            1051
+          ]
+        },
+        "decay": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        }
+      },
+      "evidence": {
+        "timing": "579e7f92c06c/timing.json",
+        "optical": "579e7f92c06c/optical.csv",
+        "playback": "579e7f92c06c/playback.json",
+        "off_playback": "579e7f92c06c/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 141.0,
+      "red_bout_count": 1,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [
+        {
+          "first": {
+            "seq": 2056,
+            "tick_ms": 102897,
+            "red_above_dark": 139.0
+          },
+          "last": {
+            "seq": 2076,
+            "tick_ms": 103898,
+            "red_above_dark": 28.0
+          },
+          "samples": 21
+        }
+      ],
+      "board_interval_median_ms": 50,
+      "optical_sha256": "edb189d661ce4a6f372cc743ab21ca9dfa501f97f85deb37f67795999aece881",
+      "optical_envelope_bracket_s": [
+        1.001,
+        1.101
+      ]
+    },
+    {
+      "id": "a1b1e8b87b51",
+      "cue": "red-hold-short",
+      "sham": true,
+      "requested_hz": 915000000,
+      "duration_s": 1.001674,
+      "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa",
+      "valid": true,
+      "classification": "dark",
+      "phases": {
+        "rise": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        },
+        "near_peak_dwell": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        },
+        "decay": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        }
+      },
+      "evidence": {
+        "timing": "a1b1e8b87b51/timing.json",
+        "optical": "a1b1e8b87b51/optical.csv",
+        "off_playback": "a1b1e8b87b51/off-playback.json"
+      },
+      "response": "dark",
+      "hit": false,
+      "peak_red_above_dark": 0.0,
+      "red_bout_count": 0,
+      "dark_separations": 0,
+      "dip_recovery_count": 0,
+      "dip_recoveries": [],
+      "red_bouts": [],
+      "board_interval_median_ms": 50,
+      "optical_sha256": "44e3a1f7eba45deaaf2d347f7f23bb91e00e606ad501776dc344c8e2756efd32",
+      "optical_envelope_bracket_s": null
+    },
+    {
+      "id": "821280b1a26b",
+      "cue": "red-hold-short",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.001674,
+      "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa",
+      "valid": true,
+      "classification": "ambiguous",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "ambiguous",
+          "duration_bracket_ms": null,
+          "reason": "Red fell below 90% and recovered during the same bout"
+        },
+        "decay": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        }
+      },
+      "evidence": {
+        "timing": "821280b1a26b/timing.json",
+        "optical": "821280b1a26b/optical.csv",
+        "playback": "821280b1a26b/playback.json",
+        "off_playback": "821280b1a26b/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 141.0,
+      "red_bout_count": 1,
+      "dark_separations": 0,
+      "dip_recovery_count": 1,
+      "dip_recoveries": [
+        {
+          "left": {
+            "seq": 2377,
+            "tick_ms": 118955,
+            "red_above_dark": 141.0
+          },
+          "trough": {
+            "seq": 2385,
+            "tick_ms": 119355,
+            "red_above_dark": 14.0
+          },
+          "recovery": {
+            "seq": 2386,
+            "tick_ms": 119405,
+            "red_above_dark": 141.0
+          },
+          "drop_fraction_of_lower_flank": 0.900709219858156
+        }
+      ],
+      "red_bouts": [
+        {
+          "first": {
+            "seq": 2374,
+            "tick_ms": 118804,
+            "red_above_dark": 139.0
+          },
+          "last": {
+            "seq": 2397,
+            "tick_ms": 119955,
+            "red_above_dark": 12.0
+          },
+          "samples": 24
+        }
+      ],
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "46f08eccd11554cf8264db1bc59e8565e2435432cecb3f6a7d7bc82d0920b835",
+      "optical_envelope_bracket_s": [
+        1.151,
+        1.251
+      ]
+    }
+  ],
+  "sham_matching": "duration_hz_off",
+  "sham_totals": {
+    "sham_count": 3,
+    "valid_sham_count": 3,
+    "dark_sham_count": 3,
+    "trial_ids": [
+      "0aff7062f425",
+      "d8a210c4224b",
+      "a1b1e8b87b51"
+    ],
+    "status": "clean"
+  },
+  "sham_groups": [
+    {
+      "requested_hz": 915000000,
+      "duration_s": 0.050086,
+      "sham_count": 1,
+      "valid_sham_count": 1,
+      "dark_sham_count": 1,
+      "trial_ids": [
+        "0aff7062f425"
+      ],
+      "status": "clean"
+    },
+    {
+      "requested_hz": 915000000,
+      "duration_s": 0.250398,
+      "sham_count": 1,
+      "valid_sham_count": 1,
+      "dark_sham_count": 1,
+      "trial_ids": [
+        "d8a210c4224b"
+      ],
+      "status": "clean"
+    },
+    {
+      "requested_hz": 915000000,
+      "duration_s": 1.001674,
+      "sham_count": 1,
+      "valid_sham_count": 1,
+      "dark_sham_count": 1,
+      "trial_ids": [
+        "a1b1e8b87b51"
+      ],
+      "status": "clean"
+    }
+  ],
+  "methods": {
+    "eligibility": "Eligible counts include qualified active captures that stayed dark or did not meet the red response criterion.",
+    "hit": "Sustained hit requires at least three successive red-dominant samples above the calibrated clear floor and pre-dispatch red maximum. Frame count also credits a two-sample bout or one strong red sample.",
+    "strong_sample": "For a one-sample frame-count observation, red is at least 10 counts above the pre-dispatch red maximum and clear at least four counts above its dark floor.",
+    "dips": "Count a decline and recovery if the red drop is at least 30% from both flanking qualified red samples and at least five counts or twice the pre-window red range, whichever is larger.",
+    "phases": "Typical times are medians of bracket midpoints for measured repeats rounded to the median board sampling interval. Individual bounds and unresolved statuses are retained.",
+    "controls": "Shams match nominal fixture duration and requested frequency after a verified common OFF preparation. Arm sham lists can share trial IDs. Session totals count each control once.",
+    "brightness": "Channel medians above the pre-trial dark baseline, from 0.5 to 1.5 s after CLI completion. A plateau requires at least 17 above-dark red observations and red interquartile range within two counts or 10% of median, whichever is larger. Fractions use the same-session red field 63 plateau median with clean matched shams.",
+    "optical_envelope": "Adjacent board samples bound the interval from sustained red onset to settled darkness. An interval is reported only for a single settled red bout."
+  },
+  "limitations": [
+    "The intervals measure sampled optical red under the fixture geometry. Each sensor reading integrates light over the exposure reported in calibration.",
+    "Board ticks time the samples. Host dispatch separates baseline from observation, and the CLI completion is a software record.",
+    "Repeated frames, receiver behavior and optical filtering can affect the envelope. Firmware timers and the actual RF start and end were not independently measured."
+  ]
+}

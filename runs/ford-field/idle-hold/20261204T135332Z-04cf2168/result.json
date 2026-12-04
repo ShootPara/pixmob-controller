@@ -1,0 +1,63 @@
+{
+  "session": "runs/ford-field/idle-hold/20261204T135332Z-04cf2168",
+  "unit": "FF01",
+  "final_dark": true,
+  "completed": true,
+  "baseline": {
+    "red": 0,
+    "dark": 40,
+    "count": 40,
+    "steady_red": false,
+    "steady_dark": true
+  },
+  "previous_off_to_red_dispatch_s": 423.406,
+  "red": {
+    "onset": {
+      "seq": [
+        86,
+        87
+      ],
+      "board_bracket_ms": [
+        4352,
+        4402
+      ],
+      "host_bracket_s": [
+        0.563,
+        0.625
+      ]
+    },
+    "expiry": null,
+    "optical_sample_counts": {
+      "red": 6021
+    },
+    "target_from_playback_end_s": 300,
+    "status": "right_censored_red",
+    "red_observed_after_playback_s": 300
+  },
+  "blue": {
+    "blue_acquired": true,
+    "red_before_blue": true,
+    "override_verified": true,
+    "onset": {
+      "seq": [
+        6120,
+        6121
+      ],
+      "board_bracket_ms": [
+        306191,
+        306241
+      ],
+      "host_bracket_s": [
+        0.578,
+        0.641
+      ]
+    }
+  },
+  "final_optical": {
+    "red": 0,
+    "dark": 40,
+    "count": 40,
+    "steady_red": false,
+    "steady_dark": true
+  }
+}

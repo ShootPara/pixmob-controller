@@ -1,0 +1,67 @@
+{
+  "unit": "FF01",
+  "utc": "2026-12-04T12:34:41.758255+00:00",
+  "seed": 261204315,
+  "assignments": [
+    "sham",
+    "off",
+    "sham",
+    "off"
+  ],
+  "geometry": {
+    "utc": "2026-12-04T12:22:59.943785+00:00",
+    "unit_present_count": 1,
+    "powered_count": 1,
+    "lid_closed": true,
+    "specimen_id": "FF01",
+    "geometry_id": "owner-shoebox-01",
+    "observed_by": "owner",
+    "description": "Single powered band placed at the sensor after empty-box controls. Other bands outside the box; teardown-label match unverified."
+  },
+  "pre_s": 2,
+  "post_start_s": 2.5,
+  "post_s": 2,
+  "fixture_hashes": {
+    "red": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+    "off": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+  },
+  "classifier": {
+    "dark": {
+      "red": 1.0,
+      "green": 1.0,
+      "blue": 1.0,
+      "clear": 3.0
+    },
+    "threshold": 5.0,
+    "centroids": {
+      "red": [
+        0.8148148148148148,
+        0.07407407407407407,
+        0.1111111111111111
+      ],
+      "green": [
+        0.09090909090909091,
+        0.6503496503496503,
+        0.25874125874125875
+      ],
+      "blue": [
+        0.025423728813559324,
+        0.2288135593220339,
+        0.7457627118644068
+      ],
+      "white": [
+        0.2520775623268698,
+        0.3559556786703601,
+        0.39196675900277006
+      ]
+    },
+    "radius": {
+      "red": 0.33771287341017137,
+      "green": 0.17693826090054474,
+      "blue": 0.2151031103222054,
+      "white": 0.17693826090054474
+    }
+  },
+  "calibration_sha256": "5c14ab7607b0e59399bfbcef6f278681d4588f3ffffe73125bd7bc1f82e8243f",
+  "acceptance": "At least 95% red throughout pre-window; 95% dark for OFF or 95% red for sham during post-window"
+}

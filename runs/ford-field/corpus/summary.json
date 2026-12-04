@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "archive_manifest": "research/sources/rf-evidence/manifest.json",
+  "archive_hash_count": 104,
+  "frame_index": "runs/ford-field/corpus/frames.jsonl",
+  "frame_index_sha256": "b4812202cfbbb08511e9bdf141aa065ef0fa8e314d9d339d7ddada11eba4a323",
+  "sources": [
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21.ManyWhiteEffectsShortAndLong.sub",
+      "sha256": "eb705cb8266e8248d5ccc2b9b277f745d752e00cc015db020b20672dadfb7438",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 1405,
+      "candidate_rejections": {
+        "prefix_symbol_or_crc_rejection": 27,
+        "invalid_interior_timing": 43,
+        "incomplete_prefix_window": 1
+      },
+      "distinct_bodies": 7
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueandWhite.sub",
+      "sha256": "199dece25f75171581094d1ebd2c507bcb60267d956f0165c33fba5c563f4925",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 222,
+      "candidate_rejections": {
+        "prefix_symbol_or_crc_rejection": 11,
+        "invalid_interior_timing": 26
+      },
+      "distinct_bodies": 27
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueFades.sub",
+      "sha256": "588f9773ff2b62cf579fbbdb7bfd2be402b97a3f028af15856ab44ace92a5ae1",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 335,
+      "candidate_rejections": {
+        "prefix_symbol_or_crc_rejection": 7,
+        "invalid_interior_timing": 4,
+        "incomplete_prefix_window": 1
+      },
+      "distinct_bodies": 2
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueFades2.sub",
+      "sha256": "a9a6d47b386932dd5aa213cd66a943cf198d5b9010c221222ecf39d8143df050",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 326,
+      "candidate_rejections": {
+        "prefix_symbol_or_crc_rejection": 7,
+        "invalid_interior_timing": 11,
+        "incomplete_prefix_window": 1
+      },
+      "distinct_bodies": 3
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BluePulses.sub",
+      "sha256": "fb25825373b9cdbb0a53f970fc53da38341082752d2bf6899049ecbb5e79c870",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 479,
+      "candidate_rejections": {
+        "invalid_interior_timing": 69,
+        "prefix_symbol_or_crc_rejection": 10
+      },
+      "distinct_bodies": 101
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueWhiteSomeCoolEffectsButWithLongPausesOfNothing.sub",
+      "sha256": "225a40052f3f61a00e6d16f22be8e82e00e5eeeea1e41ec956c9923c5c620f71",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 2585,
+      "candidate_rejections": {
+        "invalid_interior_timing": 39,
+        "prefix_symbol_or_crc_rejection": 40
+      },
+      "distinct_bodies": 62
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_LionsTouchdown.sub",
+      "sha256": "be62812da4a8c18dadd709bd2797322dd608391d42658b5a06391e0963a53c4f",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 1731,
+      "candidate_rejections": {
+        "invalid_interior_timing": 23,
+        "prefix_symbol_or_crc_rejection": 24,
+        "incomplete_prefix_window": 1
+      },
+      "distinct_bodies": 84
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_MostlyNothingSomeBlueBlinksAtEnd.sub",
+      "sha256": "0bc4da05fad56e21e684891ca8cdddd7cb610fbfd161989fdd6c9962d3900eac",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 1790,
+      "candidate_rejections": {
+        "prefix_symbol_or_crc_rejection": 13,
+        "invalid_interior_timing": 17,
+        "incomplete_prefix_window": 1
+      },
+      "distinct_bodies": 28
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_RandomBlueFades.sub",
+      "sha256": "7a537cd60b04af179cdd2e14f2a4e8d5bca3e3fc2e523384be02b5cc8e8fc908",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 411,
+      "candidate_rejections": {
+        "invalid_interior_timing": 14,
+        "prefix_symbol_or_crc_rejection": 2
+      },
+      "distinct_bodies": 13
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_SynchronzedWhiteBlinksDifferentDurations.sub",
+      "sha256": "6fb1fd08e2d42ede3335dfab0830ff59e81360af6ecb00304aa24bada63f067b",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 839,
+      "candidate_rejections": {
+        "invalid_interior_timing": 16,
+        "prefix_symbol_or_crc_rejection": 11,
+        "incomplete_prefix_window": 1
+      },
+      "distinct_bodies": 10
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects.sub",
+      "sha256": "8c95eecc78f05911ab6b6419d5b57baf5616463034e820fd62b2c54dc5f804fb",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 840,
+      "candidate_rejections": {
+        "invalid_interior_timing": 86,
+        "prefix_symbol_or_crc_rejection": 11
+      },
+      "distinct_bodies": 6
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects2.sub",
+      "sha256": "3db0488caecbc47427229e659c069dd12991deed257bdf0ec525072b5599087c",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 1150,
+      "candidate_rejections": {
+        "prefix_symbol_or_crc_rejection": 7,
+        "invalid_interior_timing": 8,
+        "incomplete_prefix_window": 1
+      },
+      "distinct_bodies": 24
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects3.sub",
+      "sha256": "8e19dc7c82e436cba3e519b4d2693643f28b660e25075f183ffeb880b5b767f7",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 106,
+      "candidate_rejections": {
+        "invalid_interior_timing": 4
+      },
+      "distinct_bodies": 4
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects4.sub",
+      "sha256": "fee87db532424d6919941aa3eb7d26155815bbae54bec799cb5f72f1e1254ed0",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 75,
+      "candidate_rejections": {
+        "prefix_symbol_or_crc_rejection": 2,
+        "invalid_interior_timing": 1
+      },
+      "distinct_bodies": 1
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects5.sub",
+      "sha256": "11d10866a837b0e2ff65f682305005be86dfcb965ef88d7da661bcdf9e06af20",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 566,
+      "candidate_rejections": {
+        "invalid_interior_timing": 4,
+        "prefix_symbol_or_crc_rejection": 5
+      },
+      "distinct_bodies": 5
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects6.sub",
+      "sha256": "9e373f362741f0fb3485d8b1362c4ae298915e0acff48f0b9ba3c21817270b99",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 555,
+      "candidate_rejections": {
+        "prefix_symbol_or_crc_rejection": 15,
+        "invalid_interior_timing": 26
+      },
+      "distinct_bodies": 6
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteGlitter.sub",
+      "sha256": "9539518265d9b767c50aa7c6e555e10fa0a41fab71e15fa9dab5481f0de8f40a",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 60,
+      "candidate_rejections": {
+        "incomplete_prefix_window": 1
+      },
+      "distinct_bodies": 2
+    },
+    {
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteSyncAndRandomBlinks.sub",
+      "sha256": "5085c85b8827ed18b6ac0465bb6340b07ffafea1c35ddffea21e32dd015a5578",
+      "archive_rx_setting_hz": 915000000,
+      "frames": 2045,
+      "candidate_rejections": {
+        "invalid_interior_timing": 13,
+        "prefix_symbol_or_crc_rejection": 10,
+        "incomplete_prefix_window": 1
+      },
+      "distinct_bodies": 7
+    }
+  ],
+  "recovered_frames": 15520,
+  "distinct_bodies": 306,
+  "frames_with_usable_terminal_edge": 9241,
+  "median_cell_us": 511.84444444444443,
+  "codec_checks": {
+    "gold_roundtrip": true,
+    "invalid_symbol_rejected": true,
+    "truncated_frame_rejected": true,
+    "protected_bit_change_rejected": true,
+    "legal_symbol_with_stale_crc_rejected": true,
+    "merged_final_low_stored_as_uncertain": true,
+    "three_second_interburst_idle_preserves_next_frame_offset": true
+  },
+  "vectors": [
+    {
+      "origin": "header-retuned European lighting reference",
+      "source": "research/sources/rf-evidence/tourmaline_868.zip",
+      "zip_member": "tourmaline_868/quick_after_wake/02_RED_G0_QUICK.sub",
+      "member_sha256": "6317384896b241450a0d3995c75da06a7e64a95b8ffe157c092be72860549e95",
+      "frequency_hz": 915000000,
+      "source_frequency_hz": 868410000,
+      "frames": 20,
+      "red_action_offset_us": 0,
+      "path": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "duration_us": 1257150,
+      "pulse_count": 1160,
+      "local_wristband_acceptance": "untested"
+    },
+    {
+      "origin": "header-retuned European lighting reference",
+      "source": "research/sources/rf-evidence/tourmaline_868.zip",
+      "zip_member": "tourmaline_868/quick_after_wake/02_RED_G0_QUICK.sub",
+      "member_sha256": "6317384896b241450a0d3995c75da06a7e64a95b8ffe157c092be72860549e95",
+      "frequency_hz": 915327000,
+      "source_frequency_hz": 868410000,
+      "frames": 20,
+      "red_action_offset_us": 0,
+      "path": "output/ford-field/vectors/red-quick-915327000.sub",
+      "sha256": "43d7ee35a71fd4084af48e9b75967478505a888a63fb1ec83e196fbf17c46985",
+      "duration_us": 1257150,
+      "pulse_count": 1160,
+      "local_wristband_acceptance": "untested"
+    },
+    {
+      "origin": "header-retuned European lighting reference",
+      "source": "research/sources/rf-evidence/tourmaline_868.zip",
+      "zip_member": "tourmaline_868/one_press/02_RED_G0.sub",
+      "member_sha256": "f2d4ecd472efbdda106a9974c1dd22b2b00a51f62d6c77709c21f66192e2a21c",
+      "frequency_hz": 915000000,
+      "source_frequency_hz": 868410000,
+      "frames": 540,
+      "red_action_offset_us": 36149820,
+      "path": "output/ford-field/vectors/red-wake-915000000.sub",
+      "sha256": "3f21d4ae9d7d5f15d2bde1d94283cd6f334ad6f24e9ddf08352345379504bb15",
+      "duration_us": 37406970,
+      "pulse_count": 30280,
+      "local_wristband_acceptance": "untested"
+    },
+    {
+      "origin": "header-retuned European lighting reference",
+      "source": "research/sources/rf-evidence/tourmaline_868.zip",
+      "zip_member": "tourmaline_868/one_press/02_RED_G0.sub",
+      "member_sha256": "f2d4ecd472efbdda106a9974c1dd22b2b00a51f62d6c77709c21f66192e2a21c",
+      "frequency_hz": 915327000,
+      "source_frequency_hz": 868410000,
+      "frames": 540,
+      "red_action_offset_us": 36149820,
+      "path": "output/ford-field/vectors/red-wake-915327000.sub",
+      "sha256": "df52917b2d023054d068497849f8646c96ffe82238020ca4fcf794dbb6325efd",
+      "duration_us": 37406970,
+      "pulse_count": 30280,
+      "local_wristband_acceptance": "untested"
+    },
+    {
+      "origin": "unmodified contiguous Detroit pulse excerpt",
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueFades.sub",
+      "source_sha256": "588f9773ff2b62cf579fbbdb7bfd2be402b97a3f028af15856ab44ace92a5ae1",
+      "frequency_hz": 915000000,
+      "pulse_start": 164,
+      "pulse_stop_exclusive": 1364,
+      "offset_us": 136868,
+      "frames": 20,
+      "body_hex": "00 15 09 2f 25 22 00",
+      "raw_frame_offsets_us": [
+        0,
+        50078,
+        100180,
+        150270,
+        200332,
+        250450,
+        300530,
+        350602,
+        400692,
+        450808,
+        500888,
+        550954,
+        601052,
+        651128,
+        701220,
+        751324,
+        801408,
+        851460,
+        901552,
+        951672
+      ],
+      "path": "output/ford-field/vectors/detroit-blue-915000000.sub",
+      "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+      "duration_us": 1001746,
+      "pulse_count": 1200,
+      "local_wristband_acceptance": "untested"
+    },
+    {
+      "origin": "unmodified contiguous Detroit pulse excerpt",
+      "source": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects.sub",
+      "source_sha256": "8c95eecc78f05911ab6b6419d5b57baf5616463034e820fd62b2c54dc5f804fb",
+      "frequency_hz": 915000000,
+      "pulse_start": 40,
+      "pulse_stop_exclusive": 1320,
+      "offset_us": 36993,
+      "frames": 20,
+      "body_hex": "00 2f 2f 2f 09 19 00",
+      "raw_frame_offsets_us": [
+        0,
+        50082,
+        100162,
+        150248,
+        200312,
+        250412,
+        300480,
+        350568,
+        400662,
+        450746,
+        500850,
+        550934,
+        600998,
+        651084,
+        701176,
+        751266,
+        801338,
+        851462,
+        901522,
+        951588
+      ],
+      "path": "output/ford-field/vectors/detroit-white-915000000.sub",
+      "sha256": "9839fc93f077d08ad4094f255f6e2af25dab746db3dab7d83567ffa46950a1f8",
+      "duration_us": 1001674,
+      "pulse_count": 1280,
+      "local_wristband_acceptance": "untested"
+    }
+  ],
+  "archive_tuning_hz": 915000000
+}

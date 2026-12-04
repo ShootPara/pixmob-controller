@@ -1,0 +1,8 @@
+{
+  "port": "COM5",
+  "serial": "Flipper Zero",
+  "hwid": "USB VID:PID=0483:5740",
+  "device_info": "hardware_model                : Flipper Zero\r\nhardware_target               : 7\r\nhardware_region_provisioned   : US\r\nfirmware_commit               : ad2a8004\r\nfirmware_version              : 1.3.4\r\nfirmware_build_date           : 22-04-2025\r\nradio_alive                   : true",
+  "subghz_usage": "subghz\r\nUsage:\r\nsubghz <cmd> <args>\r\nCmd list:\r\n\tchat <frequency:in Hz> <device: 0 - CC1101_INT, 1 - CC1101_EXT>\t - Chat with other Flippers\r\n\ttx <3 byte Key: in hex> <frequency: in Hz> <te: us> <repeat: count> <device: 0 - CC1101_INT, 1 - CC1101_EXT>\t - Transmitting key\r\n\trx <frequency:in Hz> <device: 0 - CC1101_INT, 1 - CC1101_EXT>\t - Receive\r\n\trx_raw <frequency:in Hz>\t - Receive RAW\r\n\tdecode_raw <file_name: path_RAW_file>\t - Testing\r\n\ttx_from_file <file_name: path_file> <repeat: count> <device: 0 - CC1101_INT, 1 - CC1101_EXT>\t - Transmitting from file\r\n\r\n>: ",
+  "sd": "Type: EXFAT\r\n249806848KiB total\r\n249483264KiB free"
+}

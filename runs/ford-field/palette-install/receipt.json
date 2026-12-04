@@ -1,0 +1,205 @@
+{
+  "checked_utc": "2026-12-04T12:54:10.809627+00:00",
+  "verified_files": [
+    {
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 5788,
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "wire_grb": [
+        0,
+        63,
+        0
+      ],
+      "body_hex": "11 00 3f 00 00 07 00",
+      "frames": 20,
+      "duration_us": 1257150,
+      "path": "/ext/subghz/Ford_Field/red.sub"
+    },
+    {
+      "sha256": "a2e0ff0140bf7f3490cbbee9c22abf09d81cbe197c24eb48a066ce3ca1be0249",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 5648,
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "wire_grb": [
+        63,
+        0,
+        0
+      ],
+      "body_hex": "11 3f 00 00 00 07 00",
+      "frames": 20,
+      "duration_us": 1257150,
+      "path": "/ext/subghz/Ford_Field/green.sub"
+    },
+    {
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 5768,
+      "rgb": [
+        0,
+        0,
+        255
+      ],
+      "wire_grb": [
+        0,
+        0,
+        63
+      ],
+      "body_hex": "11 00 00 3f 00 07 00",
+      "frames": 20,
+      "duration_us": 1257150,
+      "path": "/ext/subghz/Ford_Field/blue.sub"
+    },
+    {
+      "sha256": "42ab4036fdaaa6493ea59478682620aca3d32d607fb98f0185c7b70b4c614ab8",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 5982,
+      "rgb": [
+        255,
+        255,
+        0
+      ],
+      "wire_grb": [
+        63,
+        63,
+        0
+      ],
+      "body_hex": "11 3f 3f 00 00 07 00",
+      "frames": 20,
+      "duration_us": 1257150,
+      "path": "/ext/subghz/Ford_Field/yellow.sub"
+    },
+    {
+      "sha256": "60e7790360c8f133faaf4e7de27171ff179d06f95b932f5d9a0b5a0ecd56882c",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 5827,
+      "rgb": [
+        128,
+        0,
+        255
+      ],
+      "wire_grb": [
+        0,
+        32,
+        63
+      ],
+      "body_hex": "11 00 20 3f 00 07 00",
+      "frames": 20,
+      "duration_us": 1257150,
+      "path": "/ext/subghz/Ford_Field/purple.sub"
+    },
+    {
+      "sha256": "4d6523869f264a9054ded9a09a9855a5d0491793d7b5c317f769527cd56e691a",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 5988,
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "wire_grb": [
+        63,
+        63,
+        63
+      ],
+      "body_hex": "11 3f 3f 3f 00 07 00",
+      "frames": 20,
+      "duration_us": 1257150,
+      "path": "/ext/subghz/Ford_Field/white.sub"
+    },
+    {
+      "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 5642,
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "wire_grb": [
+        0,
+        0,
+        0
+      ],
+      "body_hex": "11 00 00 00 00 07 00",
+      "frames": 20,
+      "duration_us": 1257150,
+      "path": "/ext/subghz/Ford_Field/off.sub"
+    },
+    {
+      "sha256": "8cfb39c23f60405b6480d93b9e2b3960f15047ac37177283b94c9cd199923619",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 6162,
+      "rgb": [
+        255,
+        80,
+        0
+      ],
+      "wire_grb": [
+        20,
+        63,
+        0
+      ],
+      "body_hex": "11 14 3f 00 00 07 00",
+      "frames": 20,
+      "duration_us": 1257150,
+      "path": "/ext/subghz/Ford_Field/orange.sub"
+    },
+    {
+      "sha256": "bfb62a4dbb2a30726b120d5a0e0fb4eced71ff75865688417bac326edb1ec509",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 6007,
+      "rgb": [
+        0,
+        255,
+        255
+      ],
+      "wire_grb": [
+        63,
+        0,
+        63
+      ],
+      "body_hex": "11 3f 00 3f 00 07 00",
+      "frames": 20,
+      "duration_us": 1257150,
+      "path": "/ext/subghz/Ford_Field/cyan.sub"
+    },
+    {
+      "sha256": "42d0e5c884185b68985fe9470501b8fe760394da35ebe4dae2f3f31d67087a93",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 6027,
+      "rgb": [
+        255,
+        0,
+        255
+      ],
+      "wire_grb": [
+        0,
+        63,
+        63
+      ],
+      "body_hex": "11 00 3f 3f 00 07 00",
+      "frames": 20,
+      "duration_us": 1257150,
+      "path": "/ext/subghz/Ford_Field/magenta.sub"
+    }
+  ]
+}

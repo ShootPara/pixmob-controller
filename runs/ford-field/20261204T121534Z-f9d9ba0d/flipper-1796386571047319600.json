@@ -1,0 +1,3752 @@
+[
+  {
+    "monotonic_ns": 862503000000000,
+    "direction": "rx",
+    "data": "\u001b"
+  },
+  {
+    "monotonic_ns": 862503000000000,
+    "direction": "rx",
+    "data": "[38;2;255;130;0m\r\n              _.-------.._                    -,\r\n          .-\"```\"--..,,_/ /`-,               -,  \\ \r\n       .:\"          /:/  /'\\  \\     ,_...,  `. |  |\r\n      /       ,----/:/  /`\\ _\\~`_-\"`     _;\r\n     '      / /`\"\"\"'\\ \\ \\.~`_-'      ,-\"'/ \r\n    |      | |  0    | | .-'      ,/`  /\r\n   |    ,..\\ \\     ,.-\"`       ,/`    /\r\n  ;    :    `/`\"\"\\`           ,/--==,/-----,\r\n  |    `-...|        -.___-Z:_______J...---;\r\n  :         `                           _-'\r\n _L_  _     ___  ___  ___  ___  ____--\"`___  _     ___\r\n| __|| |   |_ _|| _ \\| _ \\| __|| _ \\   / __|| |   |_ _|\r\n| _| | |__  | | |  _/|  _/| _| |   /  | (__ | |__  | |\r\n|_|  |____||___||_|  |_|  |___||_|_\\   \\___||____||___|\r\n\r\n\u001b[97mWelcome to Flipper Zero Command Line Interface!\r\nRead the manual: https://docs.flipper.net/development/cli\r\nRun `help` or `?` to list available commands\r\n\r\n\u001b[0mFirmware version: 1.3.4 1.3.4 (ad2a8004 built on 22-04-2025)\r\n\r\n>: "
+  },
+  {
+    "monotonic_ns": 862505281000000,
+    "direction": "tx",
+    "data": "device_info\r"
+  },
+  {
+    "monotonic_ns": 862505281000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505281000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505281000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505281000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505296000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505296000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505296000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505296000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505296000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505296000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505296000000,
+    "direction": "tx",
+    "data": "subghz\r"
+  },
+  {
+    "monotonic_ns": 862505312000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505312000000,
+    "direction": "rx",
+    "data": "ubghz\r\n"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "U"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "sage:\r\nsubghz <cmd> <args>\r\nCmd list:\r\n\tchat <frequency:in Hz> <device: 0 - CC1101_INT, 1 - CC1101_EXT>\t - Chat with other Flippers\r\n\ttx <3 byte Key: in hex> <frequency: in Hz> <te: us> <repeat: count> <device: 0 - CC1101_INT, 1 - CC1101_EXT>\t - Transmitting key\r\n\trx <frequency:in Hz> <device: 0 - CC1101_INT, 1 - CC1101_EXT>\t - Receive\r\n\trx_raw <frequency:in Hz>\t - Receive RAW\r\n\tdecode_raw <file_name: path_RAW_file>\t - Testing\r\n\ttx_from_file <file_name: path_file> <repeat: count> <device: 0 - CC1101_INT, 1 - CC1101_EXT>\t - Transmitting from file\r\n"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "tx",
+    "data": "storage info /ext\r"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "[device inventory response redacted]"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "tx",
+    "data": "storage stat \"/ext/subghz\"\r"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "tor"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "a"
+  },
+  {
+    "monotonic_ns": 862505375000000,
+    "direction": "rx",
+    "data": "ge stat \"/"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "xt/subghz\""
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "\n"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "D"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "irectory\r\n\r\n>: "
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "tx",
+    "data": "storage stat \"/ext/subghz/pixmob_bench\"\r"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "torage st"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "a"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "t \"/ext/su"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "ghz/pixmob"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "_"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "bench\"\r\n"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "D"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "irectory\r\n"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "tx",
+    "data": "storage stat \"/ext/subghz/pixmob_bench/d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823.sub\"\r"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505390000000,
+    "direction": "rx",
+    "data": "torag"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": " stat \"/e"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "x"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "t/subghz/p"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "i"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "xmob_bench"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "/"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "d7bb6b9dc"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "55d15d0e573"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "f"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "fb2a4f992"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "7"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "1654bbe72b"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "f"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "71787c08506"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "9"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "fabc41823."
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "ub\"\r\n"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "F"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "ile, size: 5642b\r\n\r\n>: "
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "tx",
+    "data": "storage read_chunks \"/ext/subghz/pixmob_bench/d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823.sub\" 4096\r"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "torage read"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "_"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "chunks \"/"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "xt/subghz/"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "p"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "ixmob_benc"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "h"
+  },
+  {
+    "monotonic_ns": 862505406000000,
+    "direction": "rx",
+    "data": "/d7bb6b9dc"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "55d15d0e57"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "3"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "ffb2a4f99"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "2"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "71654bbe72"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "f71787c085"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "0"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "69fabc4182"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "3"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": ".sub\" 4096"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "\n"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "S"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "ize: 5642\r\n"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "rx",
+    "data": "\nReady?\r\n"
+  },
+  {
+    "monotonic_ns": 862505421000000,
+    "direction": "tx",
+    "data": "y"
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "rx",
+    "data": "Filetype: Flipper SubGhz RAW File\nVersion: 1\nFrequency: 915000000\nPreset: FuriHalSubGhzPresetOok650Async\nProtocol: RAW\nRAW_Data: 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510\nRAW_Data: 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510"
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "rx",
+    "data": "\r\nReady?\r\n"
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "tx",
+    "data": "y"
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "rx",
+    "data": " -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020\nRAW_Data: 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510 -17850 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 1020 -1020 1020 -1020 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -1020 510 -2040 510 -510 510\n"
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "rx",
+    "data": "\r\n"
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "tx",
+    "data": "storage stat \"/ext/subghz\"\r"
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "rx",
+    "data": "t"
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "rx",
+    "data": "o"
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "rx",
+    "data": "rage stat "
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "rx",
+    "data": "\""
+  },
+  {
+    "monotonic_ns": 862505453000000,
+    "direction": "rx",
+    "data": "/ext/subg"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "h"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "z\"\r\n"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "D"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "irectory\r\n\r\n>: "
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "tx",
+    "data": "storage stat \"/ext/subghz/pixmob_bench\"\r"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "torage "
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "tat \"/ext/"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "ubghz/pixm"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "o"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "b_bench\"\r\n"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "D"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "irectory\r\n\r\n>: "
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "tx",
+    "data": "storage stat \"/ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub\"\r"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "torage sta"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "t"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": " \"/ext/su"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "ghz/pixmob"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "_"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "bench/9fb2"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "8"
+  },
+  {
+    "monotonic_ns": 862505468000000,
+    "direction": "rx",
+    "data": "81a15e2f35"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "2"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "5392236ae5"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "f"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "9c1d5c6dd"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "f"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "b84d7589a12"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "d"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "5dc0ae00d7"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "0"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "4dd0.sub\""
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "\n"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "S"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "torage error: file/dir not exist\r\n\r\n>: "
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "tx",
+    "data": "storage write_chunk \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 512\r"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "torage w"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "r"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "ite_chunk"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": " "
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "\"/ext/sub"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "g"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "hz/pixmob_b"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505484000000,
+    "direction": "rx",
+    "data": "nch/6b274"
+  },
+  {
+    "monotonic_ns": 862505500000000,
+    "direction": "rx",
+    "data": "d"
+  },
+  {
+    "monotonic_ns": 862505500000000,
+    "direction": "rx",
+    "data": "b3b6514e40a"
+  },
+  {
+    "monotonic_ns": 862505500000000,
+    "direction": "rx",
+    "data": "0"
+  },
+  {
+    "monotonic_ns": 862505500000000,
+    "direction": "rx",
+    "data": "705be3cf3"
+  },
+  {
+    "monotonic_ns": 862505500000000,
+    "direction": "rx",
+    "data": "3"
+  },
+  {
+    "monotonic_ns": 862505500000000,
+    "direction": "rx",
+    "data": "b2e4.part\""
+  },
+  {
+    "monotonic_ns": 862505500000000,
+    "direction": "rx",
+    "data": " "
+  },
+  {
+    "monotonic_ns": 862505500000000,
+    "direction": "rx",
+    "data": "512\r\n"
+  },
+  {
+    "monotonic_ns": 862505500000000,
+    "direction": "rx",
+    "data": "R"
+  },
+  {
+    "monotonic_ns": 862505500000000,
+    "direction": "rx",
+    "data": "eady\r\n"
+  },
+  {
+    "monotonic_ns": 862505500000000,
+    "direction": "tx",
+    "data": "Filetype: Flipper SubGhz RAW File\nVersion: 1\nFrequency: 915000000\nPreset: FuriHalSubGhzPresetOok650Async\nProtocol: RAW\nRAW_Data: 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 5"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "tx",
+    "data": "storage write_chunk \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 512\r"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "torage "
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "w"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "rite_chun"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "k"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": " \"/ext/sub"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "g"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "hz/pixmob_"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "ench/6b27"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "4"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "db3b6514e40"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "a"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "0705be3cf"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "3"
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "3b2e4.part\""
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": " "
+  },
+  {
+    "monotonic_ns": 862505515000000,
+    "direction": "rx",
+    "data": "512\r\n"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "R"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "eady\r\n"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "tx",
+    "data": "10 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -51"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "tx",
+    "data": "storage write_chunk \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 512\r"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "torage w"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "r"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "ite_chunk "
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "\""
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "/ext/subg"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "h"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "z/pixmob_be"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "n"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "ch/6b274d"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "3b6514e40a"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "0"
+  },
+  {
+    "monotonic_ns": 862505531000000,
+    "direction": "rx",
+    "data": "705be3cf33"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "2e4.part\" "
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "12\r\n"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "R"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "eady\r\n"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "tx",
+    "data": "0 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 51"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "tx",
+    "data": "storage write_chunk \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 512\r"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "t"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "o"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "rage write"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "_"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "chunk \"/e"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "x"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "t/subghz/p"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "i"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "xmob_bench"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "/"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "6b274db3b6"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "14e40a0705"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "e3cf33b2e4"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "part\" 512"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "\n"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "R"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "rx",
+    "data": "eady\r\n"
+  },
+  {
+    "monotonic_ns": 862505546000000,
+    "direction": "tx",
+    "data": "0 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "tx",
+    "data": "storage write_chunk \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 512\r"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "torage writ"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "_chunk \"/"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "xt/subghz/"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "p"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "ixmob_benc"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "h"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "/6b274db3"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "6514e40a070"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "be3cf33b2"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "4.part\" 51"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "2"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "\r\n"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "R"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "rx",
+    "data": "eady\r\n"
+  },
+  {
+    "monotonic_ns": 862505562000000,
+    "direction": "tx",
+    "data": " -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510"
+  },
+  {
+    "monotonic_ns": 862505578000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505578000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505578000000,
+    "direction": "tx",
+    "data": "storage write_chunk \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 512\r"
+  },
+  {
+    "monotonic_ns": 862505578000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505578000000,
+    "direction": "rx",
+    "data": "to"
+  },
+  {
+    "monotonic_ns": 862505578000000,
+    "direction": "rx",
+    "data": "r"
+  },
+  {
+    "monotonic_ns": 862505578000000,
+    "direction": "rx",
+    "data": "age write_"
+  },
+  {
+    "monotonic_ns": 862505578000000,
+    "direction": "rx",
+    "data": "c"
+  },
+  {
+    "monotonic_ns": 862505578000000,
+    "direction": "rx",
+    "data": "hunk \"/ex"
+  },
+  {
+    "monotonic_ns": 862505578000000,
+    "direction": "rx",
+    "data": "t"
+  },
+  {
+    "monotonic_ns": 862505578000000,
+    "direction": "rx",
+    "data": "/subghz/pi"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "x"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "mob_bench/"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "6"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "b274db3b65"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "1"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "4e40a0705b"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "3cf33b2e4."
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "p"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "art\" 512\r"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "\n"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "R"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "eady\r\n"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "tx",
+    "data": " -1020 1020 -510 510 -2040 510 -2040 510 -1020\nRAW_Data: 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 102"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "tx",
+    "data": "storage write_chunk \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 512\r"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "torage w"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "r"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "ite_chunk"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": " "
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "\"/ext/sub"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "g"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "hz/pixmob_b"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "nch/6b274"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "d"
+  },
+  {
+    "monotonic_ns": 862505593000000,
+    "direction": "rx",
+    "data": "b3b6514e40a"
+  },
+  {
+    "monotonic_ns": 862505609000000,
+    "direction": "rx",
+    "data": "0"
+  },
+  {
+    "monotonic_ns": 862505609000000,
+    "direction": "rx",
+    "data": "705be3cf3"
+  },
+  {
+    "monotonic_ns": 862505609000000,
+    "direction": "rx",
+    "data": "3"
+  },
+  {
+    "monotonic_ns": 862505609000000,
+    "direction": "rx",
+    "data": "b2e4.part\""
+  },
+  {
+    "monotonic_ns": 862505609000000,
+    "direction": "rx",
+    "data": " "
+  },
+  {
+    "monotonic_ns": 862505609000000,
+    "direction": "rx",
+    "data": "512\r\n"
+  },
+  {
+    "monotonic_ns": 862505609000000,
+    "direction": "rx",
+    "data": "R"
+  },
+  {
+    "monotonic_ns": 862505609000000,
+    "direction": "rx",
+    "data": "eady\r\n"
+  },
+  {
+    "monotonic_ns": 862505609000000,
+    "direction": "tx",
+    "data": "0 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 "
+  },
+  {
+    "monotonic_ns": 862505609000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505609000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505609000000,
+    "direction": "tx",
+    "data": "storage write_chunk \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 512\r"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "torage writ"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "_chunk \"/"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "xt/subghz"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "/"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "pixmob_benc"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "h"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "/6b274db3"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "6514e40a070"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "be3cf33b2"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "4.part\" 51"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "2"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "\r\n"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "R"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "rx",
+    "data": "eady\r\n"
+  },
+  {
+    "monotonic_ns": 862505625000000,
+    "direction": "tx",
+    "data": "510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "tx",
+    "data": "storage write_chunk \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 512\r"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "torag"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": " write_chu"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "n"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "k \"/ext/s"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "u"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "bghz/pixmo"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "_bench/6b2"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "7"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "4db3b6514e"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "4"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "0a0705be3"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "c"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "f33b2e4.par"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "t"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "\" 512\r\n"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "R"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "eady\r\n"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "tx",
+    "data": "510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 "
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "tx",
+    "data": "storage write_chunk \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 512\r"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "t"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "orage wri"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "t"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "e_chunk \"/"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "xt/subghz/"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "p"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "ixmob_benc"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "h"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "/6b274db3b"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "6"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "514e40a07"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "0"
+  },
+  {
+    "monotonic_ns": 862505640000000,
+    "direction": "rx",
+    "data": "5be3cf33b2"
+  },
+  {
+    "monotonic_ns": 862505656000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505656000000,
+    "direction": "rx",
+    "data": "4.part\" 51"
+  },
+  {
+    "monotonic_ns": 862505656000000,
+    "direction": "rx",
+    "data": "2"
+  },
+  {
+    "monotonic_ns": 862505656000000,
+    "direction": "rx",
+    "data": "\r\n"
+  },
+  {
+    "monotonic_ns": 862505656000000,
+    "direction": "rx",
+    "data": "R"
+  },
+  {
+    "monotonic_ns": 862505656000000,
+    "direction": "rx",
+    "data": "eady\r\n"
+  },
+  {
+    "monotonic_ns": 862505656000000,
+    "direction": "tx",
+    "data": "-2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510\nRAW_Data: 510 -1020 1020"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "tx",
+    "data": "storage write_chunk \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 512\r"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "t"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "o"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "rage write"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "_"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "chunk \"/e"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "x"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "t/subghz/p"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "i"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "xmob_bench"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "/"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "6b274db3b6"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "14e40a0705"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "e3cf33b2e"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "4"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": ".part\" 512"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "\n"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "R"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "eady\r\n"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "tx",
+    "data": " -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "tx",
+    "data": "storage write_chunk \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 136\r"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505671000000,
+    "direction": "rx",
+    "data": "tor"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "a"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "ge write_"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "c"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "hunk \"/ext"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "/"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "subghz/pix"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "m"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "ob_bench/6"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "274db3b651"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "4"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "e40a0705be"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "3"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "cf33b2e4."
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "p"
+  },
+  {
+    "monotonic_ns": 862505687000000,
+    "direction": "rx",
+    "data": "art\" 136\r\n"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "R"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "eady\r\n"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "tx",
+    "data": " -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020\n"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "tx",
+    "data": "storage read_chunks \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" 4096\r"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "t"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "orage read"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "_"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "chunks \"/"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "xt/subghz/"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "p"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "ixmob_benc"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "h"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "/6b274db3b"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "6"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "514e40a070"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "be3cf33b2"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "4.part\" 409"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "6"
+  },
+  {
+    "monotonic_ns": 862505703000000,
+    "direction": "rx",
+    "data": "\r\n"
+  },
+  {
+    "monotonic_ns": 862505718000000,
+    "direction": "rx",
+    "data": "S"
+  },
+  {
+    "monotonic_ns": 862505718000000,
+    "direction": "rx",
+    "data": "ize: 5768\r\n\r\nReady?\r\n"
+  },
+  {
+    "monotonic_ns": 862505718000000,
+    "direction": "tx",
+    "data": "y"
+  },
+  {
+    "monotonic_ns": 862505734000000,
+    "direction": "rx",
+    "data": "Filetype: Flipper SubGhz RAW File\nVersion: 1\nFrequency: 915000000\nPreset: FuriHalSubGhzPresetOok650Async\nProtocol: RAW\nRAW_Data: 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020\nRAW_Data: 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -"
+  },
+  {
+    "monotonic_ns": 862505734000000,
+    "direction": "rx",
+    "data": "\r\nReady?\r\n"
+  },
+  {
+    "monotonic_ns": 862505734000000,
+    "direction": "tx",
+    "data": "y"
+  },
+  {
+    "monotonic_ns": 862505750000000,
+    "direction": "rx",
+    "data": "510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510\nRAW_Data: 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020\n"
+  },
+  {
+    "monotonic_ns": 862505750000000,
+    "direction": "rx",
+    "data": "\r\n"
+  },
+  {
+    "monotonic_ns": 862505750000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505750000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505750000000,
+    "direction": "tx",
+    "data": "storage rename \"/ext/subghz/pixmob_bench/6b274db3b6514e40a0705be3cf33b2e4.part\" \"/ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub\"\r"
+  },
+  {
+    "monotonic_ns": 862505750000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505750000000,
+    "direction": "rx",
+    "data": "tor"
+  },
+  {
+    "monotonic_ns": 862505750000000,
+    "direction": "rx",
+    "data": "a"
+  },
+  {
+    "monotonic_ns": 862505750000000,
+    "direction": "rx",
+    "data": "ge renam"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": " \"/ext/sub"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "g"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "hz/pixmob_"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "ench/6b27"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "4"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "db3b6514e40"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "a"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "0705be3cf3"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "3"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "b2e4.part"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "\""
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": " \"/ext/sub"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "g"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "hz/pixmob_"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "ench/9fb28"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "8"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "1a15e2f352"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "392236ae5f"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "9"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "c1d5c6ddfb"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "8"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "4d7589a12d"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "dc0ae00d7"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "0"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "4dd0.sub\""
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505765000000,
+    "direction": "rx",
+    "data": "\n"
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "tx",
+    "data": "storage read_chunks \"/ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub\" 4096\r"
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "rx",
+    "data": "t"
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "rx",
+    "data": "o"
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "rx",
+    "data": "rage rea"
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "rx",
+    "data": "d"
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "rx",
+    "data": "_chunks \"/"
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "rx",
+    "data": "xt/subghz"
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "rx",
+    "data": "/"
+  },
+  {
+    "monotonic_ns": 862505828000000,
+    "direction": "rx",
+    "data": "pixmob_benc"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "h"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "/9fb2881a"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "1"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "5e2f352539"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "2"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "236ae5f9c1"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "d"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "5c6ddfb84d"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "7"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "589a12d5dc"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "0"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "ae00d704dd"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "0"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": ".sub\" 4096"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "\n"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "S"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "ize: 5768\r\n"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "rx",
+    "data": "\nReady?\r\n"
+  },
+  {
+    "monotonic_ns": 862505843000000,
+    "direction": "tx",
+    "data": "y"
+  },
+  {
+    "monotonic_ns": 862505875000000,
+    "direction": "rx",
+    "data": "Filetype: Flipper SubGhz RAW File\nVersion: 1\nFrequency: 915000000\nPreset: FuriHalSubGhzPresetOok650Async\nProtocol: RAW\nRAW_Data: 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020\nRAW_Data: 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -"
+  },
+  {
+    "monotonic_ns": 862505875000000,
+    "direction": "rx",
+    "data": "\r\nReady?\r\n"
+  },
+  {
+    "monotonic_ns": 862505875000000,
+    "direction": "tx",
+    "data": "y"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510\nRAW_Data: 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -18870 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -510 510 -1020 510 -510 510 -510 510 -1530 510 -510 510 -1020 1020 -510 1020 -2040 510 -1020 510 -2040 510 -1020 510 -510 510 -1020 1020 -510 510 -2040 510 -2040 510 -1020 510 -1020 510 -2040 510 -2040 510 -1020 510 -1020\n"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "\r\n"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "tx",
+    "data": "subghz tx_from_file /ext/subghz/pixmob_bench/d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823.sub 1 0\r"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "u"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "bghz tx_f"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "r"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "om_file /e"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "x"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "t/subghz/p"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "i"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "xmob_bench"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "/"
+  },
+  {
+    "monotonic_ns": 862505890000000,
+    "direction": "rx",
+    "data": "d7bb6b9dc5"
+  },
+  {
+    "monotonic_ns": 862505906000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862505906000000,
+    "direction": "rx",
+    "data": "5d15d0e57"
+  },
+  {
+    "monotonic_ns": 862505906000000,
+    "direction": "rx",
+    "data": "3"
+  },
+  {
+    "monotonic_ns": 862505906000000,
+    "direction": "rx",
+    "data": "ffb2a4f992"
+  },
+  {
+    "monotonic_ns": 862505906000000,
+    "direction": "rx",
+    "data": "7"
+  },
+  {
+    "monotonic_ns": 862505906000000,
+    "direction": "rx",
+    "data": "1654bbe72b"
+  },
+  {
+    "monotonic_ns": 862505906000000,
+    "direction": "rx",
+    "data": "f"
+  },
+  {
+    "monotonic_ns": 862505906000000,
+    "direction": "rx",
+    "data": "71787c0850"
+  },
+  {
+    "monotonic_ns": 862505906000000,
+    "direction": "rx",
+    "data": "6"
+  },
+  {
+    "monotonic_ns": 862505906000000,
+    "direction": "rx",
+    "data": "9fabc4182"
+  },
+  {
+    "monotonic_ns": 862505906000000,
+    "direction": "rx",
+    "data": "3"
+  },
+  {
+    "monotonic_ns": 862505906000000,
+    "direction": "rx",
+    "data": ".sub 1 0\r\n"
+  },
+  {
+    "monotonic_ns": 862506093000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862506093000000,
+    "direction": "rx",
+    "data": "oad_keystore keeloq_mfcodes \u001b[0;32mOK\u001b[0m\r\n"
+  },
+  {
+    "monotonic_ns": 862506109000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862506109000000,
+    "direction": "rx",
+    "data": "oad_keystore keeloq_mfcodes_user \u001b[0;33mAbsent\u001b[0m\r\n"
+  },
+  {
+    "monotonic_ns": 862506234000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862506234000000,
+    "direction": "rx",
+    "data": "istening at \u001b[0;33m/ext/subghz/pixmob_bench/d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823.sub\u001b[0m. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n"
+  },
+  {
+    "monotonic_ns": 862506437000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862506765000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862507093000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862507437000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862507812000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862507812000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "tx",
+    "data": "subghz tx_from_file /ext/subghz/pixmob_bench/d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823.sub 1 0\r"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "ubgh"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "z"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": " tx_from_"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "f"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "ile /ext/s"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "u"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "bghz/pixmo"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "_bench/d7b"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "6b9dc555d1"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "d0e573ffb2"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "a"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "4f99271654"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "be72bf7178"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "7"
+  },
+  {
+    "monotonic_ns": 862516718000000,
+    "direction": "rx",
+    "data": "c085069fabc"
+  },
+  {
+    "monotonic_ns": 862516734000000,
+    "direction": "rx",
+    "data": "4"
+  },
+  {
+    "monotonic_ns": 862516734000000,
+    "direction": "rx",
+    "data": "1823.sub "
+  },
+  {
+    "monotonic_ns": 862516734000000,
+    "direction": "rx",
+    "data": "1"
+  },
+  {
+    "monotonic_ns": 862516734000000,
+    "direction": "rx",
+    "data": " 0\r\n"
+  },
+  {
+    "monotonic_ns": 862516906000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862516906000000,
+    "direction": "rx",
+    "data": "oad_keystore keeloq_mfcodes \u001b[0;32mOK\u001b[0m\r"
+  },
+  {
+    "monotonic_ns": 862516906000000,
+    "direction": "rx",
+    "data": "\n"
+  },
+  {
+    "monotonic_ns": 862516921000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862516921000000,
+    "direction": "rx",
+    "data": "oad_keystore keeloq_mfcodes_user \u001b[0;33mAbsent\u001b[0m\r\n"
+  },
+  {
+    "monotonic_ns": 862517046000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862517046000000,
+    "direction": "rx",
+    "data": "istening at \u001b[0;33m/ext/subghz/pixmob_bench/d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823.sub\u001b[0m. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n"
+  },
+  {
+    "monotonic_ns": 862517250000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862517578000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862517921000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862518250000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862518625000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862518625000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862521140000000,
+    "direction": "tx",
+    "data": "subghz tx_from_file /ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub 1 0\r"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "ubghz tx"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "_"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "from_file"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": " "
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "/ext/subgh"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "z"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "/pixmob_be"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "n"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "ch/9fb2881"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "a"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "15e2f35253"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "9"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "2236ae5f9c"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "1"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "d5c6ddfb84"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "d"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "7589a12d5d"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "c"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "0ae00d704d"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "d"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "0.sub 1 0"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862521156000000,
+    "direction": "rx",
+    "data": "\n"
+  },
+  {
+    "monotonic_ns": 862521343000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862521343000000,
+    "direction": "rx",
+    "data": "oad_keystore keeloq_mfcodes \u001b[0;32mOK\u001b[0m\r\n"
+  },
+  {
+    "monotonic_ns": 862521359000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862521359000000,
+    "direction": "rx",
+    "data": "oad_keystore keeloq_mfcodes_user \u001b[0;33mAbsent\u001b[0m\r\n"
+  },
+  {
+    "monotonic_ns": 862521484000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862521484000000,
+    "direction": "rx",
+    "data": "istening at \u001b[0;33m/ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub\u001b[0m. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n"
+  },
+  {
+    "monotonic_ns": 862521687000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862522015000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862522359000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862522671000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862523062000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862523062000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "tx",
+    "data": "subghz tx_from_file /ext/subghz/pixmob_bench/d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823.sub 1 0\r"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "ubghz"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": " "
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "tx_from_fi"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "l"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "e /ext/su"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "ghz/pixmob_"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "ench/d7bb"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "6"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "b9dc555d15d"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "0"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "e573ffb2a"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "4"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "f99271654bb"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "e"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "72bf71787c"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "0"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "85069fabc4"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "1"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "823.sub 1"
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": " "
+  },
+  {
+    "monotonic_ns": 862528109000000,
+    "direction": "rx",
+    "data": "0\r\n"
+  },
+  {
+    "monotonic_ns": 862528296000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862528296000000,
+    "direction": "rx",
+    "data": "oad_keystore keeloq_mfcodes \u001b[0;32mOK\u001b[0m\r\n"
+  },
+  {
+    "monotonic_ns": 862528312000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862528312000000,
+    "direction": "rx",
+    "data": "oad_keystore keeloq_mfcodes_user \u001b[0;33mAbsent\u001b[0m\r\n"
+  },
+  {
+    "monotonic_ns": 862528437000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862528437000000,
+    "direction": "rx",
+    "data": "istening at \u001b[0;33m/ext/subghz/pixmob_bench/d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823.sub\u001b[0m. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n"
+  },
+  {
+    "monotonic_ns": 862528640000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862528968000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862529312000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862529640000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862530015000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862530015000000,
+    "direction": "rx",
+    "data": "\n>: "
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "tx",
+    "data": "subghz tx_from_file /ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub 1 0\r"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "ubghz "
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "t"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "x_from_fi"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "l"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "e /ext/sub"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "g"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "hz/pixmob_"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "b"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "ench/9fb28"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "8"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "1a15e2f352"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "392236ae5f"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "9"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "c1d5c6ddfb"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "8"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "4d7589a12d"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "5"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "dc0ae00d70"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "4"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "dd0.sub 1 "
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "0"
+  },
+  {
+    "monotonic_ns": 862532546000000,
+    "direction": "rx",
+    "data": "\r\n"
+  },
+  {
+    "monotonic_ns": 862532734000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862532734000000,
+    "direction": "rx",
+    "data": "oad_keystore keeloq_mfcodes \u001b[0;32mOK\u001b[0m\r\n"
+  },
+  {
+    "monotonic_ns": 862532750000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862532750000000,
+    "direction": "rx",
+    "data": "oad_keystore keeloq_mfcodes_user \u001b[0;33mAbsent\u001b[0m\r\n"
+  },
+  {
+    "monotonic_ns": 862532875000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 862532875000000,
+    "direction": "rx",
+    "data": "istening at \u001b[0;33m/ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub\u001b[0m. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n"
+  },
+  {
+    "monotonic_ns": 862533093000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862533421000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862533750000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862534093000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 862534468000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 862534468000000,
+    "direction": "rx",
+    "data": "\n>: "
+  }
+]

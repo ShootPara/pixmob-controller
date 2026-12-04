@@ -1,0 +1,36 @@
+{
+  "detected_ports": [
+    {
+      "port": {
+        "address": "COM1",
+        "label": "COM1",
+        "protocol": "serial",
+        "protocol_label": "Serial Port",
+        "properties": {}
+      }
+    },
+    {
+      "matching_boards": [
+        {
+          "name": "Arduino Mega or Mega 2560",
+          "fqbn": "arduino:avr:mega"
+        }
+      ],
+      "port": {
+        "address": "COM4",
+        "label": "COM4",
+        "protocol": "serial",
+        "protocol_label": "Serial Port (USB)",
+        "properties": {
+          "configuration": "",
+          "manufacturer": "Arduino (www.arduino.cc)",
+          "pid": "0x0042",
+          "product": "",
+          "serialNumber": "Mega 2560",
+          "vid": "0x2341"
+        },
+        "hardware_id": "Mega 2560"
+      }
+    }
+  ]
+}

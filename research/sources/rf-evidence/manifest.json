@@ -1,0 +1,733 @@
+[
+  {
+    "path": "pixmob-ir-reverse-engineering/LICENSE",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/LICENSE",
+    "sha256": "9e1c2dd8c7afade0764da9e070de7bc0e35c336bb34066bccf542681684bef3e",
+    "bytes": 1090,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/README.md",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/README.md",
+    "sha256": "9b3915604bddb06529d47215693fcfd97036e543534e5bd8d745be197e872681",
+    "bytes": 2956,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-200706.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-200706.sub",
+    "sha256": "ad4c329e3566e89c088a20f3c74514b2d5b6be8981b60e995c3d099b40b3fea0",
+    "bytes": 33122,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-201750.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-201750.sub",
+    "sha256": "0ae048e93c22ff60b8442700cc58608fd931e967701599faf6083c6da570fe68",
+    "bytes": 851058,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-202308.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-202308.sub",
+    "sha256": "bdd3520856b992d0b518d0d89f10e3513b6b6dd5fe15d8b0aef6f8f0d73a65ca",
+    "bytes": 140633,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-203552.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-203552.sub",
+    "sha256": "37484bfb0a018a001042de7cc7f18e1be8e632805929f1b7312497ed3456dd73",
+    "bytes": 324043,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-204237.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-204237.sub",
+    "sha256": "2b064028ef7983f7e744788a11a0ff7134af3e6a3f53e412d2f78c2c07eb4fc3",
+    "bytes": 165072,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-204703.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-204703.sub",
+    "sha256": "031ed8a3b606a8c4bb8666e888e3f6ae9a619d57cfda071442aadba0ddcb0344",
+    "bytes": 604985,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-205137.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-205137.sub",
+    "sha256": "f50bca05c4c705c37fb8aebc1cc258ca47fcf822c287b1bafad489805fc6952e",
+    "bytes": 635297,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-210458.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-210458.sub",
+    "sha256": "bb8ccb95a7b0724d5c07f899b3e21fe4b0f673c0f120e12c207fcd5cb7359ac8",
+    "bytes": 198732,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-211411.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-211411.sub",
+    "sha256": "cab90eb948962d55a0d92469e1255775625ca3dba03fdd0ecd6c707c14b33938",
+    "bytes": 76563,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-211824.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-211824.sub",
+    "sha256": "c5ea593050003ece15ff2193c5848782e6a27b95a7ace322b7cddeb0332df99b",
+    "bytes": 48307,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-213740.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-213740.sub",
+    "sha256": "4dd36c70f4192f417ea9bd7f3f998b62334ebdd907ee455b181410e3bffbc045",
+    "bytes": 1907196,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-214901.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-214901.sub",
+    "sha256": "1c28d55d7db5c944e39b0db0919f751acb78ef4fdcf7bb5665282c47f1a656bd",
+    "bytes": 363728,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-215512.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-215512.sub",
+    "sha256": "89ea640132ddf48845b497977f00bdc19e5b70c520504f404299086f568c4bed",
+    "bytes": 64089,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-220507.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-220507.sub",
+    "sha256": "fd1f75e12ac1aa8b7bb56350b1b0135b7d9a8400805e8a721b71d33f697f9d53",
+    "bytes": 53468,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-221104.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-221104.sub",
+    "sha256": "6ad04497e55675620e7de69f7afbd1ec5fdf2080b0b7b05589fa1ed772434a83",
+    "bytes": 80054,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-221221.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-221221.sub",
+    "sha256": "af3e6a3bc2ac4793070eb8732485847c632e76391370a219d4252174078c8964",
+    "bytes": 59965,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-221515.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_home_opener_915Mhz/RAW_20231027-221515.sub",
+    "sha256": "632d2d926c9b6f1b217710c406beead82a3615f05f842807979d62de919be4ac",
+    "bytes": 9106,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-175400.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-175400.sub",
+    "sha256": "e4f6f1315bb3dac55481cdf06c12924a6a6f2d398c888205c250c1beeaa49e60",
+    "bytes": 296539,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-175742.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-175742.sub",
+    "sha256": "cdc64c52877e9215dc90d61e2c5184bbad292af5139573c8c4cc68004d5c52c3",
+    "bytes": 36412,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-175822.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-175822.sub",
+    "sha256": "117f861286090f27700083e68674fd821adda8dd20893e557398ca5e055c40a7",
+    "bytes": 25371,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-175843.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-175843.sub",
+    "sha256": "fd129f8fe5624e0b2f66fc7c5b7315103ba1734395fb1a7aa1128fdf09294449",
+    "bytes": 25028,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-175916.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-175916.sub",
+    "sha256": "2e67e9a243a5247f0ce8f9ec086eadaa80afbc95922d4abd744900f3b74826f2",
+    "bytes": 94237,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180002.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180002.sub",
+    "sha256": "af644f2ca0c809eb8f4844e86d0bc09cdb5792ea77dacf7b0fac73ae995b9a80",
+    "bytes": 66015,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180029.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180029.sub",
+    "sha256": "8c95970c7d0d4b0dcc583b8317c8aa87973c85f1e72f2ccb001810f821cde907",
+    "bytes": 83203,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180109.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180109.sub",
+    "sha256": "6082ebb9d745134ae0d3641372ce883c034b6a15654a8c553dbedb4a5ffc148f",
+    "bytes": 135542,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180246.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180246.sub",
+    "sha256": "eff3b44dce400e5aa35410a4e1c9139d7fe4a1a3c6543783f689396213fdf2a8",
+    "bytes": 229557,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180403.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180403.sub",
+    "sha256": "8852935ede3899677dd77cdccb090849786e90c927fdec5f94d16f7974271c00",
+    "bytes": 164032,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180415.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180415.sub",
+    "sha256": "54faab65f8c4c47133e709b4aa9663ceafd28477349a34c426fcd1df5cba39bc",
+    "bytes": 26099,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180425.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180425.sub",
+    "sha256": "64b1a06950811cbc26cfa56400d5da89475cb8eafb3c33bcf17ff8c0fbdc5572",
+    "bytes": 35023,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180445.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180445.sub",
+    "sha256": "ebf9bc4d4787defef31e6e637eef703f7b70a00e665e9f281142c42708307174",
+    "bytes": 3897,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180525.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180525.sub",
+    "sha256": "41fae45ade5e80396d72b2d03c42d1e5d93b2f3f717c3c63a03d1c3c06229a2b",
+    "bytes": 47977,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180610.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180610.sub",
+    "sha256": "4f96a68e16cfc2904bf6551c57f1e12f7d4b803671d43d69c93c802a289ff232",
+    "bytes": 4290,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180708.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180708.sub",
+    "sha256": "fad8249cf5e0fbf99055c71429735780e1ebd963d164c68518e1d5241e1a91b4",
+    "bytes": 49560,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180913.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-180913.sub",
+    "sha256": "decec0f04a2266c5d7561a318873c2873211485b927085eccbb90c0105af469a",
+    "bytes": 189631,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-181258.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-181258.sub",
+    "sha256": "50d606e952b4d5cf123061faf5b4747bf776cff402682f289d335b6155e45700",
+    "bytes": 310872,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-185256.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-185256.sub",
+    "sha256": "e5c59a02b1a6612a4e02835f10efa1b34b47c4588f590ac01685b2061e61589b",
+    "bytes": 116487,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-185326.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-185326.sub",
+    "sha256": "e22c05a1366cf18f9d3c2f5e87fd27444c6262f4ada58330c7e933e046f8134d",
+    "bytes": 120100,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-192130.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-192130.sub",
+    "sha256": "e6e2acea4d39f9110b4184158627415d4c327801818e17ca05a9c02580091b57",
+    "bytes": 40631,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-192149.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-192149.sub",
+    "sha256": "edca0434769850317341e6cbd2baa9a27fe41ddcfed683e14266a50f5a90d372",
+    "bytes": 185744,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-192236.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-192236.sub",
+    "sha256": "400954257159551bf1357f7afaa16f2ab996c05b820ab6223a63334975efadd4",
+    "bytes": 171897,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-192339.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-192339.sub",
+    "sha256": "249895f8ff75f214c8d15dd7ca593413c728f847006e2640768313eb39a8f3a8",
+    "bytes": 78261,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-192857.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-192857.sub",
+    "sha256": "500233f99fd61db7711d1cbd5956158894e4660de528a8073274b1938c54e2d9",
+    "bytes": 257280,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-193302.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/RAW_20230415-193302.sub",
+    "sha256": "4d9fbd4e3676d411edef3400a6f39503b287f2e69f3b21ae37d6bcbec1404548",
+    "bytes": 233611,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21.ManyWhiteEffectsShortAndLong.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21.ManyWhiteEffectsShortAndLong.sub",
+    "sha256": "eb705cb8266e8248d5ccc2b9b277f745d752e00cc015db020b20672dadfb7438",
+    "bytes": 471607,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueandWhite.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueandWhite.sub",
+    "sha256": "199dece25f75171581094d1ebd2c507bcb60267d956f0165c33fba5c563f4925",
+    "bytes": 91621,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueFades.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueFades.sub",
+    "sha256": "588f9773ff2b62cf579fbbdb7bfd2be402b97a3f028af15856ab44ace92a5ae1",
+    "bytes": 101734,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueFades2.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueFades2.sub",
+    "sha256": "a9a6d47b386932dd5aa213cd66a943cf198d5b9010c221222ecf39d8143df050",
+    "bytes": 105914,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BluePulses.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BluePulses.sub",
+    "sha256": "fb25825373b9cdbb0a53f970fc53da38341082752d2bf6899049ecbb5e79c870",
+    "bytes": 182279,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueWhiteSomeCoolEffectsButWithLongPausesOfNothing.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueWhiteSomeCoolEffectsButWithLongPausesOfNothing.sub",
+    "sha256": "225a40052f3f61a00e6d16f22be8e82e00e5eeeea1e41ec956c9923c5c620f71",
+    "bytes": 808682,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_LionsTouchdown.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_LionsTouchdown.sub",
+    "sha256": "be62812da4a8c18dadd709bd2797322dd608391d42658b5a06391e0963a53c4f",
+    "bytes": 572243,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_MostlyNothingSomeBlueBlinksAtEnd.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_MostlyNothingSomeBlueBlinksAtEnd.sub",
+    "sha256": "0bc4da05fad56e21e684891ca8cdddd7cb610fbfd161989fdd6c9962d3900eac",
+    "bytes": 526065,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_RandomBlueFades.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_RandomBlueFades.sub",
+    "sha256": "7a537cd60b04af179cdd2e14f2a4e8d5bca3e3fc2e523384be02b5cc8e8fc908",
+    "bytes": 124715,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_SynchronzedWhiteBlinksDifferentDurations.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_SynchronzedWhiteBlinksDifferentDurations.sub",
+    "sha256": "6fb1fd08e2d42ede3335dfab0830ff59e81360af6ecb00304aa24bada63f067b",
+    "bytes": 293082,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects.sub",
+    "sha256": "8c95eecc78f05911ab6b6419d5b57baf5616463034e820fd62b2c54dc5f804fb",
+    "bytes": 343512,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects2.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects2.sub",
+    "sha256": "3db0488caecbc47427229e659c069dd12991deed257bdf0ec525072b5599087c",
+    "bytes": 372884,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects3.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects3.sub",
+    "sha256": "8e19dc7c82e436cba3e519b4d2693643f28b660e25075f183ffeb880b5b767f7",
+    "bytes": 35082,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects4.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects4.sub",
+    "sha256": "fee87db532424d6919941aa3eb7d26155815bbae54bec799cb5f72f1e1254ed0",
+    "bytes": 24432,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects5.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects5.sub",
+    "sha256": "11d10866a837b0e2ff65f682305005be86dfcb965ef88d7da661bcdf9e06af20",
+    "bytes": 167051,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects6.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects6.sub",
+    "sha256": "9e373f362741f0fb3485d8b1362c4ae298915e0acff48f0b9ba3c21817270b99",
+    "bytes": 183678,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteGlitter.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteGlitter.sub",
+    "sha256": "9539518265d9b767c50aa7c6e555e10fa0a41fab71e15fa9dab5481f0de8f40a",
+    "bytes": 19557,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteSyncAndRandomBlinks.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteSyncAndRandomBlinks.sub",
+    "sha256": "5085c85b8827ed18b6ac0465bb6340b07ffafea1c35ddffea21e32dd015a5578",
+    "bytes": 640991,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/README.md",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/README.md",
+    "sha256": "ae19b1a889251ab4f6bd7dd86167748507a71ea2c8d32d3dc3f3c3a4861057da",
+    "bytes": 2266,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/gold_fade_in.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/gold_fade_in.sub",
+    "sha256": "81b8a2679e60219218cf991ced72c8d40677cf43bf0722899a89d7e53049e25a",
+    "bytes": 421,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/gold_fast_fade.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/gold_fast_fade.sub",
+    "sha256": "4e0feffb273f903ce92f1098f423f4281063eb93eb8e0262705812006bf16a96",
+    "bytes": 420,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/nothing.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/nothing.sub",
+    "sha256": "ea9ae3ea34e840cbaa3226172ecee0e3d7609cd0acc0b296cec9b873df77bd9c",
+    "bytes": 407,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/rand_blue_fade.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/rand_blue_fade.sub",
+    "sha256": "cc373dd0c8349fed704c9ab258c0abfe28d17006ffcdbf50a514659b9fd5a3e2",
+    "bytes": 395,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/rand_gold_blink.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/rand_gold_blink.sub",
+    "sha256": "1c9d3e15f57c2a1a964bdf1e190de1cb150561df8ce3e00a930a5b08631ef3e8",
+    "bytes": 419,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/rand_gold_fade.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/rand_gold_fade.sub",
+    "sha256": "8d173cb6067f520f6a300f832c9c0a4e9eb8575e70222b573a89454151e03171",
+    "bytes": 419,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/rand_gold_fastfade.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/rand_gold_fastfade.sub",
+    "sha256": "400db8d1ab3a6abbe0b3e08cf2521256927a711ebb1b41cadc7f19fa8fa651ee",
+    "bytes": 419,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/rand_red_fade.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/rand_red_fade.sub",
+    "sha256": "734a4269552c3cdd0b90076e23aaaa4314ff6fc18594e9a6cb0b43b63c487886",
+    "bytes": 413,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/rand_red_fastblink.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/rand_red_fastblink.sub",
+    "sha256": "9e4fec199c56898d88f11eb273a5a7384223e88852b1fe363b8ad24f27c23eee",
+    "bytes": 419,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/rand_red_fastfade.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/rand_red_fastfade.sub",
+    "sha256": "d13d24a2a1efaaa0cc225107fd4ea2c901c9863c33c948cdb2927d06ac86d910",
+    "bytes": 419,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/rand_turq_blink.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/rand_turq_blink.sub",
+    "sha256": "5993cd52ba56f6f00fcf4e8741172d4e4c7a2f99ef42aa39aca32f0303011360",
+    "bytes": 423,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/rand_white_blink.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/rand_white_blink.sub",
+    "sha256": "7153fba0cf12ef7e7405bf6ca8091fbd182cae357b57ca60a4b0ce977f8386c6",
+    "bytes": 453,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/rand_white_fade.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/rand_white_fade.sub",
+    "sha256": "b48bab694c823fcecebf5de81b5a64ef2173e7acee795ba74fec1af9c4c947c6",
+    "bytes": 439,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/rand_white_fastfade.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/rand_white_fastfade.sub",
+    "sha256": "129482951b797c15ac98f3c1385a2ff361d099cccc9ebfd116b7a55f6d1c7291",
+    "bytes": 455,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/white_fastfade.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/white_fastfade.sub",
+    "sha256": "5f327c4ba222562597cc912abdd23444f701f1fce4a042529c85b45dfd9e3bf4",
+    "bytes": 443,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-ir-reverse-engineering/rf/edited_rf_captures/915Mhz/wine_fade_in.sub",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/wine_fade_in.sub",
+    "sha256": "ae1fc7eaeec3d12747fb343354f75ace5233342acb489d07222549af6b01f26a",
+    "bytes": 411,
+    "commit": "b372420e1e1ff818a8d25ba50f0c71e97e62f138"
+  },
+  {
+    "path": "pixmob-wave2-flipper-zero/LICENSE",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/blob/74abc500488eed85fc02632726f4482cbba9be2a/LICENSE",
+    "sha256": "f127a8804692387bdee9a1d0b7b84c847ac50ff3621327ad8886262587bd00e9",
+    "bytes": 1085,
+    "commit": "74abc500488eed85fc02632726f4482cbba9be2a"
+  },
+  {
+    "path": "pixmob-wave2-flipper-zero/PROTOCOL.md",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/blob/74abc500488eed85fc02632726f4482cbba9be2a/PROTOCOL.md",
+    "sha256": "1dc266ec4f80fcc7d125022bb6f444d4decd08e1dcef537ca82e4a81bfe5a28e",
+    "bytes": 3507,
+    "commit": "74abc500488eed85fc02632726f4482cbba9be2a"
+  },
+  {
+    "path": "pixmob-wave2-flipper-zero/generator/generate.py",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/blob/74abc500488eed85fc02632726f4482cbba9be2a/generator/generate.py",
+    "sha256": "e995b6764442c79b67aff26367a587da0240e2342bf76dcba88351cf0d661851",
+    "bytes": 10066,
+    "commit": "74abc500488eed85fc02632726f4482cbba9be2a"
+  },
+  {
+    "path": "pixmob-wave2-flipper-zero/tests/test_generator.py",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/blob/74abc500488eed85fc02632726f4482cbba9be2a/tests/test_generator.py",
+    "sha256": "87b103ab828efa8bcb0b2322144d51cfe091036357cdd6f9841542f1e3397084",
+    "bytes": 2734,
+    "commit": "74abc500488eed85fc02632726f4482cbba9be2a"
+  },
+  {
+    "path": "PixMob_waveband/LICENSE",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/LICENSE",
+    "sha256": "9e1c2dd8c7afade0764da9e070de7bc0e35c336bb34066bccf542681684bef3e",
+    "bytes": 1090,
+    "commit": "82f370d6db40da070f9b525e7914d0498a3fd638"
+  },
+  {
+    "path": "PixMob_waveband/Pixmob_cement/license.txt",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/Pixmob_cement/license.txt",
+    "sha256": "84320b5586d5fdbe098ddbcb04f2128f35ec97a9bc526fccc6b38d97eb1a8fc8",
+    "bytes": 1527,
+    "commit": "82f370d6db40da070f9b525e7914d0498a3fd638"
+  },
+  {
+    "path": "PixMob_waveband/colorBrute/blue_0.list",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/colorBrute/blue_0.list",
+    "sha256": "c8641163a6041e36530f5885e2254fea3de84c6afefad3f7969b49145ab3b25e",
+    "bytes": 983040,
+    "commit": "82f370d6db40da070f9b525e7914d0498a3fd638"
+  },
+  {
+    "path": "PixMob_waveband/colorBrute/blue_1.list",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/colorBrute/blue_1.list",
+    "sha256": "a35ed704a8ad56e5e348325af26e03ffe20aebad1b748a19205def298332ec04",
+    "bytes": 983040,
+    "commit": "82f370d6db40da070f9b525e7914d0498a3fd638"
+  },
+  {
+    "path": "PixMob_waveband/colorBrute/readme.md",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/colorBrute/readme.md",
+    "sha256": "ad23e2fab8db7c2fad960fbd95bd48bc0a8809b9e305b2762116c17ac4d31bcd",
+    "bytes": 1085,
+    "commit": "82f370d6db40da070f9b525e7914d0498a3fd638"
+  },
+  {
+    "path": "PixMob_waveband/Pixmob_cement/pixmob_cement.h",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/Pixmob_cement/pixmob_cement.h",
+    "sha256": "00fd03939517b00ab54431009eb4779efac69c8e98b421dba2f511ba3596a3cb",
+    "bytes": 5738,
+    "commit": "82f370d6db40da070f9b525e7914d0498a3fd638"
+  },
+  {
+    "path": "PixMob_waveband/Pixmob_cement/pixmob_cement.cpp",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/Pixmob_cement/pixmob_cement.cpp",
+    "sha256": "a3f4a1bfa128071d020ed2d943f273f297f49fd1887a490f5a283a9cf3562b76",
+    "bytes": 24284,
+    "commit": "82f370d6db40da070f9b525e7914d0498a3fd638"
+  },
+  {
+    "path": "PixMob_waveband.wiki/transmission.md",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/transmission",
+    "sha256": "a500f9a49c43b8dd5a07fb303c5111b4326d7775a80d29f41c955880a9dff834",
+    "bytes": 328,
+    "commit": "603c571750dc9ef5a4d43bd7851fa0f973a9e0a5"
+  },
+  {
+    "path": "PixMob_waveband.wiki/6b8b-line-code.mediawiki",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/6b8b-line-code",
+    "sha256": "c8b2f3312c9b6bf3f8e1536483be7c7810c7ed4deb9dc192cd53ab216353b9ed",
+    "bytes": 1363,
+    "commit": "603c571750dc9ef5a4d43bd7851fa0f973a9e0a5"
+  },
+  {
+    "path": "PixMob_waveband.wiki/checksum.md",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/checksum",
+    "sha256": "50d6d7b8f813d921c3cdddd5583cc52ed6acd5f4ac99373795a30df40198163a",
+    "bytes": 175,
+    "commit": "603c571750dc9ef5a4d43bd7851fa0f973a9e0a5"
+  },
+  {
+    "path": "PixMob_waveband.wiki/mode.md",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/mode",
+    "sha256": "5ba190df65daf1ce8a02071f07650cf2795d1a2cf9ffb5a1b0cf6fbdaa89580c",
+    "bytes": 4149,
+    "commit": "603c571750dc9ef5a4d43bd7851fa0f973a9e0a5"
+  },
+  {
+    "path": "PixMob_waveband.wiki/RF.md",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/RF",
+    "sha256": "0de35fcc1b7407e79a842281a163caa0b7442ca0119c42ff78a59127f57f44ef",
+    "bytes": 750,
+    "commit": "603c571750dc9ef5a4d43bd7851fa0f973a9e0a5"
+  },
+  {
+    "path": "PixMob_waveband.wiki/EEprom.md",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/EEprom",
+    "sha256": "96723df117e117a9131dd4e83a2111b14ec4cb7b45b51c92c2b7c553304535b2",
+    "bytes": 2509,
+    "commit": "603c571750dc9ef5a4d43bd7851fa0f973a9e0a5"
+  },
+  {
+    "path": "esphome-pixmob/LICENSE",
+    "url": "https://github.com/bharvey88/esphome-pixmob/blob/f10f4d19ff2639eb4b1d13de38b4e5943bb51e74/LICENSE",
+    "sha256": "d5a1a07828488b8edfec3680eda4b6abe7b0d5b5560f9e13ffba43a53d455d9b",
+    "bytes": 1624,
+    "commit": "f10f4d19ff2639eb4b1d13de38b4e5943bb51e74"
+  },
+  {
+    "path": "esphome-pixmob/components/pixmob/pixmob_light.cpp",
+    "url": "https://github.com/bharvey88/esphome-pixmob/blob/f10f4d19ff2639eb4b1d13de38b4e5943bb51e74/components/pixmob/pixmob_light.cpp",
+    "sha256": "6369ee49b7598198c6fad963c130688a5b859d20cb76892da4fa5125afccab2b",
+    "bytes": 5605,
+    "commit": "f10f4d19ff2639eb4b1d13de38b4e5943bb51e74"
+  },
+  {
+    "path": "pixmob-studio/LICENSE",
+    "url": "https://github.com/ximloke/pixmob-studio/blob/cbda0d6a214a8e1cf212e71cf3ff1d7c3eaf3425/LICENSE",
+    "sha256": "6fdce99e79e44a3d924aa15a710295bc9ebc2a213ea8d1e68859c766b990b0d0",
+    "bytes": 1085,
+    "commit": "cbda0d6a214a8e1cf212e71cf3ff1d7c3eaf3425"
+  },
+  {
+    "path": "guus-17-waveforms.json",
+    "url": "https://github.com/Guus245/pixmob-rf-controller/blob/5ad7716d36a2c146e75e52e2baba46694701257f/pixmob_hackrf.py",
+    "sha256": "77abdae9c8f0476729221f2fef95d21fe3a85a056fbf74aa8bda59eb71b1ab50",
+    "bytes": 11526,
+    "commit": "5ad7716d36a2c146e75e52e2baba46694701257f",
+    "source_git_blob": "768f865a462b148963700acdad9708be488e275d",
+    "source_checkout_sha256": "0925bd341c028fbde555d9205ba8b13aa2d47076561cbc877a0d5682faa11ba4",
+    "derivation": "Python AST literal values from top-level CMD_ assignments containing fewer than 75 durations, excluding CMD_RAND_TURQ_BLINK and CMD_RAND_TURQ_WHITE_BLINK (combo category). 17 arrays, source code was not executed."
+  },
+  {
+    "path": "tourmaline_868.zip",
+    "url": "https://github.com/user-attachments/files/34555758/tourmaline_868.zip",
+    "sha256": "42c192f92f08946a400fbc0127bd4e418896c48ab4f369fc985e2f47bc909213",
+    "bytes": 37471,
+    "commit": null
+  },
+  {
+    "path": "tourmaline.py",
+    "url": "https://github.com/user-attachments/files/34555763/tourmaline.py",
+    "sha256": "3c8e6bb4acc8e3e4ee72febcc86db81adbafc5afd553ff3c8499940593adb3e8",
+    "bytes": 4280,
+    "commit": null
+  },
+  {
+    "path": "test_tourmaline.py",
+    "url": "https://github.com/user-attachments/files/34555765/test_tourmaline.py",
+    "sha256": "f201cb44b1f17e59bbdac7359d82cfb2386b512cacdf1800aacd8281ca83bb56",
+    "bytes": 3922,
+    "commit": null
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "stage": "blind",
+  "name": "purple",
+  "dispatch_ns": 864899078000000,
+  "corrected": [
+    145.0,
+    204.0,
+    543.0
+  ],
+  "n": 30,
+  "clear_max": 821,
+  "clear_min": 820,
+  "coefficients": [
+    0.195648734219007,
+    0.0,
+    0.9939424671020116
+  ],
+  "relative_residual": 1.4653963492823235e-05,
+  "intended_ratio": 0.19684110569241522,
+  "passed": true
+}

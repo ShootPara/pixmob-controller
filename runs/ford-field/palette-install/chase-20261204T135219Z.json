@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-04T13:52:19.792562+00:00",
+  "device": "Flipper Zero",
+  "verified_by": "byte-for-byte SD readback",
+  "files": [
+    {
+      "sha256": "37a70b1812e8f644c94f1cc308a65a1ed66f600312d9d1814176ab65eb42c4c2",
+      "duration_s": 1.6499,
+      "frequency_hz": 915000000,
+      "size": 2670,
+      "path": "/ext/subghz/Ford_Field/rgb-chase.sub"
+    }
+  ]
+}

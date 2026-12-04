@@ -1,0 +1,233 @@
+[
+  {
+    "id": "SUP01",
+    "title": "PixMob Waveband product",
+    "url": "https://pixmob.com/products/led-wristbands/waveband",
+    "kind": "manufacturer",
+    "language": "en",
+    "access_status": "full_page_read",
+    "key_findings": "Manufacturer explicitly identifies Waveband as RF; current listing describes two RGB LEDs.",
+    "limitations": "Marketing family page, not Tourmaline pinout or packet specification.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP02",
+    "title": "PixMob Waveband 4 product",
+    "url": "https://pixmob.com/products/led-wristbands/waveband4",
+    "kind": "manufacturer",
+    "language": "en",
+    "access_status": "page_opened_relevant_extract_read",
+    "key_findings": "RF product family, useful identification context.",
+    "limitations": "Does not establish exact PCB, crystal, or regional packet compatibility.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP03",
+    "title": "CMT2210LH datasheet v0.7",
+    "url": "https://www.hoperf.com/uploads/CMT2210LH_Datasheet_EN-V0.7-250915_1757984208.pdf",
+    "kind": "manufacturer_datasheet",
+    "language": "en",
+    "access_status": "full_pdf_retrieved",
+    "key_findings": "OOK receiver; crystal table pairs 26.1522 MHz with nominal 915 MHz; pin and RF reference information.",
+    "limitations": "The local U3 identification remains probable rather than proven; do not promote datasheet pinout to verified local connectivity.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP04",
+    "title": "CC1101 product and datasheet",
+    "url": "https://www.ti.com/product/CC1101",
+    "kind": "manufacturer_datasheet",
+    "language": "en",
+    "access_status": "full_page_read",
+    "key_findings": "Chip supports ASK/OOK and 779-928 MHz among its ranges.",
+    "limitations": "Module matching network and antenna can be band-specific; chip capability alone does not qualify a board.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP05",
+    "title": "SX1276 product",
+    "url": "https://www.semtech.com/products/wireless-rf/lora-connect/sx1276",
+    "kind": "manufacturer_datasheet",
+    "language": "en",
+    "access_status": "full_page_read",
+    "key_findings": "Modulation options include OOK as well as LoRa.",
+    "limitations": "An RFM95 demonstration does not imply the PixMob protocol uses LoRa.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP06",
+    "title": "US10863607B2 projection systems patent",
+    "url": "https://patents.google.com/patent/US10863607B2/en",
+    "kind": "patent_primary_document",
+    "language": "en",
+    "access_status": "relevant_sections_read",
+    "key_findings": "Optical signaling example derives 694.44 us at 1440 bit/s with 38 kHz carrier; run-length constraints discussed.",
+    "limitations": "Patent describes alternatives and illustrative embodiments, not a complete shipping protocol or RF decoder specification.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP07",
+    "title": "PixMob School protocol slides",
+    "url": "https://academy.uat.pixmob.com/app/uploads/2022/05/2.PixMob-School-Intro-to-PixMob-Part-2-PM-Protocol-Reduce.pdf",
+    "kind": "manufacturer_training",
+    "language": "en",
+    "access_status": "search_excerpt_only_fetch_failed",
+    "key_findings": "Indexed excerpt describes command-based light pulses with each cue carrying sufficient parameters; slide revision June 16 2020.",
+    "limitations": "Web fetch returned 502 and direct download failed. Full slides not reviewed; not a raw packet specification.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP08",
+    "title": "WaveNode FCC filing",
+    "url": "https://fccid.io/2ADS4WAVENODE",
+    "kind": "manufacturer_regulatory_filing_mirror",
+    "language": "en",
+    "access_status": "filing_index_read",
+    "key_findings": "915 MHz transmitter filing; manual, internal photographs and report linked.",
+    "limitations": "Index is a mirror of primary filing. Different device from receiver wristband. Confidential exhibits not retrieved.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP09",
+    "title": "Adjustable Wave Node FCC filing",
+    "url": "https://fccid.io/2ADS4-ADJWAVENODE",
+    "kind": "manufacturer_regulatory_filing_mirror",
+    "language": "en",
+    "access_status": "filing_index_read",
+    "key_findings": "915.2 MHz transmitter filing; manual and test-report landing pages inspected.",
+    "limitations": "Transmitter identity/frequency does not prove the target receiver center frequency.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP10",
+    "title": "WaveNode Gen 2 FCC filing",
+    "url": "https://fccid.io/2ADS4WAVENODEG2",
+    "kind": "manufacturer_regulatory_filing_mirror",
+    "language": "en",
+    "access_status": "filing_index_read",
+    "key_findings": "922.3 MHz transmitter filing and exhibit pointers.",
+    "limitations": "Does not establish 922 MHz for the target's 26.1522 MHz crystal.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP11",
+    "title": "Wave Node user manual exhibit",
+    "url": "https://fccid.io/2ADS4-ADJWAVENODE/User-Manual/Users-Manual-6586277",
+    "kind": "manufacturer_regulatory_manual",
+    "language": "en",
+    "access_status": "landing_page_read",
+    "key_findings": "Pointer to manufacturer operating manual.",
+    "limitations": "Full PDF not reviewed.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP12",
+    "title": "Wave Node test report exhibit",
+    "url": "https://fccid.io/2ADS4-ADJWAVENODE/Test-Report/Test-Report-6586273",
+    "kind": "regulatory_test_report",
+    "language": "en",
+    "access_status": "landing_page_read",
+    "key_findings": "Pointer to RF emissions/test evidence.",
+    "limitations": "Full report not reviewed; not a decoder.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP13",
+    "title": "PixMob WASH 3.5 user guide",
+    "url": "https://fccid.io/m/dc1f57eee54c9f2431a92cb856890f91ffcec19eb17ce9b400a5278abdf024dc.pdf",
+    "kind": "manufacturer_manual",
+    "language": "en",
+    "access_status": "search_excerpt_only",
+    "key_findings": "IR fixture guide includes Auto/Pro2 mode selection.",
+    "limitations": "Manual for transmitter controls, not a verified wristband packet decoder.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP14",
+    "title": "PixMob controllers brochure",
+    "url": "https://exhibitorsearch.messefrankfurt.com/images/original/mics/10000005202401/0015034692/1705949668189_1320080405.pdf",
+    "kind": "manufacturer_brochure",
+    "language": "en",
+    "access_status": "search_excerpt_only",
+    "key_findings": "Separates DMX-controlled IR wash/moving heads and RF nodes.",
+    "limitations": "Catalog context only; full brochure not reviewed.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP15",
+    "title": "Wristbandito CrowdSync reverse engineering",
+    "url": "https://fkfd.me/projects/wristbandito/",
+    "kind": "first_person_adjacent_project",
+    "language": "en",
+    "access_status": "search_excerpt_read",
+    "key_findings": "Separate-brand example identifies CMT2210LH with a 27.1412 MHz crystal.",
+    "limitations": "CrowdSync, not PixMob. Useful anti-conflation pointer; no compatibility claim.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP16",
+    "title": "OpenAI model selection",
+    "url": "https://learn.chatgpt.com/docs/model-selection",
+    "kind": "workflow_guidance",
+    "language": "en",
+    "access_status": "full_page_read",
+    "key_findings": "Used Astra for demanding protocol analysis and Sol for multi-source research.",
+    "limitations": "Guidance informed staffing; not PixMob evidence.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP17",
+    "title": "OpenAI subagents guidance",
+    "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+    "kind": "workflow_guidance",
+    "language": "en",
+    "access_status": "page_opened",
+    "key_findings": "Reference for delegated independent subtasks and supervisor workflow.",
+    "limitations": "Not PixMob evidence.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP18",
+    "title": "SkyThes XIAO ESP32-C6 controller",
+    "url": "https://github.com/SkyThes/PixMob-bracelet-ESP32-C6-Controller",
+    "kind": "implementation_readme",
+    "language": "en",
+    "access_status": "full_readme_read",
+    "key_findings": "Reports a SPI initialization/detection issue on ESP32-C6 and an 868.49 MHz CEMENT controller.",
+    "limitations": "Frequency is an implementation setting, not a universal EU center; no independent bench retest.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP19",
+    "title": "Finnish PixMob goal lights",
+    "url": "https://github.com/KalleLan/PixmobOhjaus",
+    "kind": "implementation_readme",
+    "language": "fi",
+    "access_status": "full_readme_read_translated",
+    "key_findings": "CEMENT V1.1r3, 24.8117 MHz crystal, 868.415 MHz ESP32/CC1101 goal-light controller; derives from existing protocol work.",
+    "limitations": "Wake duration and radio policy statements are project-specific; not validated here.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP20",
+    "title": "GitHub PixMob repository search",
+    "url": "https://api.github.com/search/repositories?q=pixmob&per_page=100&sort=stars",
+    "kind": "discovery_inventory",
+    "language": "en",
+    "access_status": "full_api_response_saved",
+    "key_findings": "63 non-fork search matches at collection time, including unrelated name collisions.",
+    "limitations": "Search matches are not 63 independent successful projects.",
+    "accessed_date": "2026-11-28"
+  },
+  {
+    "id": "SUP21",
+    "title": "GitHub PixMob forks search",
+    "url": "https://api.github.com/search/repositories?q=pixmob+fork%3Aonly&per_page=100&sort=updated",
+    "kind": "discovery_inventory",
+    "language": "en",
+    "access_status": "two_api_pages_saved",
+    "key_findings": "127 fork matches inventoried in two pages.",
+    "limitations": "Metadata only; forks are not independently read, tested, or credited as separate discoveries.",
+    "accessed_date": "2026-11-28"
+  }
+]

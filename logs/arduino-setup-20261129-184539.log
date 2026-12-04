@@ -1,0 +1,29 @@
+**********************
+PowerShell transcript start
+Start time: 20261129184539
+Configuration Name: 
+$ErrorActionPreference='Stop'
+$cliPath='arduino-cli'
+$logPath='logs/arduino-setup-' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '.log'
+Start-Transcript -LiteralPath $logPath | Out-Null
+try {
+& $cliPath core update-index
+if ($LASTEXITCODE -ne 0) { throw "core update-index failed: $LASTEXITCODE" }
+& $cliPath core install arduino:avr
+if ($LASTEXITCODE -ne 0) { throw "core install failed: $LASTEXITCODE" }
+& $cliPath lib update-index
+if ($LASTEXITCODE -ne 0) { throw "lib update-index failed: $LASTEXITCODE" }
+& $cliPath lib install 'Adafruit APDS9960 Library'
+if ($LASTEXITCODE -ne 0) { throw "lib install failed: $LASTEXITCODE" }
+Write-Output "SETUP_LOG=$logPath"
+} finally { Stop-Transcript | Out-Null }
+**********************
+
+
+
+
+SETUP_LOG=logs/arduino-setup-20261129-184539.log
+**********************
+PowerShell transcript end
+End time: 20261129184552
+**********************

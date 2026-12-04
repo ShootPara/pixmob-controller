@@ -1,0 +1,9 @@
+{"utc": "2026-12-04T12:34:44.361160+00:00", "host_ns": 863652828000000, "event": "precondition-red", "trial": "1"}
+{"utc": "2026-12-04T12:34:48.779483+00:00", "host_ns": 863657234000000, "event": "dispatch-sham", "trial": "1"}
+{"utc": "2026-12-04T12:34:53.278060+00:00", "host_ns": 863661734000000, "event": "precondition-red", "trial": "2"}
+{"utc": "2026-12-04T12:34:57.698043+00:00", "host_ns": 863666156000000, "event": "dispatch-off", "trial": "2"}
+{"utc": "2026-12-04T12:35:02.188026+00:00", "host_ns": 863670656000000, "event": "precondition-red", "trial": "3"}
+{"utc": "2026-12-04T12:35:06.614739+00:00", "host_ns": 863675078000000, "event": "dispatch-sham", "trial": "3"}
+{"utc": "2026-12-04T12:35:11.122804+00:00", "host_ns": 863679578000000, "event": "precondition-red", "trial": "4"}
+{"utc": "2026-12-04T12:35:15.545059+00:00", "host_ns": 863684000000000, "event": "dispatch-off", "trial": "4"}
+{"utc": "2026-12-04T12:35:20.033738+00:00", "host_ns": 863688500000000, "event": "final-off", "trial": null}

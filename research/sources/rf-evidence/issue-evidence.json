@@ -1,0 +1,146 @@
+[
+  {
+    "id": "RF-T59",
+    "public_source": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/59",
+    "api_url": "https://api.github.com/repos/danielweidman/pixmob-ir-reverse-engineering/issues/59",
+    "github_id": 3374045328,
+    "public_author": "tribakzero",
+    "created_utc": "2025-09-02T00:59:03Z",
+    "updated_utc": "2026-11-08T21:43:14Z",
+    "state": "open",
+    "article_body_sha256": "58f75c8be820d25e1fdd81208dcba95ddddb18b1e37adfe28f0212f505ae66d9",
+    "read_on": "2026-11-28 US Eastern",
+    "finding": [
+      "-009A-AA-1-2 Shakira band photographed."
+    ],
+    "limit": [
+      "Different suffix from target. Opening post asks for help."
+    ]
+  },
+  {
+    "id": "RF-T59E",
+    "public_source": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/59#issuecomment-4537780849",
+    "api_url": "https://api.github.com/repos/danielweidman/pixmob-ir-reverse-engineering/issues/comments/4537780849",
+    "github_id": 4537780849,
+    "public_author": "poolster",
+    "created_utc": "2026-05-25T22:51:19Z",
+    "updated_utc": "2026-05-27T23:06:41Z",
+    "state": null,
+    "article_body_sha256": "c09372b8ddeff63036bcb10df191992a0e97ed43557bd7c865a2c1ed365e1aac",
+    "read_on": "2026-11-28 US Eastern",
+    "finding": [
+      "Pin-5 square wave at 868.4 MHz, current profile, RFM95 FIFO bytes and flash."
+    ],
+    "limit": [
+      "Author gives no full EU label or calibrated passband. US crystal transcription disputed."
+    ]
+  },
+  {
+    "id": "RF-T2",
+    "public_source": "https://github.com/weeknds/pixmob-wave2-flipper-zero/issues/2",
+    "api_url": "https://api.github.com/repos/weeknds/pixmob-wave2-flipper-zero/issues/2",
+    "github_id": 6275926570,
+    "public_author": "macolmenerori",
+    "created_utc": "2026-11-08T21:39:28Z",
+    "updated_utc": "2026-11-08T21:39:28Z",
+    "state": "open",
+    "article_body_sha256": "6180dc462f2d70473f993a3859531828dc56f608076d2e96d9f284d235e1b1d6",
+    "read_on": "2026-11-28 US Eastern",
+    "finding": [
+      "Negative Wave2 result, positive red with pause, all 20 quick files tested."
+    ],
+    "limit": [
+      "One European band, no venue capture, no US hardware, one-press colors incompletely tested."
+    ]
+  },
+  {
+    "id": "RF-CCRC",
+    "public_source": "https://github.com/sueppchen/PixMob_waveband/issues/4#issuecomment-2096480721",
+    "api_url": "https://api.github.com/repos/sueppchen/PixMob_waveband/issues/comments/2096480721",
+    "github_id": 2096480721,
+    "public_author": "Serge-45",
+    "created_utc": "2024-05-06T16:46:49Z",
+    "updated_utc": "2024-05-07T06:43:45Z",
+    "state": null,
+    "article_body_sha256": "57cfbc50e700dfb342b22fbdb55d521dad1a035320e0a41893bafbd5b7319fc8",
+    "read_on": "2026-11-28 US Eastern",
+    "finding": [
+      "Reversed/forward parameters and recurrence over encoded bytes."
+    ],
+    "limit": [
+      "Earlier thread posts include discarded hypotheses."
+    ]
+  },
+  {
+    "id": "RF-C9",
+    "public_source": "https://github.com/sueppchen/PixMob_waveband/issues/9",
+    "api_url": "https://api.github.com/repos/sueppchen/PixMob_waveband/issues/9",
+    "github_id": 4554237971,
+    "public_author": "poolster",
+    "created_utc": "2026-05-30T11:26:01Z",
+    "updated_utc": "2026-05-31T16:45:53Z",
+    "state": "open",
+    "article_body_sha256": "b9b9e9c200cec022da5853de75daeda7c996a1683bd2ece0bb3d5de324741642",
+    "read_on": "2026-11-28 US Eastern",
+    "finding": [
+      "Known waveforms worked while generated CRC initially failed. Author gives working byte conventions."
+    ],
+    "limit": [
+      "Same contributor as #59, so these reports are correlated."
+    ]
+  },
+  {
+    "id": "RF-C7",
+    "public_source": "https://github.com/sueppchen/PixMob_waveband/issues/7",
+    "api_url": "https://api.github.com/repos/sueppchen/PixMob_waveband/issues/7",
+    "github_id": 2312807775,
+    "public_author": "logicallysynced",
+    "created_utc": "2024-05-23T12:34:08Z",
+    "updated_utc": "2024-05-30T19:15:02Z",
+    "state": "open",
+    "article_body_sha256": "36f20961e49a6d298f47b9d21ee266e6cf009f9a73db42357a417a001b6cad03",
+    "read_on": "2026-11-28 US Eastern",
+    "finding": [
+      "Replacement radio/level shifter gave spotty 10\u201320 cm. Author calls times-crystal an estimate."
+    ],
+    "limit": [
+      "Cause not established."
+    ]
+  },
+  {
+    "id": "RF-AP",
+    "public_source": "https://github.com/sueppchen/PixMob_waveband/issues/10",
+    "api_url": "https://api.github.com/repos/sueppchen/PixMob_waveband/issues/10",
+    "github_id": 6598974213,
+    "public_author": "ximloke",
+    "created_utc": "2026-11-25T06:52:03Z",
+    "updated_utc": "2026-11-25T07:16:54Z",
+    "state": "open",
+    "article_body_sha256": "a050a4a8a5c268420dd437e45efc6ba1823a59957ff1d8c27dfabd189d9d4cb2",
+    "read_on": "2026-11-28 US Eastern",
+    "finding": [
+      "One owner reports 922.36 MHz at up to 3 m and offers offset-aware formula."
+    ],
+    "limit": [
+      "One high-band frequency, one trial per distance, no SDR or center measurement."
+    ]
+  },
+  {
+    "id": "RF-MAJR",
+    "public_source": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/43#issuecomment-1769797180",
+    "api_url": "https://api.github.com/repos/danielweidman/pixmob-ir-reverse-engineering/issues/comments/1769797180",
+    "github_id": 1769797180,
+    "public_author": "MajedAbouhatab",
+    "created_utc": "2023-10-19T02:37:46Z",
+    "updated_utc": "2023-10-19T02:37:46Z",
+    "state": null,
+    "article_body_sha256": "fd9089e9755c3e15edbc2d7c3acbc7a853bc2734f06c82228ca8e7d0d3ffb9a9",
+    "read_on": "2026-11-28 US Eastern",
+    "finding": [
+      "LoRa-capable board controlled a PixMob using OOK signals."
+    ],
+    "limit": [
+      "No model match or field-strength measurement."
+    ]
+  }
+]

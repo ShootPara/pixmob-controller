@@ -1,0 +1,1600 @@
+[
+  {
+    "full_name": "danielweidman/pixmob-ir-reverse-engineering",
+    "html_url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering",
+    "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+    "default_branch": "main",
+    "pushed_at": "2026-02-06T04:19:57Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:06.692212+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/danielweidman/pixmob-ir-reverse-engineering/main/README.md",
+    "local_path": "sources/repository-readmes/danielweidman__pixmob-ir-reverse-engineering.md",
+    "sha256": "175348c57ff5b1c4550f720cff140244fce80a0f3b96c83f535140bc3577da24",
+    "bytes": 20072,
+    "commit": "f2462f84e9a23a118b5e1f1e7b8f227521f0f61f",
+    "pinned_url": "https://raw.githubusercontent.com/danielweidman/pixmob-ir-reverse-engineering/f2462f84e9a23a118b5e1f1e7b8f227521f0f61f/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "danielweidman/flipper-pixmob-ir-codes",
+    "html_url": "https://github.com/danielweidman/flipper-pixmob-ir-codes",
+    "description": "Control your PixMob wristbands at home with a Flipper Zero",
+    "default_branch": "main",
+    "pushed_at": "2026-06-14T15:01:58Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:06.692212+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/danielweidman/flipper-pixmob-ir-codes/main/README.md",
+    "local_path": "sources/repository-readmes/danielweidman__flipper-pixmob-ir-codes.md",
+    "sha256": "d7da63f07d35f4971aadfa4147a20502e78f8087bce0b7bc8f64b303cc198c53",
+    "bytes": 1523,
+    "commit": "751ea95cae4e934ceeabc88ef08307934d9aa741",
+    "pinned_url": "https://raw.githubusercontent.com/danielweidman/flipper-pixmob-ir-codes/751ea95cae4e934ceeabc88ef08307934d9aa741/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "jamesw343/PixMob_IR",
+    "html_url": "https://github.com/jamesw343/PixMob_IR",
+    "description": "PixMob IR Reverse Engineering",
+    "default_branch": "master",
+    "pushed_at": "2025-01-22T07:32:29Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:06.694217+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/jamesw343/PixMob_IR/master/README.md",
+    "local_path": "sources/repository-readmes/jamesw343__PixMob_IR.md",
+    "sha256": "ada6db86c2c0efc5eedf2c660e0cd38a0f8103530b13740dd676b60d2645bdab",
+    "bytes": 4223,
+    "commit": "2002f8b8c6689fbdb27ba6cc3601c0c6c1bbf7f7",
+    "pinned_url": "https://raw.githubusercontent.com/jamesw343/PixMob_IR/2002f8b8c6689fbdb27ba6cc3601c0c6c1bbf7f7/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "HFO4/pixmob-web-controller",
+    "html_url": "https://github.com/HFO4/pixmob-web-controller",
+    "description": "Controller your Pixmob IR band using Web UI and IR Blaster on your phone.",
+    "default_branch": "master",
+    "pushed_at": "2024-03-24T14:42:00Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:06.694217+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/HFO4/pixmob-web-controller/master/README.md",
+    "local_path": "sources/repository-readmes/HFO4__pixmob-web-controller.md",
+    "sha256": "2bed6703e5034693ef11c4d6fc99cf91f611ba87f0a2c10e17cee2fc92f04cfa",
+    "bytes": 885,
+    "commit": "980fcd1f458020b127af2d4a979b090d323babae",
+    "pinned_url": "https://raw.githubusercontent.com/HFO4/pixmob-web-controller/980fcd1f458020b127af2d4a979b090d323babae/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "yeokm1/ndp2019-wristband-teardown",
+    "html_url": "https://github.com/yeokm1/ndp2019-wristband-teardown",
+    "description": "Tear-down effort of the Pixmob wristband used in NDP2019.",
+    "default_branch": "master",
+    "pushed_at": "2019-08-05T13:36:14Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:06.694217+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/yeokm1/ndp2019-wristband-teardown/master/README.md",
+    "local_path": "sources/repository-readmes/yeokm1__ndp2019-wristband-teardown.md",
+    "sha256": "866077596bd3f06e42e3d7a5f98e5d2a571f4b982e52f7fbb4fd7a2ff6f3ac8e",
+    "bytes": 2773,
+    "commit": "a9ac18b40efd482cdfeda8a07b9d85f1f1ce6b6f",
+    "pinned_url": "https://raw.githubusercontent.com/yeokm1/ndp2019-wristband-teardown/a9ac18b40efd482cdfeda8a07b9d85f1f1ce6b6f/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "MustBeArt/PIXMOB-reversing",
+    "html_url": "https://github.com/MustBeArt/PIXMOB-reversing",
+    "description": "Work to reverse engineer PIXMOB BLE LED bracelets",
+    "default_branch": "master",
+    "pushed_at": "2018-03-05T13:25:43Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:06.966928+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/MustBeArt/PIXMOB-reversing/master/README.md",
+    "local_path": "sources/repository-readmes/MustBeArt__PIXMOB-reversing.md",
+    "sha256": "d13b822f71430ce0a36bf86d47dc88a96e43b678e8958d995e6546541bfc0c4d",
+    "bytes": 8582,
+    "commit": "3da3b016e664d5891a94218806d2b2faeb27d38c",
+    "pinned_url": "https://raw.githubusercontent.com/MustBeArt/PIXMOB-reversing/3da3b016e664d5891a94218806d2b2faeb27d38c/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "yeokm1/reverse-engineering-ndp2016-wristband",
+    "html_url": "https://github.com/yeokm1/reverse-engineering-ndp2016-wristband",
+    "description": "Schematics of the reverse engineered Pixmob wristband used in NDP2016. Sample IR brute-force code is available but has not been fully tested in practice.",
+    "default_branch": "master",
+    "pushed_at": "2016-09-01T02:42:37Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:06.966928+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/yeokm1/reverse-engineering-ndp2016-wristband/master/README.md",
+    "local_path": "sources/repository-readmes/yeokm1__reverse-engineering-ndp2016-wristband.md",
+    "sha256": "bfea8a5441d310996874287efd3ef0033b92b865fb96ce10361ae73d1e153149",
+    "bytes": 3335,
+    "commit": "1baa1aee0ac80ee1d0287e0c178fa26da0eba40d",
+    "pinned_url": "https://raw.githubusercontent.com/yeokm1/reverse-engineering-ndp2016-wristband/1baa1aee0ac80ee1d0287e0c178fa26da0eba40d/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "drneox/pixmob-music-rhythm",
+    "html_url": "https://github.com/drneox/pixmob-music-rhythm",
+    "description": "project for sync your PixMob wristbands with the music",
+    "default_branch": "main",
+    "pushed_at": "2022-12-13T22:22:16Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:06.966928+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/drneox/pixmob-music-rhythm/main/README.md",
+    "local_path": "sources/repository-readmes/drneox__pixmob-music-rhythm.md",
+    "sha256": "0dfd7c9ff0b2407d6113cf0612efe8728d38af65ad2aa2a44d3d61879954fb56",
+    "bytes": 875,
+    "commit": "86a2a4583f1ea99f2b06cfe923810eb952f77515",
+    "pinned_url": "https://raw.githubusercontent.com/drneox/pixmob-music-rhythm/86a2a4583f1ea99f2b06cfe923810eb952f77515/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "sueppchen/PixMob_waveband",
+    "html_url": "https://github.com/sueppchen/PixMob_waveband",
+    "description": "reverse engineering pixmob RF enabled waveband",
+    "default_branch": "main",
+    "pushed_at": "2024-06-10T21:17:21Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:06.976575+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/sueppchen/PixMob_waveband/main/README.md",
+    "local_path": "sources/repository-readmes/sueppchen__PixMob_waveband.md",
+    "sha256": "96c7717c3d4a7afc957ab6fe649dc6e4a1c6b50a0336f1261fdd20362e2667b1",
+    "bytes": 2222,
+    "commit": "82f370d6db40da070f9b525e7914d0498a3fd638",
+    "pinned_url": "https://raw.githubusercontent.com/sueppchen/PixMob_waveband/82f370d6db40da070f9b525e7914d0498a3fd638/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "weeknds/pixmob-wave2-flipper-zero",
+    "html_url": "https://github.com/weeknds/pixmob-wave2-flipper-zero",
+    "description": "Control PixMob Wave2 / Waveband 2 RF LED wristbands with a Flipper Zero — ready-to-use 868.415 MHz Sub-GHz files, 20 colors and a persistent OFF, no external radio module.",
+    "default_branch": "main",
+    "pushed_at": "2026-08-10T01:33:11Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:06.976575+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/weeknds/pixmob-wave2-flipper-zero/main/README.md",
+    "local_path": "sources/repository-readmes/weeknds__pixmob-wave2-flipper-zero.md",
+    "sha256": "43bacb7c26dd34aa52d39187364e1cfd0e376af05c4983848aebb380751290c2",
+    "bytes": 10060,
+    "commit": "115582daed645e962d28e9823d4a66b9e438bad4",
+    "pinned_url": "https://raw.githubusercontent.com/weeknds/pixmob-wave2-flipper-zero/115582daed645e962d28e9823d4a66b9e438bad4/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "cra0/Pixmob-IR-Reversing",
+    "html_url": "https://github.com/cra0/Pixmob-IR-Reversing",
+    "description": "Research into Pixmob's IR LED concert bracelets",
+    "default_branch": "master",
+    "pushed_at": "2025-01-31T12:00:29Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.119593+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/cra0/Pixmob-IR-Reversing/master/README.md",
+    "local_path": "sources/repository-readmes/cra0__Pixmob-IR-Reversing.md",
+    "sha256": "553fc944f9d41b5ea9078f74d9d56fbd720fa94ef8b2297230b77eab4d8ce150",
+    "bytes": 6739,
+    "commit": "28d86e9c00aca4f7dde00554233b630ea8d1e149",
+    "pinned_url": "https://raw.githubusercontent.com/cra0/Pixmob-IR-Reversing/28d86e9c00aca4f7dde00554233b630ea8d1e149/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+    "html_url": "https://github.com/MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+    "description": "\"If I have seen further, it is by standing on the shoulders of Giants.\" - Sir Isaac Newton",
+    "default_branch": "main",
+    "pushed_at": "2024-06-03T02:56:44Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.119593+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101/main/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101/main/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101/main/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101/main/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101/main/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "wouterdedroog/pixxy",
+    "html_url": "https://github.com/wouterdedroog/pixxy",
+    "description": "Pixxy is a RP-Pico&MicroPython based remote control for PixMob bracelets.",
+    "default_branch": "main",
+    "pushed_at": "2024-10-06T19:02:25Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.135224+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/wouterdedroog/pixxy/main/README.md",
+    "local_path": "sources/repository-readmes/wouterdedroog__pixxy.md",
+    "sha256": "2f0bf3ee95bdcf73f6115ef0d5207aa880d72805eefc797e60518077ab4013c0",
+    "bytes": 3309,
+    "commit": "cf06d305b861f4f5edf7e6a020ca33a3fc9e71c3",
+    "pinned_url": "https://raw.githubusercontent.com/wouterdedroog/pixxy/cf06d305b861f4f5edf7e6a020ca33a3fc9e71c3/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "cja1/PixMob-Arduino-IR-Transmitter",
+    "html_url": "https://github.com/cja1/PixMob-Arduino-IR-Transmitter",
+    "description": "PixMob Arduino IR Transmitter",
+    "default_branch": "main",
+    "pushed_at": "2024-09-22T08:23:24Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:07.135224+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/cja1/PixMob-Arduino-IR-Transmitter/main/README.md",
+    "local_path": "sources/repository-readmes/cja1__PixMob-Arduino-IR-Transmitter.md",
+    "sha256": "eb80ab894019daa2e17e7b654214c98069f2895241606aae676ca3539fab6345",
+    "bytes": 2595,
+    "commit": "8de60583a24d5f7563923731e3e26ac7c6ce232d",
+    "pinned_url": "https://raw.githubusercontent.com/cja1/PixMob-Arduino-IR-Transmitter/8de60583a24d5f7563923731e3e26ac7c6ce232d/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "lucasbustamante/Pixmob",
+    "html_url": "https://github.com/lucasbustamante/Pixmob",
+    "description": "Controlador arduino do PIXMOB (coldplay)",
+    "default_branch": "main",
+    "pushed_at": "2023-12-12T03:59:37Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.151005+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/lucasbustamante/Pixmob/main/README.md",
+    "local_path": "sources/repository-readmes/lucasbustamante__Pixmob.md",
+    "sha256": "405fa68b1981c334bbcd971971d43a32c0f7533c86cfb270767970244a9e78b2",
+    "bytes": 1106,
+    "commit": "5d2f967e283456c1f1aa6c95967fa07af81b535d",
+    "pinned_url": "https://raw.githubusercontent.com/lucasbustamante/Pixmob/5d2f967e283456c1f1aa6c95967fa07af81b535d/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "bharvey88/esphome-pixmob",
+    "html_url": "https://github.com/bharvey88/esphome-pixmob",
+    "description": "Control PixMob RF wristbands from ESPHome as a Home Assistant RGB light",
+    "default_branch": "main",
+    "pushed_at": "2026-09-01T23:20:37Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "accessed_at": "2026-11-29T00:29:07.262436+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/bharvey88/esphome-pixmob/main/README.md",
+    "local_path": "sources/repository-readmes/bharvey88__esphome-pixmob.md",
+    "sha256": "e2692fc8b7820986ca6cdd15873ba7d6d9281c08f1c2fe38e14400b4bb74a448",
+    "bytes": 13209,
+    "commit": "f10f4d19ff2639eb4b1d13de38b4e5943bb51e74",
+    "pinned_url": "https://raw.githubusercontent.com/bharvey88/esphome-pixmob/f10f4d19ff2639eb4b1d13de38b4e5943bb51e74/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "hardikmer/pixmob-bracelet-controller",
+    "html_url": "https://github.com/hardikmer/pixmob-bracelet-controller",
+    "description": "Collection of IR codes for controlling PixMob bracelets or PixMob band or concert band. This repository includes a variety of pre-tested color effects and patterns, optimized for easy integration with IR remote control apps like irplus. Perfect for lighting enthusiasts, event organizers, and developers working with PixMob devices.",
+    "default_branch": "main",
+    "pushed_at": "2025-01-27T16:08:31Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.309875+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/hardikmer/pixmob-bracelet-controller/main/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hardikmer/pixmob-bracelet-controller/main/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hardikmer/pixmob-bracelet-controller/main/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hardikmer/pixmob-bracelet-controller/main/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hardikmer/pixmob-bracelet-controller/main/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "NicolasBonnin/pixmob-ir-reverse-engineering",
+    "html_url": "https://github.com/NicolasBonnin/pixmob-ir-reverse-engineering",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2022-12-20T03:47:11Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.309875+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/NicolasBonnin/pixmob-ir-reverse-engineering/main/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/NicolasBonnin/pixmob-ir-reverse-engineering/main/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/NicolasBonnin/pixmob-ir-reverse-engineering/main/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/NicolasBonnin/pixmob-ir-reverse-engineering/main/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/NicolasBonnin/pixmob-ir-reverse-engineering/main/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "s-v-x/pixmob_wristband_music",
+    "html_url": "https://github.com/s-v-x/pixmob_wristband_music",
+    "description": "Project designed to control and customize PixMob wristbands, popular at concerts of Coldplay, Taylor Swift (Eras Tour), and Karol G with Arduino and ELEGOO components. This code allows you to modify the lighting patterns, colors, and timing of the wristbands, creating a personalized visual experience.",
+    "default_branch": "main",
+    "pushed_at": "2025-06-11T12:45:18Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.309875+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/s-v-x/pixmob_wristband_music/main/README.md",
+    "local_path": "sources/repository-readmes/s-v-x__pixmob_wristband_music.md",
+    "sha256": "5dc87b09274ce01996d44513750834f719b8238eedd2f876c41ffac0db2b393d",
+    "bytes": 4084,
+    "commit": "47a104ba6ce96de958dd98df8c3a347eff7a60e8",
+    "pinned_url": "https://raw.githubusercontent.com/s-v-x/pixmob_wristband_music/47a104ba6ce96de958dd98df8c3a347eff7a60e8/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "kev1nl1u/PixMobCTRL",
+    "html_url": "https://github.com/kev1nl1u/PixMobCTRL",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2025-11-12T08:23:36Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.437861+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/kev1nl1u/PixMobCTRL/main/README.md",
+    "local_path": "sources/repository-readmes/kev1nl1u__PixMobCTRL.md",
+    "sha256": "0f22784c803ed5ce19a9c2e30f8b2ebc1ce8ab5a123b5eae876f0025a8f80036",
+    "bytes": 91,
+    "commit": "f2355342f54f123c39bad54259804fbf8b301890",
+    "pinned_url": "https://raw.githubusercontent.com/kev1nl1u/PixMobCTRL/f2355342f54f123c39bad54259804fbf8b301890/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "mateussc12/PixMob_tetris_song",
+    "html_url": "https://github.com/mateussc12/PixMob_tetris_song",
+    "description": "C Code controls a PixMob bracelet with tetris music",
+    "default_branch": "main",
+    "pushed_at": "2023-04-01T17:10:20Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.506110+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/mateussc12/PixMob_tetris_song/main/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mateussc12/PixMob_tetris_song/main/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mateussc12/PixMob_tetris_song/main/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mateussc12/PixMob_tetris_song/main/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/mateussc12/PixMob_tetris_song/main/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "jdeeduk/ESP32-Pixmob-IR-Audiosync",
+    "html_url": "https://github.com/jdeeduk/ESP32-Pixmob-IR-Audiosync",
+    "description": "ESP32 Pixmob LED IR controller with Bluetooth compatablilty ",
+    "default_branch": "main",
+    "pushed_at": "2025-09-27T10:59:08Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "spdx_id": "GPL-3.0",
+      "url": "https://api.github.com/licenses/gpl-3.0",
+      "node_id": "MDc6TGljZW5zZTk="
+    },
+    "accessed_at": "2026-11-29T00:29:07.597596+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/jdeeduk/ESP32-Pixmob-IR-Audiosync/main/README.md",
+    "local_path": "sources/repository-readmes/jdeeduk__ESP32-Pixmob-IR-Audiosync.md",
+    "sha256": "a3357bcc529c5e98654f12d7dbd5031c6ac29d8be356aebae8980c024dd6efc6",
+    "bytes": 3290,
+    "commit": "9feb1de4cf77ff2ebca4633d6f867f31b1546d3d",
+    "pinned_url": "https://raw.githubusercontent.com/jdeeduk/ESP32-Pixmob-IR-Audiosync/9feb1de4cf77ff2ebca4633d6f867f31b1546d3d/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "billsomen/coding_test.pixmob",
+    "html_url": "https://github.com/billsomen/coding_test.pixmob",
+    "description": null,
+    "default_branch": "master",
+    "pushed_at": "2020-08-20T19:44:12Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.753643+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/billsomen/coding_test.pixmob/master/README.md",
+    "local_path": "sources/repository-readmes/billsomen__coding_test.pixmob.md",
+    "sha256": "6574a72edaf5da388cb4d29e0279298d4c3486ee9861084ef9ff630cef69d433",
+    "bytes": 344,
+    "commit": "960d6183bd43d3ac18b3c1d033e047c69b1fb0ee",
+    "pinned_url": "https://raw.githubusercontent.com/billsomen/coding_test.pixmob/960d6183bd43d3ac18b3c1d033e047c69b1fb0ee/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "nitinakash1989/pixmob",
+    "html_url": "https://github.com/nitinakash1989/pixmob",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2022-02-16T22:54:32Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:07.844351+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/nitinakash1989/pixmob/main/README.md",
+    "local_path": "sources/repository-readmes/nitinakash1989__pixmob.md",
+    "sha256": "264a6a0c943865d35af28a91339a7e16da5ef68168c429ea186bf1cb4949efaa",
+    "bytes": 2421,
+    "commit": "ae216411ac4fbb54d54513a5fdce5c77561bb128",
+    "pinned_url": "https://raw.githubusercontent.com/nitinakash1989/pixmob/ae216411ac4fbb54d54513a5fdce5c77561bb128/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "dougpix/pixmobile",
+    "html_url": "https://github.com/dougpix/pixmobile",
+    "description": null,
+    "default_branch": "master",
+    "pushed_at": "2016-05-02T19:44:07Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.918669+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/dougpix/pixmobile/master/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dougpix/pixmobile/master/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dougpix/pixmobile/master/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dougpix/pixmobile/master/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/dougpix/pixmobile/master/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "arpitpardesi/PixMobController",
+    "html_url": "https://github.com/arpitpardesi/PixMobController",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2025-06-15T18:31:49Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.964473+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/arpitpardesi/PixMobController/main/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arpitpardesi/PixMobController/main/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arpitpardesi/PixMobController/main/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arpitpardesi/PixMobController/main/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/arpitpardesi/PixMobController/main/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "MeghanaSrinivas98/pixmob-devops",
+    "html_url": "https://github.com/MeghanaSrinivas98/pixmob-devops",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2022-03-11T18:51:42Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:07.967472+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/MeghanaSrinivas98/pixmob-devops/main/README.md",
+    "local_path": "sources/repository-readmes/MeghanaSrinivas98__pixmob-devops.md",
+    "sha256": "4e5ded7515d48bc212301cdfc7ad8801ece99cf1117ad8b45e42f66c58f3c031",
+    "bytes": 1402,
+    "commit": "8518b2ef29d52629b4aa9869dc595263f9bc9a57",
+    "pinned_url": "https://raw.githubusercontent.com/MeghanaSrinivas98/pixmob-devops/8518b2ef29d52629b4aa9869dc595263f9bc9a57/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "homerkay1/pixmob_for_phone",
+    "html_url": "https://github.com/homerkay1/pixmob_for_phone",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2024-02-14T05:00:10Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:08.005049+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/homerkay1/pixmob_for_phone/main/README.md",
+    "local_path": "sources/repository-readmes/homerkay1__pixmob_for_phone.md",
+    "sha256": "363646aad19889cb5252b03125b00f66314f43634d58e17964cd1e62bd9fd356",
+    "bytes": 18,
+    "commit": "3756b7a024a755bd3574270070de3a1c302eb69e",
+    "pinned_url": "https://raw.githubusercontent.com/homerkay1/pixmob_for_phone/3756b7a024a755bd3574270070de3a1c302eb69e/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "Guus245/pixmob-rf-controller",
+    "html_url": "https://github.com/Guus245/pixmob-rf-controller",
+    "description": "Control PixMob Waveband 4 gen2 (868 MHz) wristbands via HackRF or ESP32+CC1101 — with full RF protocol documentation and brute-force discovery tools",
+    "default_branch": "main",
+    "pushed_at": "2026-05-27T20:04:54Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:08.135105+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/Guus245/pixmob-rf-controller/main/README.md",
+    "local_path": "sources/repository-readmes/Guus245__pixmob-rf-controller.md",
+    "sha256": "e27b5f96118711a6202757540a37cdaa737349a5761ea2e703c4811141e5046f",
+    "bytes": 22591,
+    "commit": "5ad7716d36a2c146e75e52e2baba46694701257f",
+    "pinned_url": "https://raw.githubusercontent.com/Guus245/pixmob-rf-controller/5ad7716d36a2c146e75e52e2baba46694701257f/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "xfapeh/PixMob-MIDI",
+    "html_url": "https://github.com/xfapeh/PixMob-MIDI",
+    "description": "Controlling PixMob wristbands with MIDI via Arduino",
+    "default_branch": "main",
+    "pushed_at": "2024-08-24T16:12:21Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "spdx_id": "GPL-3.0",
+      "url": "https://api.github.com/licenses/gpl-3.0",
+      "node_id": "MDc6TGljZW5zZTk="
+    },
+    "accessed_at": "2026-11-29T00:29:08.186386+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/xfapeh/PixMob-MIDI/main/README.md",
+    "local_path": "sources/repository-readmes/xfapeh__PixMob-MIDI.md",
+    "sha256": "a7a8804d8dfb49c8b35b6f5718972eea1ac9635edd25f6886b5ac7a10f178253",
+    "bytes": 1461,
+    "commit": "0855d296a68fcaea29ed51b63f9dec15ee673c7b",
+    "pinned_url": "https://raw.githubusercontent.com/xfapeh/PixMob-MIDI/0855d296a68fcaea29ed51b63f9dec15ee673c7b/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "jvtsp/Arduino_Nodemcu_pixmob",
+    "html_url": "https://github.com/jvtsp/Arduino_Nodemcu_pixmob",
+    "description": null,
+    "default_branch": "master",
+    "pushed_at": "2022-12-05T23:46:30Z",
+    "fork": false,
+    "archived": true,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:08.235657+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/jvtsp/Arduino_Nodemcu_pixmob/master/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jvtsp/Arduino_Nodemcu_pixmob/master/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jvtsp/Arduino_Nodemcu_pixmob/master/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jvtsp/Arduino_Nodemcu_pixmob/master/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jvtsp/Arduino_Nodemcu_pixmob/master/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "sean1983/Pi_Py_Ir",
+    "html_url": "https://github.com/sean1983/Pi_Py_Ir",
+    "description": "Pi Py IR - Pixmob Raspberry Pi IR Transmitter",
+    "default_branch": "main",
+    "pushed_at": "2024-09-19T22:07:06Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:08.309708+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/sean1983/Pi_Py_Ir/main/README.md",
+        "status": 404
+      }
+    ],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/sean1983/Pi_Py_Ir/main/readme.md",
+    "local_path": "sources/repository-readmes/sean1983__Pi_Py_Ir.md",
+    "sha256": "13d2a363bcae16b0cf607d62a987b22c6c6ce469d912b25654d8f31c4815f3df",
+    "bytes": 2602,
+    "commit": "8a7e3bed597d5b79acd76f79264ca0066bc6da3b",
+    "pinned_url": "https://raw.githubusercontent.com/sean1983/Pi_Py_Ir/8a7e3bed597d5b79acd76f79264ca0066bc6da3b/readme.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero",
+    "html_url": "https://github.com/MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero",
+    "description": "Reverse engineering is so easy a Swiftie can do it",
+    "default_branch": "main",
+    "pushed_at": "2024-06-03T03:28:52Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:08.345005+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero/main/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero/main/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero/main/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero/main/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero/main/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "settwi/infrared-kernel-blaster",
+    "html_url": "https://github.com/settwi/infrared-kernel-blaster",
+    "description": "Linux kernel module to blast out arbitrary data over a 38 kHz infrared signal on a Raspberry Pi (BCM2835 only...for now). Supposed to be for pixmob bracelets. ",
+    "default_branch": "main",
+    "pushed_at": "2023-07-07T05:11:35Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:08.552515+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/settwi/infrared-kernel-blaster/main/README.md",
+        "status": 404
+      }
+    ],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/settwi/infrared-kernel-blaster/main/readme.md",
+    "local_path": "sources/repository-readmes/settwi__infrared-kernel-blaster.md",
+    "sha256": "916524f4ffd3d0267c7736caa5fa2fc65d0d9679f0e65c0a08ba22bddb92f9df",
+    "bytes": 28,
+    "commit": "7a0c2a198bda2e2e111dd3fad16adc04047d637b",
+    "pinned_url": "https://raw.githubusercontent.com/settwi/infrared-kernel-blaster/7a0c2a198bda2e2e111dd3fad16adc04047d637b/readme.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "zaiboo786/pixmob-ui",
+    "html_url": "https://github.com/zaiboo786/pixmob-ui",
+    "description": "pixmob-ui",
+    "default_branch": "main",
+    "pushed_at": "2025-07-01T08:20:02Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:08.608176+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/zaiboo786/pixmob-ui/main/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/zaiboo786/pixmob-ui/main/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/zaiboo786/pixmob-ui/main/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/zaiboo786/pixmob-ui/main/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/zaiboo786/pixmob-ui/main/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "KalleLan/PixmobOhjaus",
+    "html_url": "https://github.com/KalleLan/PixmobOhjaus",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2026-10-02T09:55:01Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:08.735949+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/KalleLan/PixmobOhjaus/main/README.md",
+    "local_path": "sources/repository-readmes/KalleLan__PixmobOhjaus.md",
+    "sha256": "b6935b0772bc5971628473b1dff504f6d7bf9b345f6eff1b3874c7a41be506a8",
+    "bytes": 2644,
+    "commit": "cbc76542fada2f9e9eabdcbb52976440ccbf7836",
+    "pinned_url": "https://raw.githubusercontent.com/KalleLan/PixmobOhjaus/cbc76542fada2f9e9eabdcbb52976440ccbf7836/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "jfigge/pixuno",
+    "html_url": "https://github.com/jfigge/pixuno",
+    "description": "Pixmob replacement board",
+    "default_branch": "main",
+    "pushed_at": "2024-09-10T01:02:16Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:08.855243+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/jfigge/pixuno/main/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jfigge/pixuno/main/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jfigge/pixuno/main/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jfigge/pixuno/main/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jfigge/pixuno/main/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "jugozubo/pixmobV2",
+    "html_url": "https://github.com/jugozubo/pixmobV2",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2026-04-30T15:53:59Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:08.870860+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/jugozubo/pixmobV2/main/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jugozubo/pixmobV2/main/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jugozubo/pixmobV2/main/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jugozubo/pixmobV2/main/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jugozubo/pixmobV2/main/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "pzl233/pixmob",
+    "html_url": "https://github.com/pzl233/pixmob",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2026-05-16T05:32:00Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:08.907048+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/pzl233/pixmob/main/README.md",
+    "local_path": "sources/repository-readmes/pzl233__pixmob.md",
+    "sha256": "87cf68c495b538f7307e69ec69131c28bbbe51edf06f39260cf278eb8a1cbc47",
+    "bytes": 540,
+    "commit": "b6cffa69a329d861e0f0c23f89db8f0b0afd7456",
+    "pinned_url": "https://raw.githubusercontent.com/pzl233/pixmob/b6cffa69a329d861e0f0c23f89db8f0b0afd7456/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "denizkoekden/pixmob2mqtt",
+    "html_url": "https://github.com/denizkoekden/pixmob2mqtt",
+    "description": "Takes common .ir-Files and sends them to Pixmob-IR-Bracelets via Tasmota IR Devices",
+    "default_branch": "main",
+    "pushed_at": "2026-02-10T11:21:20Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.014873+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/denizkoekden/pixmob2mqtt/main/README.md",
+    "local_path": "sources/repository-readmes/denizkoekden__pixmob2mqtt.md",
+    "sha256": "f138c2c29de54c4c0b10618e5347351b0fa4c063dfad430bbc82b6227b0c8a11",
+    "bytes": 4051,
+    "commit": "d70085ae778536b6571d102874325a015a738e74",
+    "pinned_url": "https://raw.githubusercontent.com/denizkoekden/pixmob2mqtt/d70085ae778536b6571d102874325a015a738e74/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "PlastiBots/PixmobLEDWristBandControl",
+    "html_url": "https://github.com/PlastiBots/PixmobLEDWristBandControl",
+    "description": "Modified to allow control of Pixmob LED wristbands using a M5StickC Plus or similar ESP32",
+    "default_branch": "main",
+    "pushed_at": "2025-07-23T10:17:55Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.070607+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/PlastiBots/PixmobLEDWristBandControl/main/README.md",
+    "local_path": "sources/repository-readmes/PlastiBots__PixmobLEDWristBandControl.md",
+    "sha256": "b696723c75d826c4e1ffdabc936c9766d697c75172d4ae354b5eb90662391f4e",
+    "bytes": 3745,
+    "commit": "a5d4d7f9f1033e72b4d7a558ff25bd5f2b88b8c6",
+    "pinned_url": "https://raw.githubusercontent.com/PlastiBots/PixmobLEDWristBandControl/a5d4d7f9f1033e72b4d7a558ff25bd5f2b88b8c6/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "Leery2495/PixMob",
+    "html_url": "https://github.com/Leery2495/PixMob",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2024-10-26T16:08:51Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.182354+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/Leery2495/PixMob/main/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Leery2495/PixMob/main/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Leery2495/PixMob/main/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Leery2495/PixMob/main/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Leery2495/PixMob/main/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "Atomik31/Pixmob-live",
+    "html_url": "https://github.com/Atomik31/Pixmob-live",
+    "description": "Contrôle en temps réel de bracelets PixMob Wave2 (868 MHz) via une interface web, à partir d'un Flipper Zero couplé à une XIAO ESP32-S3.",
+    "default_branch": "main",
+    "pushed_at": "2026-07-25T19:12:52Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.246701+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/Atomik31/Pixmob-live/main/README.md",
+    "local_path": "sources/repository-readmes/Atomik31__Pixmob-live.md",
+    "sha256": "588e7758e4b1632c0be8ecef883e27b9dd73cc8641c1228a49f5004f4a03442d",
+    "bytes": 6228,
+    "commit": "9e48775374ea0221d7699ff9fa059cd6a1a2b9ca",
+    "pinned_url": "https://raw.githubusercontent.com/Atomik31/Pixmob-live/9e48775374ea0221d7699ff9fa059cd6a1a2b9ca/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "lescai/pixmob-playground",
+    "html_url": "https://github.com/lescai/pixmob-playground",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T22:52:46Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.311984+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/lescai/pixmob-playground/main/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lescai/pixmob-playground/main/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lescai/pixmob-playground/main/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lescai/pixmob-playground/main/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/lescai/pixmob-playground/main/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "waterwolf1337/pixmob_controller",
+    "html_url": "https://github.com/waterwolf1337/pixmob_controller",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2024-10-14T18:20:17Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.425654+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/waterwolf1337/pixmob_controller/main/README.md",
+    "local_path": "sources/repository-readmes/waterwolf1337__pixmob_controller.md",
+    "sha256": "81f7eb400be4f691f339452f6b65c4f2884338c61867a639a3e5c371517936af",
+    "bytes": 1569,
+    "commit": "5f0f3d63e12372221de5ce5074d439ce494926b4",
+    "pinned_url": "https://raw.githubusercontent.com/waterwolf1337/pixmob_controller/5f0f3d63e12372221de5ce5074d439ce494926b4/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "pieza/pixmob-controller",
+    "html_url": "https://github.com/pieza/pixmob-controller",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2025-12-28T03:30:07Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.553059+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/pieza/pixmob-controller/main/README.md",
+    "local_path": "sources/repository-readmes/pieza__pixmob-controller.md",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0,
+    "commit": "f9e4d1f644275b26412f0387ad7cb900498dd7d5",
+    "pinned_url": "https://raw.githubusercontent.com/pieza/pixmob-controller/f9e4d1f644275b26412f0387ad7cb900498dd7d5/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "LiminalEcho/pixmob-camarita-bad-bunny",
+    "html_url": "https://github.com/LiminalEcho/pixmob-camarita-bad-bunny",
+    "description": "Control your PixMob DTMF camera/badge from the Bad Bunny concert using an Android phone with IR blaster. irplus file included.",
+    "default_branch": "main",
+    "pushed_at": "2026-06-21T20:18:41Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "accessed_at": "2026-11-29T00:29:09.561834+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/LiminalEcho/pixmob-camarita-bad-bunny/main/README.md",
+    "local_path": "sources/repository-readmes/LiminalEcho__pixmob-camarita-bad-bunny.md",
+    "sha256": "f1030c71960360d0a739ef3601908d40c06e328c51a3a3809e900273715f5295",
+    "bytes": 6351,
+    "commit": "d37bf63fd1c7606fe11d28a25383fcb4b5ac3977",
+    "pinned_url": "https://raw.githubusercontent.com/LiminalEcho/pixmob-camarita-bad-bunny/d37bf63fd1c7606fe11d28a25383fcb4b5ac3977/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "ximloke/pixmob-studio",
+    "html_url": "https://github.com/ximloke/pixmob-studio",
+    "description": "Lighting console and ESP32 firmware for PixMob wristbands (IR + RF)",
+    "default_branch": "main",
+    "pushed_at": "2026-11-26T03:00:46Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:09.601611+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/ximloke/pixmob-studio/main/README.md",
+    "local_path": "sources/repository-readmes/ximloke__pixmob-studio.md",
+    "sha256": "49b9510b9a067fa6c96dc7fa0fd3d4e225b238ac8790f6f1cdf3acd8793064b2",
+    "bytes": 27866,
+    "commit": "cbda0d6a214a8e1cf212e71cf3ff1d7c3eaf3425",
+    "pinned_url": "https://raw.githubusercontent.com/ximloke/pixmob-studio/cbda0d6a214a8e1cf212e71cf3ff1d7c3eaf3425/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "chungtyler/pixmob-ir-mod",
+    "html_url": "https://github.com/chungtyler/pixmob-ir-mod",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2025-07-26T02:19:28Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.709393+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/chungtyler/pixmob-ir-mod/main/README.md",
+    "local_path": "sources/repository-readmes/chungtyler__pixmob-ir-mod.md",
+    "sha256": "c88e09566b578816b3c66a33343cbd77895ec76c2ef6281c36484bb8f718e258",
+    "bytes": 15,
+    "commit": "a3a573314dd227b714a14d93c7d1916384adfe5e",
+    "pinned_url": "https://raw.githubusercontent.com/chungtyler/pixmob-ir-mod/a3a573314dd227b714a14d93c7d1916384adfe5e/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "jamesgabriel8917/Projeto_pixmob",
+    "html_url": "https://github.com/jamesgabriel8917/Projeto_pixmob",
+    "description": null,
+    "default_branch": "master",
+    "pushed_at": "2023-03-30T01:26:43Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.716844+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/jamesgabriel8917/Projeto_pixmob/master/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jamesgabriel8917/Projeto_pixmob/master/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jamesgabriel8917/Projeto_pixmob/master/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jamesgabriel8917/Projeto_pixmob/master/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/jamesgabriel8917/Projeto_pixmob/master/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "ttothebrown/pixmob-led-sync",
+    "html_url": "https://github.com/ttothebrown/pixmob-led-sync",
+    "description": "Arduino code to program an ESP32 to mimic the colors of a pixmob wristband",
+    "default_branch": "main",
+    "pushed_at": "2024-10-29T18:27:08Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.781366+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/ttothebrown/pixmob-led-sync/main/README.md",
+    "local_path": "sources/repository-readmes/ttothebrown__pixmob-led-sync.md",
+    "sha256": "47832fccbfb48f9bad6fdc7f8e7e959c6fc5c2352b8de664e12fb8d7623b787b",
+    "bytes": 222,
+    "commit": "a9b8b1eb16c015e8a1ec372d6f9def17cc6f3064",
+    "pinned_url": "https://raw.githubusercontent.com/ttothebrown/pixmob-led-sync/a9b8b1eb16c015e8a1ec372d6f9def17cc6f3064/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "jackdevonshire/PixMob-Coldplay",
+    "html_url": "https://github.com/jackdevonshire/PixMob-Coldplay",
+    "description": "Easily control your PIXMOB Coldplay concert bracelets with a Broadlink RM4 Pro. Create your own light shows and sequences",
+    "default_branch": "master",
+    "pushed_at": "2025-09-10T16:19:54Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.862345+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/jackdevonshire/PixMob-Coldplay/master/README.md",
+        "status": 404
+      }
+    ],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/jackdevonshire/PixMob-Coldplay/master/readme.md",
+    "local_path": "sources/repository-readmes/jackdevonshire__PixMob-Coldplay.md",
+    "sha256": "db2e2b05af9931320f5de223e9cc04658f30198a82af09e56739d98971d60cf3",
+    "bytes": 3851,
+    "commit": "62bd297f22a713398d693f69e3a3faae32e9052b",
+    "pinned_url": "https://raw.githubusercontent.com/jackdevonshire/PixMob-Coldplay/62bd297f22a713398d693f69e3a3faae32e9052b/readme.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "xv0rtex/bb-pixmob-home",
+    "html_url": "https://github.com/xv0rtex/bb-pixmob-home",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2026-10-10T19:27:26Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.869818+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/xv0rtex/bb-pixmob-home/main/README.md",
+    "local_path": "sources/repository-readmes/xv0rtex__bb-pixmob-home.md",
+    "sha256": "48dbd64f265c859d8d25cc03ab68356f8dceb8ded59cc2dc0da75062d0fc2f1b",
+    "bytes": 7900,
+    "commit": "d718dd0bb158edf37947a546b440aa8402bbe8ff",
+    "pinned_url": "https://raw.githubusercontent.com/xv0rtex/bb-pixmob-home/d718dd0bb158edf37947a546b440aa8402bbe8ff/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "RikyUnreal/pixmob-homeassistant-broadlink",
+    "html_url": "https://github.com/RikyUnreal/pixmob-homeassistant-broadlink",
+    "description": "Control PixMob X2 (IR) LED wristbands from Home Assistant with a Broadlink IR blaster. Made with Claude.",
+    "default_branch": "main",
+    "pushed_at": "2026-11-24T01:58:55Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:09.936297+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/RikyUnreal/pixmob-homeassistant-broadlink/main/README.md",
+    "local_path": "sources/repository-readmes/RikyUnreal__pixmob-homeassistant-broadlink.md",
+    "sha256": "0a163e6de47ee80525428c285ffaf0932e56ee83d683d1ebc665c753b7caef78",
+    "bytes": 5119,
+    "commit": "4debd870cc36d0dd20933fdf6bf0295ee0c140df",
+    "pinned_url": "https://raw.githubusercontent.com/RikyUnreal/pixmob-homeassistant-broadlink/4debd870cc36d0dd20933fdf6bf0295ee0c140df/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "SquallLHeart/PixMob_Receiver",
+    "html_url": "https://github.com/SquallLHeart/PixMob_Receiver",
+    "description": "Test to make a WLED able to react to Pixmob IR signals used in event spaces",
+    "default_branch": "main",
+    "pushed_at": "2026-10-07T20:56:01Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:09.970461+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/SquallLHeart/PixMob_Receiver/main/README.md",
+        "status": 404
+      }
+    ],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/SquallLHeart/PixMob_Receiver/main/readme.md",
+    "local_path": "sources/repository-readmes/SquallLHeart__PixMob_Receiver.md",
+    "sha256": "edfa3cebf1accdb5ef9ce4d147a9e1c3837019cd095805fee21b80b16e5ba2b8",
+    "bytes": 2761,
+    "commit": "29fa0d9ecf0d759226a0ac5faf5de0083dc11a0f",
+    "pinned_url": "https://raw.githubusercontent.com/SquallLHeart/PixMob_Receiver/29fa0d9ecf0d759226a0ac5faf5de0083dc11a0f/readme.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "goldeye1972/Tiny-PixMob-IR",
+    "html_url": "https://github.com/goldeye1972/Tiny-PixMob-IR",
+    "description": "megatinycore用のPixMob_IRライブラリ",
+    "default_branch": "main",
+    "pushed_at": "2025-05-30T04:47:39Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:10.047815+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/goldeye1972/Tiny-PixMob-IR/main/README.md",
+    "local_path": "sources/repository-readmes/goldeye1972__Tiny-PixMob-IR.md",
+    "sha256": "42a36767907c79ccbbcf91b32d88ac955b6b5be22152f07e6d071a8dd3aca053",
+    "bytes": 70,
+    "commit": "4f8c752f49307b544d6a59487f6238fae99ed099",
+    "pinned_url": "https://raw.githubusercontent.com/goldeye1972/Tiny-PixMob-IR/4f8c752f49307b544d6a59487f6238fae99ed099/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "flaaaashly/pixmob-android-controller",
+    "html_url": "https://github.com/flaaaashly/pixmob-android-controller",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2026-11-09T12:26:31Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:10.091518+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/flaaaashly/pixmob-android-controller/main/README.md",
+    "local_path": "sources/repository-readmes/flaaaashly__pixmob-android-controller.md",
+    "sha256": "c6ec92395e2cd659954b7e4b1e981a9eb19842551f1a2e12ea094558fd1582c8",
+    "bytes": 781,
+    "commit": "1a772f3ccb1ad3e0a8c4ba1ebc0941a75c27f39e",
+    "pinned_url": "https://raw.githubusercontent.com/flaaaashly/pixmob-android-controller/1a772f3ccb1ad3e0a8c4ba1ebc0941a75c27f39e/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "gijsn/esp32_pixmob_tx",
+    "html_url": "https://github.com/gijsn/esp32_pixmob_tx",
+    "description": null,
+    "default_branch": "master",
+    "pushed_at": "2024-12-01T14:58:37Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:10.169213+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/gijsn/esp32_pixmob_tx/master/README.md",
+    "local_path": "sources/repository-readmes/gijsn__esp32_pixmob_tx.md",
+    "sha256": "cce41e0e67028bc23a5efd1242c11c658414a110ecfa5dded4c453941d238e8a",
+    "bytes": 997,
+    "commit": "31ac70a262faffb17eff8ef7ddc288fd06017a8d",
+    "pinned_url": "https://raw.githubusercontent.com/gijsn/esp32_pixmob_tx/31ac70a262faffb17eff8ef7ddc288fd06017a8d/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "flane12/Resusitate-Bad-Bunny-DtMF-pixmob",
+    "html_url": "https://github.com/flane12/Resusitate-Bad-Bunny-DtMF-pixmob",
+    "description": "PixMob wristband from Bad Bunny’s DTmf World Tour 2026 (model B‑1‑RGB‑100‑AA‑0‑2).",
+    "default_branch": "main",
+    "pushed_at": "2026-03-24T00:50:27Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:10.224050+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/flane12/Resusitate-Bad-Bunny-DtMF-pixmob/main/README.md",
+    "local_path": "sources/repository-readmes/flane12__Resusitate-Bad-Bunny-DtMF-pixmob.md",
+    "sha256": "beb58a0ee3051337795b36bb4ec4cd8e6f309537ba286f2d14d0c282efebac8c",
+    "bytes": 132,
+    "commit": "4057c0f2d15f2d18f54186b00cefd9b0479251db",
+    "pinned_url": "https://raw.githubusercontent.com/flane12/Resusitate-Bad-Bunny-DtMF-pixmob/4057c0f2d15f2d18f54186b00cefd9b0479251db/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "My5t3r10us/rf-light-pixmob-waveband",
+    "html_url": "https://github.com/My5t3r10us/rf-light-pixmob-waveband",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2026-07-21T21:44:01Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:10.252153+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/My5t3r10us/rf-light-pixmob-waveband/main/README.md",
+    "local_path": "sources/repository-readmes/My5t3r10us__rf-light-pixmob-waveband.md",
+    "sha256": "e2c61f7a6ba88daf8f1a0d2a631c89ace03a0df154d4f1ae295fce89f0b4eeb3",
+    "bytes": 2576,
+    "commit": "0932d73de89eb26fb8d1b6aa05417edd2b2605dc",
+    "pinned_url": "https://raw.githubusercontent.com/My5t3r10us/rf-light-pixmob-waveband/0932d73de89eb26fb8d1b6aa05417edd2b2605dc/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "Stochy/PixMob-Custom-Wristband-Files",
+    "html_url": "https://github.com/Stochy/PixMob-Custom-Wristband-Files",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2025-09-13T02:36:16Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:10.261311+00:00",
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/Stochy/PixMob-Custom-Wristband-Files/main/README.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Stochy/PixMob-Custom-Wristband-Files/main/readme.md",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Stochy/PixMob-Custom-Wristband-Files/main/README.MD",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Stochy/PixMob-Custom-Wristband-Files/main/README.rst",
+        "status": 404
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Stochy/PixMob-Custom-Wristband-Files/main/README",
+        "status": 404
+      }
+    ],
+    "status": "no_readme_retrieved"
+  },
+  {
+    "full_name": "arboledaLeon/esp32-oled-control-remoto-vumetro-pixmob",
+    "html_url": "https://github.com/arboledaLeon/esp32-oled-control-remoto-vumetro-pixmob",
+    "description": "ESP32 con pantalla OLED multimodo (reloj, scroll, iconos, PBM, vumetro) controlada por IR, mas manilla Pixmob (MicroPython)",
+    "default_branch": "master",
+    "pushed_at": "2026-07-28T09:59:42Z",
+    "fork": false,
+    "archived": false,
+    "license": null,
+    "accessed_at": "2026-11-29T00:29:10.349715+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/arboledaLeon/esp32-oled-control-remoto-vumetro-pixmob/master/README.md",
+    "local_path": "sources/repository-readmes/arboledaLeon__esp32-oled-control-remoto-vumetro-pixmob.md",
+    "sha256": "89f0cf2a9fe1490cc0b94c1c9c4b6e726ea14377b42dc6f21577ad39a446c2e2",
+    "bytes": 6204,
+    "commit": "a5dbddaa07302be8bef712da4c4a36cfb94bf04e",
+    "pinned_url": "https://raw.githubusercontent.com/arboledaLeon/esp32-oled-control-remoto-vumetro-pixmob/a5dbddaa07302be8bef712da4c4a36cfb94bf04e/README.md",
+    "pin_status": "verified"
+  },
+  {
+    "full_name": "SkyThes/PixMob-bracelet-ESP32-C6-Controller",
+    "html_url": "https://github.com/SkyThes/PixMob-bracelet-ESP32-C6-Controller",
+    "description": null,
+    "default_branch": "main",
+    "pushed_at": "2026-06-01T07:33:06Z",
+    "fork": false,
+    "archived": false,
+    "license": {
+      "key": "mit",
+      "name": "MIT License",
+      "spdx_id": "MIT",
+      "url": "https://api.github.com/licenses/mit",
+      "node_id": "MDc6TGljZW5zZTEz"
+    },
+    "accessed_at": "2026-11-29T00:29:10.424032+00:00",
+    "attempts": [],
+    "status": "readme_downloaded_not_necessarily_reviewed",
+    "readme_url": "https://raw.githubusercontent.com/SkyThes/PixMob-bracelet-ESP32-C6-Controller/main/README.md",
+    "local_path": "sources/repository-readmes/SkyThes__PixMob-bracelet-ESP32-C6-Controller.md",
+    "sha256": "6c4b961b7e700f28d8c86b6e1b16f9fd6017417b061bf8a6111a3fd4b1f76dad",
+    "bytes": 3600,
+    "commit": "9d68946e70db89d484f2d600ec77d56ec38e4e56",
+    "pinned_url": "https://raw.githubusercontent.com/SkyThes/PixMob-bracelet-ESP32-C6-Controller/9d68946e70db89d484f2d600ec77d56ec38e4e56/README.md",
+    "pin_status": "verified"
+  }
+]

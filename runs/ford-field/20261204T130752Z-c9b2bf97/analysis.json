@@ -1,0 +1,234 @@
+[
+  {
+    "valid": true,
+    "peak_clear": 3,
+    "longest_run": {
+      "red": 0,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [],
+    "pre_count": 41,
+    "post_count": 120,
+    "id": "283cd0f7e0cf",
+    "sham": true,
+    "hz": 915000000,
+    "expected": "red",
+    "hit": false
+  },
+  {
+    "valid": true,
+    "peak_clear": 84,
+    "longest_run": {
+      "red": 112,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [
+      "red"
+    ],
+    "pre_count": 40,
+    "post_count": 125,
+    "id": "20e85cc396c1",
+    "sham": false,
+    "hz": 915000000,
+    "expected": "red",
+    "hit": true
+  },
+  {
+    "valid": true,
+    "peak_clear": 372,
+    "longest_run": {
+      "red": 11,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [
+      "red"
+    ],
+    "pre_count": 40,
+    "post_count": 120,
+    "id": "7905aaa81870",
+    "sham": false,
+    "hz": 915000000,
+    "expected": "red",
+    "hit": true
+  },
+  {
+    "valid": true,
+    "peak_clear": 3,
+    "longest_run": {
+      "red": 0,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [],
+    "pre_count": 41,
+    "post_count": 125,
+    "id": "769ffb6099fa",
+    "sham": true,
+    "hz": 915000000,
+    "expected": "red",
+    "hit": false
+  },
+  {
+    "valid": true,
+    "peak_clear": 84,
+    "longest_run": {
+      "red": 112,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [
+      "red"
+    ],
+    "pre_count": 40,
+    "post_count": 125,
+    "id": "02e9f8ed4e18",
+    "sham": false,
+    "hz": 915000000,
+    "expected": "red",
+    "hit": true
+  },
+  {
+    "valid": true,
+    "peak_clear": 372,
+    "longest_run": {
+      "red": 22,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [
+      "red"
+    ],
+    "pre_count": 40,
+    "post_count": 120,
+    "id": "e2d3970a092a",
+    "sham": false,
+    "hz": 915000000,
+    "expected": "red",
+    "hit": true
+  },
+  {
+    "valid": true,
+    "peak_clear": 732,
+    "longest_run": {
+      "red": 113,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [
+      "red"
+    ],
+    "pre_count": 40,
+    "post_count": 125,
+    "id": "68494ef351e6",
+    "sham": false,
+    "hz": 915000000,
+    "expected": "red",
+    "hit": true
+  },
+  {
+    "valid": true,
+    "peak_clear": 3,
+    "longest_run": {
+      "red": 0,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [],
+    "pre_count": 41,
+    "post_count": 120,
+    "id": "0320d6e0672e",
+    "sham": true,
+    "hz": 915000000,
+    "expected": "red",
+    "hit": false
+  },
+  {
+    "valid": true,
+    "peak_clear": 371,
+    "longest_run": {
+      "red": 21,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [
+      "red"
+    ],
+    "pre_count": 40,
+    "post_count": 120,
+    "id": "969b0aeb9dff",
+    "sham": false,
+    "hz": 915000000,
+    "expected": "red",
+    "hit": true
+  },
+  {
+    "valid": true,
+    "peak_clear": 732,
+    "longest_run": {
+      "red": 113,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [
+      "red"
+    ],
+    "pre_count": 40,
+    "post_count": 125,
+    "id": "93e4399c13b2",
+    "sham": false,
+    "hz": 915000000,
+    "expected": "red",
+    "hit": true
+  },
+  {
+    "valid": true,
+    "peak_clear": 3,
+    "longest_run": {
+      "red": 0,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [],
+    "pre_count": 40,
+    "post_count": 125,
+    "id": "9a3988e1b985",
+    "sham": true,
+    "hz": 915000000,
+    "expected": "red",
+    "hit": false
+  },
+  {
+    "valid": true,
+    "peak_clear": 370,
+    "longest_run": {
+      "red": 24,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [
+      "red"
+    ],
+    "pre_count": 40,
+    "post_count": 120,
+    "id": "8086f0291850",
+    "sham": false,
+    "hz": 915000000,
+    "expected": "red",
+    "hit": true
+  }
+]

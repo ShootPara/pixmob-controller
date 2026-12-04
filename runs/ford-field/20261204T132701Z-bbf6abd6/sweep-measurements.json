@@ -1,0 +1,2610 @@
+{
+  "schema_version": 1,
+  "session": "20261204T132701Z-bbf6abd6",
+  "unit": "FF01",
+  "experiment": "brightness-map",
+  "plan_sha256": "404233f7838412f000cde4cf27b1cfc9d8a16786e91ef79a0b1ba82bd5a4c20b",
+  "calibration_sha256": "8c6124d60da0ee604e59c23a70fc7bb59af709fb96a033d406de67e400f34354",
+  "arms": [
+    {
+      "recipe": {
+        "sha256": "8a4ff96bc18ad922708dedf6a2395f5f024c703a3f1fa6c81265caf04f488a11",
+        "duration_s": 1.25715,
+        "frequency_hz": 915000000,
+        "size": 5662,
+        "name": "red-level-8",
+        "path": "output/ford-field/sweep/red-level-8-915000000.sub",
+        "body_hex": "11 00 08 00 00 07 00",
+        "encoded_symbols_hex": "26 4d 84 62 84 84 24 84 45",
+        "frames": 20,
+        "cell_us": 510,
+        "duration_us": 1257150,
+        "pulse_count": 1119,
+        "template": "output/ford-field/vectors/red-quick-915000000.sub",
+        "template_sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "frame_starts_us": [
+          0,
+          63750,
+          127500,
+          191250,
+          255000,
+          318750,
+          382500,
+          446250,
+          510000,
+          573750,
+          637500,
+          701250,
+          765000,
+          828750,
+          892500,
+          956250,
+          1020000,
+          1083750,
+          1147500,
+          1211250
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 17,
+        "red": 8,
+        "attack": 0,
+        "random": 0,
+        "release": 0,
+        "hold": 7,
+        "crc12": 1228,
+        "guard_us": 0,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 2,
+      "dark_sham_count": 2,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 100,
+          "repeats": [
+            {
+              "id": "ece35c72de78",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            },
+            {
+              "id": "d518ebb2d938",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "ece35c72de78",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3751,
+              "reason": "Capture ends at or above 90% of the red peak"
+            },
+            {
+              "id": "d518ebb2d938",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3702,
+              "reason": "Capture ends at or above 90% of the red peak"
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "ece35c72de78",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            },
+            {
+              "id": "d518ebb2d938",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "ece35c72de78",
+        "d518ebb2d938"
+      ],
+      "sham_trials": [
+        "089f7f9ae495",
+        "250515021398"
+      ],
+      "brightness": {
+        "plateau_count": 2,
+        "repeats": [
+          {
+            "id": "ece35c72de78",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 7.0,
+              "green": 1.0,
+              "blue": 0.0,
+              "clear": 7.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 7.0,
+              "green": 1.0,
+              "blue": 0.0,
+              "clear": 7.0
+            },
+            "red_interquartile_range": 0.0,
+            "fraction_of_full_red": 0.02491103202846975
+          },
+          {
+            "id": "d518ebb2d938",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 7.0,
+              "green": 1.0,
+              "blue": 0.0,
+              "clear": 7.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 7.0,
+              "green": 1.0,
+              "blue": 0.0,
+              "clear": 7.0
+            },
+            "red_interquartile_range": 0.0,
+            "fraction_of_full_red": 0.02491103202846975
+          }
+        ],
+        "median_red_above_dark": 7.0,
+        "fraction_of_full_red": 0.02491103202846975
+      }
+    },
+    {
+      "recipe": {
+        "sha256": "821627f6e08d7b01a814d5a3ab88e6a538bfcbb1740c2df83b3a7050415e0a34",
+        "duration_s": 1.25715,
+        "frequency_hz": 915000000,
+        "size": 5842,
+        "name": "red-level-16",
+        "path": "output/ford-field/sweep/red-level-16-915000000.sub",
+        "body_hex": "11 00 10 00 00 07 00",
+        "encoded_symbols_hex": "64 4d 84 49 84 84 24 84 b5",
+        "frames": 20,
+        "cell_us": 510,
+        "duration_us": 1257150,
+        "pulse_count": 1159,
+        "template": "output/ford-field/vectors/red-quick-915000000.sub",
+        "template_sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "frame_starts_us": [
+          0,
+          63750,
+          127500,
+          191250,
+          255000,
+          318750,
+          382500,
+          446250,
+          510000,
+          573750,
+          637500,
+          701250,
+          765000,
+          828750,
+          892500,
+          956250,
+          1020000,
+          1083750,
+          1147500,
+          1211250
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 17,
+        "red": 16,
+        "attack": 0,
+        "random": 0,
+        "release": 0,
+        "hold": 7,
+        "crc12": 3013,
+        "guard_us": 0,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 2,
+      "dark_sham_count": 2,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 50,
+          "repeats": [
+            {
+              "id": "e1ad9e33519a",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            },
+            {
+              "id": "5b0183741917",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "e1ad9e33519a",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3752,
+              "reason": "Capture ends at or above 90% of the red peak"
+            },
+            {
+              "id": "5b0183741917",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3751,
+              "reason": "Capture ends at or above 90% of the red peak"
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "e1ad9e33519a",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            },
+            {
+              "id": "5b0183741917",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "e1ad9e33519a",
+        "5b0183741917"
+      ],
+      "sham_trials": [
+        "089f7f9ae495",
+        "250515021398"
+      ],
+      "brightness": {
+        "plateau_count": 2,
+        "repeats": [
+          {
+            "id": "e1ad9e33519a",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 17.0,
+              "green": 1.0,
+              "blue": 2.0,
+              "clear": 18.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 17.0,
+              "green": 1.0,
+              "blue": 2.0,
+              "clear": 18.0
+            },
+            "red_interquartile_range": 0.0,
+            "fraction_of_full_red": 0.060498220640569395
+          },
+          {
+            "id": "5b0183741917",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 17.0,
+              "green": 1.0,
+              "blue": 2.0,
+              "clear": 18.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 17.0,
+              "green": 1.0,
+              "blue": 2.0,
+              "clear": 18.0
+            },
+            "red_interquartile_range": 0.0,
+            "fraction_of_full_red": 0.060498220640569395
+          }
+        ],
+        "median_red_above_dark": 17.0,
+        "fraction_of_full_red": 0.060498220640569395
+      }
+    },
+    {
+      "recipe": {
+        "sha256": "a9e9ef91fa7aa3b0dad4d7758d1962affb3cc2a83a105de4158e6bf55db59912",
+        "duration_s": 1.25715,
+        "frequency_hz": 915000000,
+        "size": 5468,
+        "name": "dim-red",
+        "path": "output/ford-field/effects/dim-red-915000000.sub",
+        "body_hex": "11 00 18 00 00 07 00",
+        "encoded_symbols_hex": "9a 4d 84 42 84 84 24 84 84",
+        "frames": 20,
+        "cell_us": 510,
+        "duration_us": 1257150,
+        "pulse_count": 1080,
+        "template": "output/ford-field/vectors/red-quick-915000000.sub",
+        "template_sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "frame_starts_us": [
+          0,
+          63750,
+          127500,
+          191250,
+          255000,
+          318750,
+          382500,
+          446250,
+          510000,
+          573750,
+          637500,
+          701250,
+          765000,
+          828750,
+          892500,
+          956250,
+          1020000,
+          1083750,
+          1147500,
+          1211250
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 17,
+        "red": 24,
+        "attack": 0,
+        "random": 0,
+        "release": 0,
+        "hold": 7,
+        "crc12": 53,
+        "guard_us": 0,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 2,
+      "dark_sham_count": 2,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 100,
+          "repeats": [
+            {
+              "id": "ec5d39ecaeee",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            },
+            {
+              "id": "dabd36b5509c",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "ec5d39ecaeee",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3752,
+              "reason": "Capture ends at or above 90% of the red peak"
+            },
+            {
+              "id": "dabd36b5509c",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3701,
+              "reason": "Capture ends at or above 90% of the red peak"
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "ec5d39ecaeee",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            },
+            {
+              "id": "dabd36b5509c",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "ec5d39ecaeee",
+        "dabd36b5509c"
+      ],
+      "sham_trials": [
+        "089f7f9ae495",
+        "250515021398"
+      ],
+      "brightness": {
+        "plateau_count": 2,
+        "repeats": [
+          {
+            "id": "ec5d39ecaeee",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 31.0,
+              "green": 2.0,
+              "blue": 4.0,
+              "clear": 33.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 31.0,
+              "green": 2.0,
+              "blue": 4.0,
+              "clear": 33.0
+            },
+            "red_interquartile_range": 0.25,
+            "fraction_of_full_red": 0.1103202846975089
+          },
+          {
+            "id": "dabd36b5509c",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 31.0,
+              "green": 2.0,
+              "blue": 4.0,
+              "clear": 33.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 31.0,
+              "green": 2.0,
+              "blue": 4.0,
+              "clear": 33.0
+            },
+            "red_interquartile_range": 0.0,
+            "fraction_of_full_red": 0.1103202846975089
+          }
+        ],
+        "median_red_above_dark": 31.0,
+        "fraction_of_full_red": 0.1103202846975089
+      }
+    },
+    {
+      "recipe": {
+        "sha256": "51eb68ed0abda00dae7c38dbee0ada74329040d2b417e293b2fb89ffc95d540b",
+        "duration_s": 1.25715,
+        "frequency_hz": 915000000,
+        "size": 5682,
+        "name": "red-level-32",
+        "path": "output/ford-field/sweep/red-level-32-915000000.sub",
+        "body_hex": "11 00 20 00 00 07 00",
+        "encoded_symbols_hex": "24 4d 84 8c 84 84 24 84 89",
+        "frames": 20,
+        "cell_us": 510,
+        "duration_us": 1257150,
+        "pulse_count": 1119,
+        "template": "output/ford-field/vectors/red-quick-915000000.sub",
+        "template_sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "frame_starts_us": [
+          0,
+          63750,
+          127500,
+          191250,
+          255000,
+          318750,
+          382500,
+          446250,
+          510000,
+          573750,
+          637500,
+          701250,
+          765000,
+          828750,
+          892500,
+          956250,
+          1020000,
+          1083750,
+          1147500,
+          1211250
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 17,
+        "red": 32,
+        "attack": 0,
+        "random": 0,
+        "release": 0,
+        "hold": 7,
+        "crc12": 2311,
+        "guard_us": 0,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 2,
+      "dark_sham_count": 2,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 50,
+          "repeats": [
+            {
+              "id": "669e06a37150",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            },
+            {
+              "id": "49096baeb7f6",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "669e06a37150",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3752,
+              "reason": "Capture ends at or above 90% of the red peak"
+            },
+            {
+              "id": "49096baeb7f6",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3751,
+              "reason": "Capture ends at or above 90% of the red peak"
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "669e06a37150",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            },
+            {
+              "id": "49096baeb7f6",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "669e06a37150",
+        "49096baeb7f6"
+      ],
+      "sham_trials": [
+        "089f7f9ae495",
+        "250515021398"
+      ],
+      "brightness": {
+        "plateau_count": 2,
+        "repeats": [
+          {
+            "id": "669e06a37150",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 58.0,
+              "green": 4.0,
+              "blue": 7.0,
+              "clear": 62.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 58.0,
+              "green": 4.0,
+              "blue": 7.0,
+              "clear": 62.0
+            },
+            "red_interquartile_range": 0.25,
+            "fraction_of_full_red": 0.20640569395017794
+          },
+          {
+            "id": "49096baeb7f6",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 58.0,
+              "green": 4.0,
+              "blue": 7.0,
+              "clear": 62.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 58.0,
+              "green": 4.0,
+              "blue": 7.0,
+              "clear": 62.0
+            },
+            "red_interquartile_range": 0.0,
+            "fraction_of_full_red": 0.20640569395017794
+          }
+        ],
+        "median_red_above_dark": 58.0,
+        "fraction_of_full_red": 0.20640569395017794
+      }
+    },
+    {
+      "recipe": {
+        "sha256": "87807fee9f9d789d13f9adc5ad40d079931b0f87363d1ad03d65487c399a3d3f",
+        "duration_s": 1.25715,
+        "frequency_hz": 915000000,
+        "size": 5828,
+        "name": "red-level-40",
+        "path": "output/ford-field/sweep/red-level-40-915000000.sub",
+        "body_hex": "11 00 28 00 00 07 00",
+        "encoded_symbols_hex": "34 4d 84 a5 84 84 24 84 a4",
+        "frames": 20,
+        "cell_us": 510,
+        "duration_us": 1257150,
+        "pulse_count": 1160,
+        "template": "output/ford-field/vectors/red-quick-915000000.sub",
+        "template_sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "frame_starts_us": [
+          0,
+          63750,
+          127500,
+          191250,
+          255000,
+          318750,
+          382500,
+          446250,
+          510000,
+          573750,
+          637500,
+          701250,
+          765000,
+          828750,
+          892500,
+          956250,
+          1020000,
+          1083750,
+          1147500,
+          1211250
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 17,
+        "red": 40,
+        "attack": 0,
+        "random": 0,
+        "release": 0,
+        "hold": 7,
+        "crc12": 3586,
+        "guard_us": 0,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 2,
+      "dark_sham_count": 2,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 50,
+          "repeats": [
+            {
+              "id": "38f36516befa",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            },
+            {
+              "id": "6ba64801133d",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "38f36516befa",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3752,
+              "reason": "Capture ends at or above 90% of the red peak"
+            },
+            {
+              "id": "6ba64801133d",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3751,
+              "reason": "Capture ends at or above 90% of the red peak"
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "38f36516befa",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            },
+            {
+              "id": "6ba64801133d",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "38f36516befa",
+        "6ba64801133d"
+      ],
+      "sham_trials": [
+        "089f7f9ae495",
+        "250515021398"
+      ],
+      "brightness": {
+        "plateau_count": 2,
+        "repeats": [
+          {
+            "id": "38f36516befa",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 96.0,
+              "green": 7.0,
+              "blue": 12.0,
+              "clear": 103.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 96.0,
+              "green": 7.0,
+              "blue": 12.0,
+              "clear": 103.0
+            },
+            "red_interquartile_range": 1.0,
+            "fraction_of_full_red": 0.3416370106761566
+          },
+          {
+            "id": "6ba64801133d",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 96.0,
+              "green": 7.0,
+              "blue": 12.0,
+              "clear": 102.5
+            },
+            "window_median_counts_above_dark": {
+              "red": 96.0,
+              "green": 7.0,
+              "blue": 12.0,
+              "clear": 102.5
+            },
+            "red_interquartile_range": 1.0,
+            "fraction_of_full_red": 0.3416370106761566
+          }
+        ],
+        "median_red_above_dark": 96.0,
+        "fraction_of_full_red": 0.3416370106761566
+      }
+    },
+    {
+      "recipe": {
+        "sha256": "e445cadc0d5117c31cb31e46cdac2a60cfbbaeed0485dff09df852ec1bb0f076",
+        "duration_s": 1.25715,
+        "frequency_hz": 915000000,
+        "size": 5507,
+        "name": "red-level-48",
+        "path": "output/ford-field/sweep/red-level-48-915000000.sub",
+        "body_hex": "11 00 30 00 00 07 00",
+        "encoded_symbols_hex": "8a 4d 84 59 84 84 24 84 62",
+        "frames": 20,
+        "cell_us": 510,
+        "duration_us": 1257150,
+        "pulse_count": 1080,
+        "template": "output/ford-field/vectors/red-quick-915000000.sub",
+        "template_sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "frame_starts_us": [
+          0,
+          63750,
+          127500,
+          191250,
+          255000,
+          318750,
+          382500,
+          446250,
+          510000,
+          573750,
+          637500,
+          701250,
+          765000,
+          828750,
+          892500,
+          956250,
+          1020000,
+          1083750,
+          1147500,
+          1211250
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 17,
+        "red": 48,
+        "attack": 0,
+        "random": 0,
+        "release": 0,
+        "hold": 7,
+        "crc12": 567,
+        "guard_us": 0,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 2,
+      "dark_sham_count": 2,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 100,
+          "repeats": [
+            {
+              "id": "561d2c916a5f",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            },
+            {
+              "id": "35a39ac6f81c",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                100
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "561d2c916a5f",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3752,
+              "reason": "Capture ends at or above 90% of the red peak"
+            },
+            {
+              "id": "35a39ac6f81c",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3702,
+              "reason": "Capture ends at or above 90% of the red peak"
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "561d2c916a5f",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            },
+            {
+              "id": "35a39ac6f81c",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "561d2c916a5f",
+        "35a39ac6f81c"
+      ],
+      "sham_trials": [
+        "089f7f9ae495",
+        "250515021398"
+      ],
+      "brightness": {
+        "plateau_count": 2,
+        "repeats": [
+          {
+            "id": "561d2c916a5f",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 146.5,
+              "green": 10.0,
+              "blue": 19.0,
+              "clear": 156.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 146.5,
+              "green": 10.0,
+              "blue": 19.0,
+              "clear": 156.0
+            },
+            "red_interquartile_range": 1.25,
+            "fraction_of_full_red": 0.5213523131672598
+          },
+          {
+            "id": "35a39ac6f81c",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 146.0,
+              "green": 10.0,
+              "blue": 19.0,
+              "clear": 155.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 146.0,
+              "green": 10.0,
+              "blue": 19.0,
+              "clear": 155.0
+            },
+            "red_interquartile_range": 2.0,
+            "fraction_of_full_red": 0.5195729537366548
+          }
+        ],
+        "median_red_above_dark": 146.25,
+        "fraction_of_full_red": 0.5204626334519573
+      }
+    },
+    {
+      "recipe": {
+        "sha256": "ee4c616e9f58a3f9c3927c363bf38181a11dd14e8a546c19105b55109fc9f5dd",
+        "duration_s": 1.25715,
+        "frequency_hz": 915000000,
+        "size": 5847,
+        "name": "red-level-56",
+        "path": "output/ford-field/sweep/red-level-56-915000000.sub",
+        "body_hex": "11 00 38 00 00 07 00",
+        "encoded_symbols_hex": "a2 4d 84 a4 84 84 24 84 a6",
+        "frames": 20,
+        "cell_us": 510,
+        "duration_us": 1257150,
+        "pulse_count": 1160,
+        "template": "output/ford-field/vectors/red-quick-915000000.sub",
+        "template_sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "frame_starts_us": [
+          0,
+          63750,
+          127500,
+          191250,
+          255000,
+          318750,
+          382500,
+          446250,
+          510000,
+          573750,
+          637500,
+          701250,
+          765000,
+          828750,
+          892500,
+          956250,
+          1020000,
+          1083750,
+          1147500,
+          1211250
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 17,
+        "red": 56,
+        "attack": 0,
+        "random": 0,
+        "release": 0,
+        "hold": 7,
+        "crc12": 4093,
+        "guard_us": 0,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 2,
+      "dark_sham_count": 2,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 50,
+          "repeats": [
+            {
+              "id": "5eaf6876e508",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            },
+            {
+              "id": "57bd02fecf8c",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "5eaf6876e508",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3751,
+              "reason": "Capture ends at or above 90% of the red peak"
+            },
+            {
+              "id": "57bd02fecf8c",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3752,
+              "reason": "Capture ends at or above 90% of the red peak"
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "5eaf6876e508",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            },
+            {
+              "id": "57bd02fecf8c",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "5eaf6876e508",
+        "57bd02fecf8c"
+      ],
+      "sham_trials": [
+        "089f7f9ae495",
+        "250515021398"
+      ],
+      "brightness": {
+        "plateau_count": 2,
+        "repeats": [
+          {
+            "id": "5eaf6876e508",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 211.0,
+              "green": 15.0,
+              "blue": 28.0,
+              "clear": 224.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 211.0,
+              "green": 15.0,
+              "blue": 28.0,
+              "clear": 224.0
+            },
+            "red_interquartile_range": 0.25,
+            "fraction_of_full_red": 0.7508896797153025
+          },
+          {
+            "id": "57bd02fecf8c",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 211.0,
+              "green": 15.0,
+              "blue": 28.0,
+              "clear": 225.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 211.0,
+              "green": 15.0,
+              "blue": 28.0,
+              "clear": 225.0
+            },
+            "red_interquartile_range": 2.0,
+            "fraction_of_full_red": 0.7508896797153025
+          }
+        ],
+        "median_red_above_dark": 211.0,
+        "fraction_of_full_red": 0.7508896797153025
+      }
+    },
+    {
+      "recipe": {
+        "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "duration_s": 1.25715,
+        "frequency_hz": 915000000,
+        "size": 5788,
+        "name": "red-quick",
+        "path": "output/ford-field/vectors/red-quick-915000000.sub",
+        "body_hex": "11 00 3f 00 00 07 00",
+        "encoded_symbols_hex": "51 4d 84 a6 84 84 24 84 4c",
+        "frames": 20,
+        "cell_us": 510,
+        "duration_us": 1257150,
+        "pulse_count": 1160,
+        "template": "output/ford-field/vectors/red-quick-915000000.sub",
+        "template_sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+        "frame_starts_us": [
+          0,
+          63750,
+          127500,
+          191250,
+          255000,
+          318750,
+          382500,
+          446250,
+          510000,
+          573750,
+          637500,
+          701250,
+          765000,
+          828750,
+          892500,
+          956250,
+          1020000,
+          1083750,
+          1147500,
+          1211250
+        ],
+        "evidence": "Generated candidate. Timing source supplies frame starts and total duration.",
+        "mode": 17,
+        "red": 63,
+        "attack": 0,
+        "random": 0,
+        "release": 0,
+        "hold": 7,
+        "crc12": 2033,
+        "guard_us": 0,
+        "field_packing_source": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp"
+      },
+      "active_count": 2,
+      "eligible_count": 2,
+      "hit_count": 2,
+      "responses": {
+        "sustained_red": 2
+      },
+      "sham_count": 2,
+      "dark_sham_count": 2,
+      "matched_sham_status": "clean",
+      "phases": {
+        "rise": {
+          "status_counts": {
+            "sample_limited": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": 50,
+          "repeats": [
+            {
+              "id": "6e57b31a977b",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            },
+            {
+              "id": "ed00f5992c48",
+              "status": "sample_limited",
+              "duration_bracket_ms": [
+                0,
+                50
+              ]
+            }
+          ]
+        },
+        "near_peak_dwell": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "6e57b31a977b",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3752,
+              "reason": "Capture ends at or above 90% of the red peak"
+            },
+            {
+              "id": "ed00f5992c48",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "duration_lower_bound_ms": 3752,
+              "reason": "Capture ends at or above 90% of the red peak"
+            }
+          ]
+        },
+        "decay": {
+          "status_counts": {
+            "right_censored": 2
+          },
+          "typical_ms": null,
+          "rounding_step_ms": null,
+          "sample_limited_max_upper_ms": null,
+          "repeats": [
+            {
+              "id": "6e57b31a977b",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            },
+            {
+              "id": "ed00f5992c48",
+              "status": "right_censored",
+              "duration_bracket_ms": null,
+              "reason": "Capture ends before the final downward 90% crossing"
+            }
+          ]
+        }
+      },
+      "active_trials": [
+        "6e57b31a977b",
+        "ed00f5992c48"
+      ],
+      "sham_trials": [
+        "089f7f9ae495",
+        "250515021398"
+      ],
+      "brightness": {
+        "plateau_count": 2,
+        "repeats": [
+          {
+            "id": "6e57b31a977b",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 281.0,
+              "green": 19.0,
+              "blue": 38.0,
+              "clear": 300.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 281.0,
+              "green": 19.0,
+              "blue": 38.0,
+              "clear": 300.0
+            },
+            "red_interquartile_range": 0.0,
+            "fraction_of_full_red": 1.0
+          },
+          {
+            "id": "ed00f5992c48",
+            "status": "measured",
+            "samples": 20,
+            "median_counts_above_dark": {
+              "red": 281.0,
+              "green": 19.0,
+              "blue": 38.0,
+              "clear": 300.0
+            },
+            "window_median_counts_above_dark": {
+              "red": 281.0,
+              "green": 19.0,
+              "blue": 38.0,
+              "clear": 300.0
+            },
+            "red_interquartile_range": 0.0,
+            "fraction_of_full_red": 1.0
+          }
+        ],
+        "median_red_above_dark": 281.0,
+        "fraction_of_full_red": 1.0
+      }
+    }
+  ],
+  "trials": [
+    {
+      "id": "561d2c916a5f",
+      "cue": "red-level-48",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "e445cadc0d5117c31cb31e46cdac2a60cfbbaeed0485dff09df852ec1bb0f076",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3752,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "561d2c916a5f/timing.json",
+        "optical": "561d2c916a5f/optical.csv",
+        "playback": "561d2c916a5f/playback.json",
+        "off_playback": "561d2c916a5f/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 148.0,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 146.5,
+          "green": 10.0,
+          "blue": 19.0,
+          "clear": 156.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 146.5,
+          "green": 10.0,
+          "blue": 19.0,
+          "clear": 156.0
+        },
+        "red_interquartile_range": 1.25
+      },
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "a7ceefaa0ff7b7d0c30dd8519e986764b3741fd41357fd34501b4fda2c11dcf5"
+    },
+    {
+      "id": "6e57b31a977b",
+      "cue": "red-quick",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3752,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "6e57b31a977b/timing.json",
+        "optical": "6e57b31a977b/optical.csv",
+        "playback": "6e57b31a977b/playback.json",
+        "off_playback": "6e57b31a977b/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 283,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 281.0,
+          "green": 19.0,
+          "blue": 38.0,
+          "clear": 300.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 281.0,
+          "green": 19.0,
+          "blue": 38.0,
+          "clear": 300.0
+        },
+        "red_interquartile_range": 0.0
+      },
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "a106063aab318bf3f1af4e62b22fbc7661107bd5827d2fe23a5a52f0cbd2626e"
+    },
+    {
+      "id": "5eaf6876e508",
+      "cue": "red-level-56",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "ee4c616e9f58a3f9c3927c363bf38181a11dd14e8a546c19105b55109fc9f5dd",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3751,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "5eaf6876e508/timing.json",
+        "optical": "5eaf6876e508/optical.csv",
+        "playback": "5eaf6876e508/playback.json",
+        "off_playback": "5eaf6876e508/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 213.0,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 211.0,
+          "green": 15.0,
+          "blue": 28.0,
+          "clear": 224.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 211.0,
+          "green": 15.0,
+          "blue": 28.0,
+          "clear": 224.0
+        },
+        "red_interquartile_range": 0.25
+      },
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "889e9331a82125bb8e18630bad331239ed4fa35519e9b2b7bb0813f14927f753"
+    },
+    {
+      "id": "089f7f9ae495",
+      "cue": "red-level-8",
+      "sham": true,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "8a4ff96bc18ad922708dedf6a2395f5f024c703a3f1fa6c81265caf04f488a11",
+      "valid": true,
+      "classification": "dark",
+      "phases": {
+        "rise": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        },
+        "near_peak_dwell": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        },
+        "decay": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        }
+      },
+      "evidence": {
+        "timing": "089f7f9ae495/timing.json",
+        "optical": "089f7f9ae495/optical.csv",
+        "off_playback": "089f7f9ae495/off-playback.json"
+      },
+      "response": "dark",
+      "hit": false,
+      "peak_red_above_dark": 0.0,
+      "board_interval_median_ms": 50,
+      "optical_sha256": "f73e531d9c1513414226843f74eddd25647608f1f69ed28939a72ec139e1ef55"
+    },
+    {
+      "id": "35a39ac6f81c",
+      "cue": "red-level-48",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "e445cadc0d5117c31cb31e46cdac2a60cfbbaeed0485dff09df852ec1bb0f076",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3702,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "35a39ac6f81c/timing.json",
+        "optical": "35a39ac6f81c/optical.csv",
+        "playback": "35a39ac6f81c/playback.json",
+        "off_playback": "35a39ac6f81c/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 147.0,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 146.0,
+          "green": 10.0,
+          "blue": 19.0,
+          "clear": 155.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 146.0,
+          "green": 10.0,
+          "blue": 19.0,
+          "clear": 155.0
+        },
+        "red_interquartile_range": 2.0
+      },
+      "board_interval_median_ms": 50,
+      "optical_sha256": "e863f2093fc95e6764a44ae9ff7fcf1c444f2ac898904ff94d0ccb035420267a"
+    },
+    {
+      "id": "250515021398",
+      "cue": "red-level-8",
+      "sham": true,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "8a4ff96bc18ad922708dedf6a2395f5f024c703a3f1fa6c81265caf04f488a11",
+      "valid": true,
+      "classification": "dark",
+      "phases": {
+        "rise": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        },
+        "near_peak_dwell": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        },
+        "decay": {
+          "status": "unavailable",
+          "duration_bracket_ms": null,
+          "reason": "No sustained red response"
+        }
+      },
+      "evidence": {
+        "timing": "250515021398/timing.json",
+        "optical": "250515021398/optical.csv",
+        "off_playback": "250515021398/off-playback.json"
+      },
+      "response": "dark",
+      "hit": false,
+      "peak_red_above_dark": 0.0,
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "b6280b1c38c41ffa862892d342c9087279e482f30138df18daf9746580080a85"
+    },
+    {
+      "id": "ec5d39ecaeee",
+      "cue": "dim-red",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "a9e9ef91fa7aa3b0dad4d7758d1962affb3cc2a83a105de4158e6bf55db59912",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3752,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "ec5d39ecaeee/timing.json",
+        "optical": "ec5d39ecaeee/optical.csv",
+        "playback": "ec5d39ecaeee/playback.json",
+        "off_playback": "ec5d39ecaeee/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 31,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 31.0,
+          "green": 2.0,
+          "blue": 4.0,
+          "clear": 33.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 31.0,
+          "green": 2.0,
+          "blue": 4.0,
+          "clear": 33.0
+        },
+        "red_interquartile_range": 0.25
+      },
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "c32339484185f4f0a45f756c7a627b813b03278d599fd1057b48d1305f1a4c26"
+    },
+    {
+      "id": "669e06a37150",
+      "cue": "red-level-32",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "51eb68ed0abda00dae7c38dbee0ada74329040d2b417e293b2fb89ffc95d540b",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3752,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "669e06a37150/timing.json",
+        "optical": "669e06a37150/optical.csv",
+        "playback": "669e06a37150/playback.json",
+        "off_playback": "669e06a37150/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 58.0,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 58.0,
+          "green": 4.0,
+          "blue": 7.0,
+          "clear": 62.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 58.0,
+          "green": 4.0,
+          "blue": 7.0,
+          "clear": 62.0
+        },
+        "red_interquartile_range": 0.25
+      },
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "03502e533982c3e5736059f2bc2c999acafe6c508d91b98c75bc5efca2b7f8ed"
+    },
+    {
+      "id": "38f36516befa",
+      "cue": "red-level-40",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "87807fee9f9d789d13f9adc5ad40d079931b0f87363d1ad03d65487c399a3d3f",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3752,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "38f36516befa/timing.json",
+        "optical": "38f36516befa/optical.csv",
+        "playback": "38f36516befa/playback.json",
+        "off_playback": "38f36516befa/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 97.0,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 96.0,
+          "green": 7.0,
+          "blue": 12.0,
+          "clear": 103.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 96.0,
+          "green": 7.0,
+          "blue": 12.0,
+          "clear": 103.0
+        },
+        "red_interquartile_range": 1.0
+      },
+      "board_interval_median_ms": 50,
+      "optical_sha256": "d95e7cbb08dafa3571a0913be177c74af0e19560f49f3134763485369eaf3a6b"
+    },
+    {
+      "id": "dabd36b5509c",
+      "cue": "dim-red",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "a9e9ef91fa7aa3b0dad4d7758d1962affb3cc2a83a105de4158e6bf55db59912",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3701,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "dabd36b5509c/timing.json",
+        "optical": "dabd36b5509c/optical.csv",
+        "playback": "dabd36b5509c/playback.json",
+        "off_playback": "dabd36b5509c/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 31.0,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 31.0,
+          "green": 2.0,
+          "blue": 4.0,
+          "clear": 33.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 31.0,
+          "green": 2.0,
+          "blue": 4.0,
+          "clear": 33.0
+        },
+        "red_interquartile_range": 0.0
+      },
+      "board_interval_median_ms": 50,
+      "optical_sha256": "e6d05b021d66122f2de9c6768adc2d2eef7e09cad472d6424057692af34395ef"
+    },
+    {
+      "id": "6ba64801133d",
+      "cue": "red-level-40",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "87807fee9f9d789d13f9adc5ad40d079931b0f87363d1ad03d65487c399a3d3f",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3751,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "6ba64801133d/timing.json",
+        "optical": "6ba64801133d/optical.csv",
+        "playback": "6ba64801133d/playback.json",
+        "off_playback": "6ba64801133d/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 97.0,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 96.0,
+          "green": 7.0,
+          "blue": 12.0,
+          "clear": 102.5
+        },
+        "window_median_counts_above_dark": {
+          "red": 96.0,
+          "green": 7.0,
+          "blue": 12.0,
+          "clear": 102.5
+        },
+        "red_interquartile_range": 1.0
+      },
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "57511c34fc30d38037a2f1c691deff0e5a3c83705437df79da3bcd213371211b"
+    },
+    {
+      "id": "ece35c72de78",
+      "cue": "red-level-8",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "8a4ff96bc18ad922708dedf6a2395f5f024c703a3f1fa6c81265caf04f488a11",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            100
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3751,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "ece35c72de78/timing.json",
+        "optical": "ece35c72de78/optical.csv",
+        "playback": "ece35c72de78/playback.json",
+        "off_playback": "ece35c72de78/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 7.0,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 7.0,
+          "green": 1.0,
+          "blue": 0.0,
+          "clear": 7.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 7.0,
+          "green": 1.0,
+          "blue": 0.0,
+          "clear": 7.0
+        },
+        "red_interquartile_range": 0.0
+      },
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "7b01805eba57e85a68a2af39a7fe658dad55dcdf18217524c9c7dbe6e4033dd7"
+    },
+    {
+      "id": "e1ad9e33519a",
+      "cue": "red-level-16",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "821627f6e08d7b01a814d5a3ab88e6a538bfcbb1740c2df83b3a7050415e0a34",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3752,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "e1ad9e33519a/timing.json",
+        "optical": "e1ad9e33519a/optical.csv",
+        "playback": "e1ad9e33519a/playback.json",
+        "off_playback": "e1ad9e33519a/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 17.0,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 17.0,
+          "green": 1.0,
+          "blue": 2.0,
+          "clear": 18.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 17.0,
+          "green": 1.0,
+          "blue": 2.0,
+          "clear": 18.0
+        },
+        "red_interquartile_range": 0.0
+      },
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "10148302a30fac27b84201bc24ea1439ee9ccbab0fcf0832b84e08f66ab7db0b"
+    },
+    {
+      "id": "57bd02fecf8c",
+      "cue": "red-level-56",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "ee4c616e9f58a3f9c3927c363bf38181a11dd14e8a546c19105b55109fc9f5dd",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3752,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "57bd02fecf8c/timing.json",
+        "optical": "57bd02fecf8c/optical.csv",
+        "playback": "57bd02fecf8c/playback.json",
+        "off_playback": "57bd02fecf8c/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 214,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 211.0,
+          "green": 15.0,
+          "blue": 28.0,
+          "clear": 225.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 211.0,
+          "green": 15.0,
+          "blue": 28.0,
+          "clear": 225.0
+        },
+        "red_interquartile_range": 2.0
+      },
+      "board_interval_median_ms": 50,
+      "optical_sha256": "3381e29070c19f0b0052a1ff915e7193c90a1f03e55c3770c0316adaa80ef788"
+    },
+    {
+      "id": "ed00f5992c48",
+      "cue": "red-quick",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3752,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "ed00f5992c48/timing.json",
+        "optical": "ed00f5992c48/optical.csv",
+        "playback": "ed00f5992c48/playback.json",
+        "off_playback": "ed00f5992c48/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 283.0,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 281.0,
+          "green": 19.0,
+          "blue": 38.0,
+          "clear": 300.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 281.0,
+          "green": 19.0,
+          "blue": 38.0,
+          "clear": 300.0
+        },
+        "red_interquartile_range": 0.0
+      },
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "06c14f999cb9baf23b7c65be2717483c81ae3b409541ca384e6a78747b79f020"
+    },
+    {
+      "id": "d518ebb2d938",
+      "cue": "red-level-8",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "8a4ff96bc18ad922708dedf6a2395f5f024c703a3f1fa6c81265caf04f488a11",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3702,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "d518ebb2d938/timing.json",
+        "optical": "d518ebb2d938/optical.csv",
+        "playback": "d518ebb2d938/playback.json",
+        "off_playback": "d518ebb2d938/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 7.0,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 7.0,
+          "green": 1.0,
+          "blue": 0.0,
+          "clear": 7.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 7.0,
+          "green": 1.0,
+          "blue": 0.0,
+          "clear": 7.0
+        },
+        "red_interquartile_range": 0.0
+      },
+      "board_interval_median_ms": 50,
+      "optical_sha256": "bc29f6c9585c9a6df90af24a9c1127a92fee9b6fb921c0809bc78b5ef89c8341"
+    },
+    {
+      "id": "5b0183741917",
+      "cue": "red-level-16",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "821627f6e08d7b01a814d5a3ab88e6a538bfcbb1740c2df83b3a7050415e0a34",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3751,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "5b0183741917/timing.json",
+        "optical": "5b0183741917/optical.csv",
+        "playback": "5b0183741917/playback.json",
+        "off_playback": "5b0183741917/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 17.0,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 17.0,
+          "green": 1.0,
+          "blue": 2.0,
+          "clear": 18.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 17.0,
+          "green": 1.0,
+          "blue": 2.0,
+          "clear": 18.0
+        },
+        "red_interquartile_range": 0.0
+      },
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "8bd80886c3743e761c096494efdac5711b5f102511396248726ea333516a1522"
+    },
+    {
+      "id": "49096baeb7f6",
+      "cue": "red-level-32",
+      "sham": false,
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sha256": "51eb68ed0abda00dae7c38dbee0ada74329040d2b417e293b2fb89ffc95d540b",
+      "valid": true,
+      "classification": "right_censored",
+      "phases": {
+        "rise": {
+          "status": "sample_limited",
+          "duration_bracket_ms": [
+            0,
+            50
+          ]
+        },
+        "near_peak_dwell": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "duration_lower_bound_ms": 3751,
+          "reason": "Capture ends at or above 90% of the red peak"
+        },
+        "decay": {
+          "status": "right_censored",
+          "duration_bracket_ms": null,
+          "reason": "Capture ends before the final downward 90% crossing"
+        }
+      },
+      "evidence": {
+        "timing": "49096baeb7f6/timing.json",
+        "optical": "49096baeb7f6/optical.csv",
+        "playback": "49096baeb7f6/playback.json",
+        "off_playback": "49096baeb7f6/off-playback.json"
+      },
+      "response": "sustained_red",
+      "hit": true,
+      "peak_red_above_dark": 58,
+      "plateau": {
+        "status": "measured",
+        "samples": 20,
+        "median_counts_above_dark": {
+          "red": 58.0,
+          "green": 4.0,
+          "blue": 7.0,
+          "clear": 62.0
+        },
+        "window_median_counts_above_dark": {
+          "red": 58.0,
+          "green": 4.0,
+          "blue": 7.0,
+          "clear": 62.0
+        },
+        "red_interquartile_range": 0.0
+      },
+      "board_interval_median_ms": 50.0,
+      "optical_sha256": "9a49e0b9c4e8410bf9b31ac483193bb829fe4dbbfc10ebb68586e9e814c65491"
+    }
+  ],
+  "sham_matching": "duration_hz_off",
+  "sham_totals": {
+    "sham_count": 2,
+    "valid_sham_count": 2,
+    "dark_sham_count": 2,
+    "trial_ids": [
+      "089f7f9ae495",
+      "250515021398"
+    ],
+    "status": "clean"
+  },
+  "sham_groups": [
+    {
+      "requested_hz": 915000000,
+      "duration_s": 1.25715,
+      "sham_count": 2,
+      "valid_sham_count": 2,
+      "dark_sham_count": 2,
+      "trial_ids": [
+        "089f7f9ae495",
+        "250515021398"
+      ],
+      "status": "clean"
+    }
+  ],
+  "methods": {
+    "eligibility": "Eligible counts include qualified active captures that stayed dark or did not meet the red response criterion.",
+    "hit": "Sustained hit requires at least three successive red-dominant samples above the calibrated clear floor and pre-dispatch red maximum. Frame count also credits a two-sample bout or one strong red sample.",
+    "strong_sample": "For a one-sample frame-count observation, red is at least 10 counts above the pre-dispatch red maximum and clear at least four counts above its dark floor.",
+    "dips": "Count a decline and recovery if the red drop is at least 30% from both flanking qualified red samples and at least five counts or twice the pre-window red range, whichever is larger.",
+    "phases": "Typical times are medians of bracket midpoints for measured repeats rounded to the median board sampling interval. Individual bounds and unresolved statuses are retained.",
+    "controls": "Shams match nominal fixture duration and requested frequency after a verified common OFF preparation. Arm sham lists can share trial IDs. Session totals count each control once.",
+    "brightness": "Channel medians above the pre-trial dark baseline, from 0.5 to 1.5 s after CLI completion. A plateau requires at least 17 above-dark red observations and red interquartile range within two counts or 10% of median, whichever is larger. Fractions use the same-session red field 63 plateau median with clean matched shams.",
+    "brightness_targets": "Linear interpolation between observed monotone plateau fractions, rounded to a nearby integer field value. Values beyond the observed range are left unresolved."
+  },
+  "limitations": [
+    "The intervals measure sampled optical red under the fixture geometry. Each sensor reading integrates light over the exposure reported in calibration.",
+    "Board ticks time the samples. Host dispatch separates baseline from observation, and the CLI completion is a software record.",
+    "Repeated frames, receiver behavior and optical filtering can affect the envelope. Firmware timers and the actual RF start and end were not independently measured."
+  ],
+  "full_red_reference": {
+    "cue": "red-quick",
+    "red_field": 63,
+    "plateau_count": 2,
+    "median_red_above_dark": 281.0
+  },
+  "brightness_targets": [
+    {
+      "fraction_of_full_red": 0.1,
+      "estimate_red_field": 22,
+      "bracketing_points": [
+        {
+          "red_field": 16,
+          "fraction_of_full_red": 0.060498220640569395
+        },
+        {
+          "red_field": 24,
+          "fraction_of_full_red": 0.1103202846975089
+        }
+      ],
+      "status": "estimated"
+    },
+    {
+      "fraction_of_full_red": 0.25,
+      "estimate_red_field": 35,
+      "bracketing_points": [
+        {
+          "red_field": 32,
+          "fraction_of_full_red": 0.20640569395017794
+        },
+        {
+          "red_field": 40,
+          "fraction_of_full_red": 0.3416370106761566
+        }
+      ],
+      "status": "estimated"
+    },
+    {
+      "fraction_of_full_red": 0.5,
+      "estimate_red_field": 47,
+      "bracketing_points": [
+        {
+          "red_field": 40,
+          "fraction_of_full_red": 0.3416370106761566
+        },
+        {
+          "red_field": 48,
+          "fraction_of_full_red": 0.5204626334519573
+        }
+      ],
+      "status": "estimated"
+    },
+    {
+      "fraction_of_full_red": 0.75,
+      "estimate_red_field": 56,
+      "bracketing_points": [
+        {
+          "red_field": 48,
+          "fraction_of_full_red": 0.5204626334519573
+        },
+        {
+          "red_field": 56,
+          "fraction_of_full_red": 0.7508896797153025
+        }
+      ],
+      "status": "estimated"
+    }
+  ]
+}

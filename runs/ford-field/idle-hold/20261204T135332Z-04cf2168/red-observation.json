@@ -1,0 +1,23 @@
+{
+  "onset": {
+    "seq": [
+      86,
+      87
+    ],
+    "board_bracket_ms": [
+      4352,
+      4402
+    ],
+    "host_bracket_s": [
+      0.563,
+      0.625
+    ]
+  },
+  "expiry": null,
+  "optical_sample_counts": {
+    "red": 6021
+  },
+  "target_from_playback_end_s": 300,
+  "status": "right_censored_red",
+  "red_observed_after_playback_s": 300
+}

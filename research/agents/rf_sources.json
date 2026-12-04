@@ -1,0 +1,590 @@
+[
+  {
+    "id": "RF-T59",
+    "title": "Americas Tourmaline V0.5.0 photos and label",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/59",
+    "kind": "field issue",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "-009A-AA-1-2 Shakira band photographed."
+    ],
+    "limitations": [
+      "Different suffix from target. Opening post asks for help."
+    ]
+  },
+  {
+    "id": "RF-T59E",
+    "title": "poolster’s EU current profile, receiver and flash test",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/59#issuecomment-4537780849",
+    "kind": "bench report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Pin-5 square wave at 868.4 MHz, current profile, RFM95 FIFO bytes and flash."
+    ],
+    "limitations": [
+      "Author gives no full EU label or calibrated passband. US crystal transcription disputed."
+    ]
+  },
+  {
+    "id": "RF-T2",
+    "title": "Spain Tourmaline V0.5.2 tests and experiment matrix",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/issues/2",
+    "kind": "bench report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Negative Wave2 result, positive red with pause, all 20 quick files tested."
+    ],
+    "limitations": [
+      "One European band, no venue capture, no US hardware, one-press colors incompletely tested."
+    ]
+  },
+  {
+    "id": "RF-TGEN",
+    "title": "Tourmaline issue attachment, generator",
+    "url": "https://github.com/user-attachments/files/34555763/tourmaline.py",
+    "kind": "source attachment",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Wave2 encoder reused, 510 µs, black wake, repeated color and explicit low interval."
+    ],
+    "limitations": [
+      "Docstring model conflicts with personal hardware identification in issue."
+    ]
+  },
+  {
+    "id": "RF-TZIP",
+    "title": "Tourmaline issue attachment, generated 868.410 MHz files",
+    "url": "https://github.com/user-attachments/files/34555758/tourmaline_868.zip",
+    "kind": "waveform artifact",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "41 generated Flipper files, 520 wake frames or 20 action frames."
+    ],
+    "limitations": [
+      "No raw event recordings and no US receiver proof."
+    ]
+  },
+  {
+    "id": "RF-TTEST",
+    "title": "Tourmaline issue attachment, test vectors",
+    "url": "https://github.com/user-attachments/files/34555765/test_tourmaline.py",
+    "kind": "test attachment",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Tests bit alignment and generated files programmatically."
+    ],
+    "limitations": [
+      "Software-only."
+    ]
+  },
+  {
+    "id": "RF-WNOTE",
+    "title": "European Wave2 release protocol",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/blob/74abc500488eed85fc02632726f4482cbba9be2a/PROTOCOL.md",
+    "kind": "protocol documentation",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "90 bits, reversed CRC, persistent mode and 336-frame wake."
+    ],
+    "limitations": [
+      "Wave2 timings differ from Tourmaline issue tests."
+    ]
+  },
+  {
+    "id": "RF-WGEN",
+    "title": "Wave2 generator and symbol table",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/blob/74abc500488eed85fc02632726f4482cbba9be2a/generator/generate.py",
+    "kind": "source code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "On-air byte orientation, encoder, decoder, presets."
+    ],
+    "limitations": [
+      "Performs no RF measurement."
+    ]
+  },
+  {
+    "id": "RF-WTEST",
+    "title": "Wave2 README hardware qualification",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/blob/74abc500488eed85fc02632726f4482cbba9be2a/README.md",
+    "kind": "implementation report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Specifies tested group-0 persistent red and European-only targeting."
+    ],
+    "limitations": [
+      "Preset availability exceeds explicitly confirmed red."
+    ]
+  },
+  {
+    "id": "RF-CMAIN",
+    "title": "Cement V1.1 physical identification",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/README.md",
+    "kind": "teardown and repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Two LEDs and separate EEPROM on European Cement V1.1."
+    ],
+    "limitations": [
+      "Different PCB from Tourmaline."
+    ]
+  },
+  {
+    "id": "RF-CRF",
+    "title": "Cement receiver photographs",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/RF",
+    "kind": "hardware wiki",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "CMT2210LH marking on some parts, crystal multiplier estimate, switched supply."
+    ],
+    "limitations": [
+      "No US characterization in this source."
+    ]
+  },
+  {
+    "id": "RF-CCODE",
+    "title": "Cement 6b/8b line code",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/6b8b-line-code",
+    "kind": "protocol wiki",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Both byte orientations and symbol constraints."
+    ],
+    "limitations": [
+      "Packing conventions must be specified."
+    ]
+  },
+  {
+    "id": "RF-CFR",
+    "title": "Cement frame diagram",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/transmission",
+    "kind": "protocol wiki",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "18-bit prefix, 8+8+48+8 encoded bits."
+    ],
+    "limitations": [
+      "Applies to investigated family."
+    ]
+  },
+  {
+    "id": "RF-CCRC",
+    "title": "CRC derivation and algorithm",
+    "url": "https://github.com/sueppchen/PixMob_waveband/issues/4#issuecomment-2096480721",
+    "kind": "derivation and code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Reversed/forward parameters and recurrence over encoded bytes."
+    ],
+    "limitations": [
+      "Earlier thread posts include discarded hypotheses."
+    ]
+  },
+  {
+    "id": "RF-C9",
+    "title": "Tourmaline orientation correction",
+    "url": "https://github.com/sueppchen/PixMob_waveband/issues/9",
+    "kind": "implementation report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Known waveforms worked while generated CRC initially failed. Author gives working byte conventions."
+    ],
+    "limitations": [
+      "Same contributor as #59, so these reports are correlated."
+    ]
+  },
+  {
+    "id": "RF-CSRC",
+    "title": "Cement library implementation",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/Pixmob_cement/pixmob_cement.cpp",
+    "kind": "source code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "LSB-first code, group mask, mode wrappers, memory controls."
+    ],
+    "limitations": [
+      "Source behavior is distinct from hardware proof."
+    ]
+  },
+  {
+    "id": "RF-CMODE",
+    "title": "Cement mode and timing observations",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/mode",
+    "kind": "protocol wiki",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Modes, envelope fields, dual-flash and partial memory map."
+    ],
+    "limitations": [
+      "Some bits explicitly unknown. Timings are generation-specific."
+    ]
+  },
+  {
+    "id": "RF-CMEM",
+    "title": "Cement EEPROM observations",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/EEprom",
+    "kind": "hardware wiki",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Group registers and sixteen color slots documented."
+    ],
+    "limitations": [
+      "Physical memory architecture differs from target."
+    ]
+  },
+  {
+    "id": "RF-CVALID",
+    "title": "Cement colorBrute input format and experiment method",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/colorBrute/readme.md",
+    "kind": "dataset methodology",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Binary validity labels, constrained mode, group and envelope."
+    ],
+    "limitations": [
+      "Invalid may mean missing data or dark photometric result."
+    ]
+  },
+  {
+    "id": "RF-CDATA",
+    "title": "Cement response-labelled data",
+    "url": "https://github.com/sueppchen/PixMob_waveband/tree/82f370d6db40da070f9b525e7914d0498a3fd638/colorBrute",
+    "kind": "experimental data",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Two 32,768-row lists available for CRC cross-check."
+    ],
+    "limitations": [
+      "These are CEMENT experiments, concentrated at fixed fields."
+    ]
+  },
+  {
+    "id": "RF-DRAW",
+    "title": "Original venue data and replay notes",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/tree/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures",
+    "kind": "capture archive",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Three venues/game folders with Flipper RAW timing files."
+    ],
+    "limitations": [
+      "Baseband timing files with tuning metadata, not calibrated RF spectra."
+    ]
+  },
+  {
+    "id": "RF-DCAV",
+    "title": "Original Cleveland April playoff replay outcomes",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/README.md",
+    "kind": "bench report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Mixed replay results and amod duplicate trim explanation."
+    ],
+    "limitations": [
+      "Some file headers describe unsuccessful 315/433.92 settings."
+    ]
+  },
+  {
+    "id": "RF-DED",
+    "title": "Edited 915 MHz single-frame library",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/tree/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz",
+    "kind": "edited captures",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "16 root single-frame files and a separate repeats subfolder."
+    ],
+    "limitations": [
+      "Manual isolation, quantization and trailing lows complicate inversion."
+    ]
+  },
+  {
+    "id": "RF-DGOLD",
+    "title": "Edited American gold fade waveform",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/gold_fade_in.sub",
+    "kind": "edited capture",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Same encoded payload as the EU Tourmaline RFM95 example."
+    ],
+    "limitations": [
+      "Tuning label and bytes do not establish our unit’s reception."
+    ]
+  },
+  {
+    "id": "RF-DRF",
+    "title": "Early US captures, European carrier comparison",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/README.md",
+    "kind": "field and bench reports",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "UK/EU donor band reported effective at 868.0 MHz at 10 m, close-range responses over wider frequencies."
+    ],
+    "limitations": [
+      "Contrast with later Cement and Tourmaline boards."
+    ]
+  },
+  {
+    "id": "RF-C7",
+    "title": "Cement weak-range reproduction and author’s frequency caveat",
+    "url": "https://github.com/sueppchen/PixMob_waveband/issues/7",
+    "kind": "troubleshooting log",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Replacement radio/level shifter gave spotty 10–20 cm. Author calls times-crystal an estimate."
+    ],
+    "limitations": [
+      "Cause not established."
+    ]
+  },
+  {
+    "id": "RF-USA",
+    "title": "US Cement ESPHome frequency and continuous refresh",
+    "url": "https://github.com/bharvey88/esphome-pixmob/blob/f10f4d19ff2639eb4b1d13de38b4e5943bb51e74/docs/protocol.md",
+    "kind": "bench report and protocol documentation",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "915.33 MHz worked, 915.0 reported ineffective on one Cement V1.1 W2 Gen3."
+    ],
+    "limitations": [
+      "Cannot assign same center to Tourmaline."
+    ]
+  },
+  {
+    "id": "RF-USB",
+    "title": "US Cement transmitter hardware and battery comparison",
+    "url": "https://smarthomesellout.com/blog/2026-09-01-reverse-engineering-a-pixmob-rf-wristband/",
+    "kind": "firsthand technical article",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Near/far module comparison, fresh batteries resolved color flicker."
+    ],
+    "limitations": [
+      "One house and target."
+    ]
+  },
+  {
+    "id": "RF-AP",
+    "title": "Wave2 Gen 3 CEMENT V1.1r3 at 922.36 MHz",
+    "url": "https://github.com/sueppchen/PixMob_waveband/issues/10",
+    "kind": "bench report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "One owner reports 922.36 MHz at up to 3 m and offers offset-aware formula."
+    ],
+    "limitations": [
+      "One high-band frequency, one trial per distance, no SDR or center measurement."
+    ]
+  },
+  {
+    "id": "RF-APLOG",
+    "title": "RF control and confounder log",
+    "url": "https://github.com/ximloke/pixmob-studio/blob/cbda0d6a214a8e1cf212e71cf3ff1d7c3eaf3425/docs/VERIFICATION.md",
+    "kind": "bench log",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "RF/IR controls, wiring fault, waking inconsistencies and distance tests."
+    ],
+    "limitations": [
+      "Conditions vary by run."
+    ]
+  },
+  {
+    "id": "RF-GU",
+    "title": "Shakira 4-LED HackRF capture replay",
+    "url": "https://github.com/Guus245/pixmob-rf-controller/blob/5ad7716d36a2c146e75e52e2baba46694701257f/README.md",
+    "kind": "bench and implementation report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Working named capture replays and unsuccessful checksum reuse/I2C work."
+    ],
+    "limitations": [
+      "Proposed CRC-16 contradicted by saved pulses, no exact Tourmaline PCB ID."
+    ]
+  },
+  {
+    "id": "RF-GRAW",
+    "title": "Shakira HackRF named waveform arrays",
+    "url": "https://github.com/Guus245/pixmob-rf-controller/blob/5ad7716d36a2c146e75e52e2baba46694701257f/pixmob_hackrf.py",
+    "kind": "source data",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Contains 17 named single-color arrays that decode with established CRC-12."
+    ],
+    "limitations": [
+      "Reused data are not independent venue recordings."
+    ]
+  },
+  {
+    "id": "RF-GCODE",
+    "title": "Shakira project decoder map",
+    "url": "https://github.com/Guus245/pixmob-rf-controller/blob/5ad7716d36a2c146e75e52e2baba46694701257f/rf_codec.py",
+    "kind": "source code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Uses a differently permuted value table to interpret waveforms."
+    ],
+    "limitations": [
+      "Complicates comparison of fields and purported checksum."
+    ]
+  },
+  {
+    "id": "RF-RFDS",
+    "title": "HopeRF CMT2210LH V0.7 crystalline specifications",
+    "url": "https://www.hoperf.com/uploads/CMT2210LH_Datasheet_EN-V0.7-250915_1757984208.pdf",
+    "kind": "manufacturer datasheet",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Table 5 lists 26.1522 MHz at nominal 915 MHz; default IF bandwidth 240 kHz at bands other than 433.92."
+    ],
+    "limitations": [
+      "Candidate part only."
+    ]
+  },
+  {
+    "id": "RF-GIS",
+    "title": "ESP32 and HopeRF96 on EU Cement",
+    "url": "https://github.com/gijsn/esp32_pixmob_tx/blob/31ac70a262faffb17eff8ef7ddc288fd06017a8d/README.md",
+    "kind": "bench port",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Author reports 868 MHz CEMENT V1.1 using a non-CC1101 radio."
+    ],
+    "limitations": [
+      "915 suggestion lacks a corresponding test."
+    ]
+  },
+  {
+    "id": "RF-MAJ",
+    "title": "Original 915 MHz OOK radio port",
+    "url": "https://github.com/MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero/blob/695644e3f0d7762f0994c52ff48990f5f22d4829/main.cpp",
+    "kind": "source code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "RadioLib sets 915.0 MHz and OOK explicitly."
+    ],
+    "limitations": [
+      "Source setpoint is not a sensitivity sweep."
+    ]
+  },
+  {
+    "id": "RF-MAJ2",
+    "title": "Cement WeMos D1 mini port",
+    "url": "https://github.com/MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101/blob/6d4475d3eacfb2bf72dca02d0962445a4d8c251c/main.cpp",
+    "kind": "source code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "915 MHz option and an application for Cement commands."
+    ],
+    "limitations": [
+      "No proof for Tourmaline."
+    ]
+  },
+  {
+    "id": "RF-MAJR",
+    "title": "Author’s report of successful waveform reuse",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/43#issuecomment-1769797180",
+    "kind": "firsthand report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "LoRa-capable board controlled a PixMob using OOK signals."
+    ],
+    "limitations": [
+      "No model match or field-strength measurement."
+    ]
+  },
+  {
+    "id": "RF-FRC",
+    "title": "French CEMENT V1.1r3 bench, 868 and 915 comparison",
+    "url": "https://github.com/My5t3r10us/rf-light-pixmob-waveband/blob/0932d73de89eb26fb8d1b6aa05417edd2b2605dc/docs/02-protocole-pixmob.md",
+    "kind": "bench report",
+    "language": "fr",
+    "access_status": "read",
+    "key_findings": [
+      "Only 868 MHz passed alternating-frequency trial. Repeats mattered for this author's replay setup."
+    ],
+    "limitations": [
+      "Claim of unknown CRC superseded by older independent work."
+    ]
+  },
+  {
+    "id": "RF-FRL",
+    "title": "PixMob Live French Wave2 controller",
+    "url": "https://github.com/Atomik31/Pixmob-live/blob/9e48775374ea0221d7699ff9fa059cd6a1a2b9ca/README.md",
+    "kind": "implementation report",
+    "language": "fr",
+    "access_status": "read",
+    "key_findings": [
+      "868.41 MHz ESP32 and Flipper bridge with Wi-Fi UI."
+    ],
+    "limitations": [
+      "No comparable per-unit trial matrix."
+    ]
+  },
+  {
+    "id": "RF-SKY",
+    "title": "XIAO C6 Cement controller",
+    "url": "https://github.com/SkyThes/PixMob-bracelet-ESP32-C6-Controller/blob/dc025d9f03fb485edf8f31fb53bcc4fd96ec5795/README.md",
+    "kind": "implementation port",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Derivative Cement port and matched 868 radio."
+    ],
+    "limitations": [
+      "Not independent protocol derivation."
+    ]
+  },
+  {
+    "id": "RF-LES",
+    "title": "AtomS3 IR-only experiment",
+    "url": "https://github.com/lescai/pixmob-playground/blob/9ca68900b7291c24b70e16abc04053bf5e890d48/main.py",
+    "kind": "source code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Reads like a general wristband repo but implements IR pulse output."
+    ],
+    "limitations": [
+      "Exclude from RF evidence."
+    ]
+  }
+]

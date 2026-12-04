@@ -1,0 +1,14 @@
+{
+  "port": "\u25cf  Flipper  /  COM5",
+  "slider": 50,
+  "demo_started": true,
+  "esc_stopped_playback": true,
+  "final_clear": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ]
+}

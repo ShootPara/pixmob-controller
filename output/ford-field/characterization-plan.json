@@ -1,0 +1,244 @@
+{
+  "unit": "FF01",
+  "source_profile_sha256": "9cfdb8051d3fb853efb57288fa71a631ec77221d8b5f2dba7cb562c4ad4ada81",
+  "measured_results": [],
+  "stage": "preregistered design",
+  "confirmed_operating_hz": 915000000,
+  "status": "prepared",
+  "reference": {
+    "cue": "red-quick",
+    "path": "output/ford-field/vectors/red-quick-915000000.sub",
+    "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+    "sessions": [
+      "20261204T122228Z-73b62d22",
+      "20261204T122453Z-6e48d865"
+    ]
+  },
+  "frequency_recipe": "Change only the reference file's frequency header. Recheck duration and pulse-list equality. Hold coupling and power fixed. Repeat boundary points on another day; report tested points and 100 kHz spacing.",
+  "candidate_frames": {
+    "red": {
+      "fields_hex": "11 00 3f 00 00 07 00",
+      "symbols_hex": "51 4d 84 a6 84 84 24 84 4c",
+      "crc12": 2033
+    },
+    "green": {
+      "fields_hex": "11 3f 00 00 00 07 00",
+      "symbols_hex": "8a 4d a6 84 84 84 24 84 4c",
+      "crc12": 2039
+    },
+    "blue": {
+      "fields_hex": "11 00 00 3f 00 07 00",
+      "symbols_hex": "51 4d 84 84 a6 84 24 84 24",
+      "crc12": 497
+    },
+    "dim_red": {
+      "fields_hex": "11 00 18 00 00 07 00",
+      "symbols_hex": "9a 4d 84 42 84 84 24 84 84",
+      "crc12": 53
+    },
+    "off": {
+      "fields_hex": "11 00 00 00 00 07 00",
+      "symbols_hex": "66 4d 84 84 84 84 24 84 85",
+      "crc12": 2820
+    },
+    "hold_500": {
+      "fields_hex": "11 00 3f 00 00 04 00",
+      "symbols_hex": "36 4d 84 a6 84 84 66 84 44",
+      "crc12": 1935
+    },
+    "hold_1000": {
+      "fields_hex": "11 00 3f 00 00 05 00",
+      "symbols_hex": "2d 4d 84 a6 84 84 64 84 29",
+      "crc12": 1364
+    },
+    "red_plus_blue": {
+      "fields_hex": "11 00 3f 3f 00 07 00",
+      "symbols_hex": "66 4d 84 a6 a6 84 24 84 92",
+      "crc12": 3332
+    }
+  },
+  "recipe": "At the confirmed Hz replace only the red action frames. Keep the wake portion, action repeat count, cell timing and inter-frame quiet periods of the confirmed file. Decode the completed file and verify every field and gap before a bench run.",
+  "registered_blocks": [
+    {
+      "name": "frequency",
+      "levels": [
+        914800000,
+        914900000,
+        915000000,
+        915100000,
+        915200000
+      ],
+      "observed_start": "Reproduce the confirmed cue's start state",
+      "order": [
+        914800000,
+        914900000,
+        "sham",
+        915100000,
+        915200000,
+        914900000,
+        915100000,
+        "sham",
+        915000000,
+        915200000,
+        "sham",
+        914900000,
+        915200000,
+        915200000,
+        914800000,
+        914900000,
+        915100000,
+        914800000,
+        915100000,
+        915000000,
+        "sham",
+        "sham",
+        915000000,
+        914900000,
+        915200000,
+        915100000,
+        914800000,
+        915000000,
+        914800000,
+        915000000
+      ],
+      "prediction": "Estimate successful settings and bracket a transition if present.",
+      "primary_endpoint": "Correct transitions / five valid trials per frequency; a reliable point needs >=4 hits and zero sham hits"
+    },
+    {
+      "name": "channels",
+      "levels": [
+        "red",
+        "green",
+        "blue"
+      ],
+      "observed_start": "Dark",
+      "order": [
+        "sham",
+        "green",
+        "green",
+        "blue",
+        "red",
+        "green",
+        "sham",
+        "blue",
+        "sham",
+        "green",
+        "red",
+        "sham",
+        "red",
+        "blue",
+        "sham",
+        "blue",
+        "green",
+        "red",
+        "blue",
+        "red"
+      ],
+      "prediction": "Each predicted primary enters its calibrated class.",
+      "primary_endpoint": "Three consecutive valid on-color samples"
+    },
+    {
+      "name": "brightness",
+      "levels": [
+        "red",
+        "dim_red"
+      ],
+      "observed_start": "Dark",
+      "order": [
+        "dim_red",
+        "red",
+        "dim_red",
+        "dim_red",
+        "red",
+        "sham",
+        "sham",
+        "red",
+        "red",
+        "red",
+        "sham",
+        "sham",
+        "dim_red",
+        "sham",
+        "dim_red"
+      ],
+      "prediction": "Median lit red-channel counts for dim red are lower.",
+      "primary_endpoint": "Median plateau across trials, excluding clipped or unresolved windows"
+    },
+    {
+      "name": "off",
+      "levels": [
+        "off"
+      ],
+      "observed_start": "Stable red established using the confirmed cue",
+      "order": [
+        "sham",
+        "off",
+        "off",
+        "off",
+        "sham",
+        "off",
+        "sham",
+        "off",
+        "sham",
+        "sham"
+      ],
+      "prediction": "Clear returns to the calibrated dark range; lit-start shams remain lit.",
+      "primary_endpoint": "Three consecutive valid dark samples"
+    },
+    {
+      "name": "hold",
+      "levels": [
+        "hold_500",
+        "hold_1000"
+      ],
+      "observed_start": "Dark",
+      "order": [
+        "hold_500",
+        "hold_1000",
+        "hold_500",
+        "hold_1000",
+        "sham",
+        "hold_500",
+        "hold_500",
+        "sham",
+        "sham",
+        "hold_1000",
+        "hold_1000",
+        "sham",
+        "hold_500",
+        "hold_1000",
+        "sham"
+      ],
+      "prediction": "The published hold setting 5 persists longer than 4.",
+      "primary_endpoint": "After last action frame, time to sustained dark; right-censor at 5 s"
+    },
+    {
+      "name": "held_out_mix",
+      "levels": [
+        "red_plus_blue"
+      ],
+      "observed_start": "Dark",
+      "order": [
+        "sham",
+        "red_plus_blue",
+        "red_plus_blue",
+        "sham",
+        "red_plus_blue",
+        "sham",
+        "sham",
+        "sham",
+        "red_plus_blue",
+        "red_plus_blue"
+      ],
+      "prediction": "Relative to red, the blue fraction rises and red stays above dark.",
+      "primary_endpoint": "Blind score of two channel changes against the established red and dark references"
+    }
+  ],
+  "controls": [
+    "Blind scorer to randomized assignment; score from locked calibration.",
+    "Keep die orientation, interval since power-up and foil geometry fixed.",
+    "Require the observed start state before each action or matched-duration sham.",
+    "Interleave the confirmed reference before and after each block. Discard a block if it fails.",
+    "Keep all raw records, null results, independent carrier observations and missing channels."
+  ]
+}

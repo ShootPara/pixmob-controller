@@ -1,0 +1,14 @@
+{
+  "stage": "reference",
+  "name": "green",
+  "dispatch_ns": 864883609000000,
+  "corrected": [
+    48.0,
+    330.0,
+    182.0
+  ],
+  "n": 30,
+  "clear_max": 526,
+  "clear_min": 525,
+  "passed": true
+}

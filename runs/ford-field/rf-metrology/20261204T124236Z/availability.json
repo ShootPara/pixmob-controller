@@ -1,0 +1,14 @@
+{
+  "checked_utc": "2026-12-04T12:42:36.996024+00:00",
+  "evidence": "owner confirmation and Windows present-device inventory",
+  "connected_instruments": [
+    "Flipper Zero USB 0483:5740, requested transmit setting available",
+    "Mega 2560 USB 2341:0042, APDS9960 optical capture"
+  ],
+  "independent_calibrated_receiver_available": false,
+  "owner_statement": "No separate RF instrument available",
+  "measured_emitter_hz": null,
+  "sensitivity_curve": null,
+  "required_for_carrier": "Independent calibrated 915 MHz receiver or analyzer and an on-burst measurement of the same finite lighting cue.",
+  "required_for_sensitivity": "Verified emitted signal, controlled signal levels and repeatable RF coupling, with the reference cue and a fixed light-response criterion."
+}

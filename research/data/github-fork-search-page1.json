@@ -1,0 +1,1341 @@
+{
+  "total_count": 127,
+  "incomplete_results": false,
+  "items": [
+    {
+      "full_name": "kalon33/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/kalon33/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2026-11-22T10:09:44Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Salain810/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/Salain810/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2026-11-14T07:56:00Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "s4v4g3/pixmob-wave2-flipper-zero",
+      "html_url": "https://github.com/s4v4g3/pixmob-wave2-flipper-zero",
+      "description": "Control PixMob Wave2 / Waveband 2 RF LED wristbands with a Flipper Zero — ready-to-use 868.415 MHz Sub-GHz files, 20 colors and a persistent OFF, no external radio module.",
+      "default_branch": "main",
+      "pushed_at": "2026-10-26T17:05:03Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "grant40g/PixMob_waveband",
+      "html_url": "https://github.com/grant40g/PixMob_waveband",
+      "description": "Flipper Zero .sub files",
+      "default_branch": "main",
+      "pushed_at": "2026-08-25T06:26:26Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "bkelm816/pixmob-wave2-flipper-zero",
+      "html_url": "https://github.com/bkelm816/pixmob-wave2-flipper-zero",
+      "description": "Control PixMob Wave2 / Waveband 2 RF LED wristbands with a Flipper Zero — ready-to-use 868.415 MHz Sub-GHz files, 20 colors and a persistent OFF, no external radio module.",
+      "default_branch": "main",
+      "pushed_at": "2026-08-10T01:33:11Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "artymih/pixmob-wave2-flipper-zero",
+      "html_url": "https://github.com/artymih/pixmob-wave2-flipper-zero",
+      "description": "Control PixMob Wave2 / Waveband 2 RF LED wristbands with a Flipper Zero — ready-to-use 868.415 MHz Sub-GHz files, 20 colors and a persistent OFF, no external radio module.",
+      "default_branch": "main",
+      "pushed_at": "2026-08-10T01:33:11Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Twentii1NotDef/pixmob-wave2-flipper-zero",
+      "html_url": "https://github.com/Twentii1NotDef/pixmob-wave2-flipper-zero",
+      "description": "Control PixMob Wave2 / Waveband 2 RF LED wristbands with a Flipper Zero — ready-to-use 868.415 MHz Sub-GHz files, 20 colors and a persistent OFF, no external radio module.",
+      "default_branch": "main",
+      "pushed_at": "2026-08-10T01:33:11Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "thehanslevi/flipper-pixmob-ir-codes",
+      "html_url": "https://github.com/thehanslevi/flipper-pixmob-ir-codes",
+      "description": "Control your PixMob wristbands at home with a Flipper Zero",
+      "default_branch": "main",
+      "pushed_at": "2026-06-14T03:10:59Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "jopschellekens/pixmob-rf-controller",
+      "html_url": "https://github.com/jopschellekens/pixmob-rf-controller",
+      "description": "Control PixMob Waveband 4 gen2 (868 MHz) wristbands via HackRF or ESP32+CC1101 — with full RF protocol documentation and brute-force discovery tools",
+      "default_branch": "main",
+      "pushed_at": "2026-05-29T15:02:58Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "deniswom/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/deniswom/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2026-05-15T10:41:13Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "dominikhoebert/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/dominikhoebert/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2026-03-25T16:00:59Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "meberlein/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/meberlein/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2026-09-19T17:11:18Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "MandyMeindersma/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/MandyMeindersma/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2026-02-06T04:19:57Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "fabKalix/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/fabKalix/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2026-02-06T04:19:57Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "carjavi/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/carjavi/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2026-02-06T04:19:57Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "3mp3r4dor/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/3mp3r4dor/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2026-02-06T04:19:57Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Samdifer/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/Samdifer/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2026-02-06T04:19:57Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "sunay31/pixmob-ir-reverse-engineering-with-sound-reactive-scripts",
+      "html_url": "https://github.com/sunay31/pixmob-ir-reverse-engineering-with-sound-reactive-scripts",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2025-11-20T14:36:19Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "amabillicristine/pixmob-web-controller",
+      "html_url": "https://github.com/amabillicristine/pixmob-web-controller",
+      "description": "Controller your Pixmob IR band using Web UI and IR Blaster on your phone.",
+      "default_branch": "master",
+      "pushed_at": "2025-10-29T00:31:00Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "rodrigoma/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/rodrigoma/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2025-07-30T02:03:10Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "topiux/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/topiux/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2025-07-30T02:03:10Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "etman555/MW-Pixmob-Diamond",
+      "html_url": "https://github.com/etman555/MW-Pixmob-Diamond",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2025-07-30T02:03:10Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "twistedpro/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/twistedpro/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2025-07-30T02:03:10Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Stxr-z/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/Stxr-z/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2025-07-30T02:03:10Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "pixelatedpic/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/pixelatedpic/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2025-07-30T02:03:10Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "danisanz27/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/danisanz27/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2025-07-30T02:03:10Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "MuskanSinhaPi/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/MuskanSinhaPi/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2025-07-30T02:03:10Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "zaiboo786/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+      "html_url": "https://github.com/zaiboo786/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+      "description": "\"If I have seen further, it is by standing on the shoulders of Giants.\" - Sir Isaac Newton",
+      "default_branch": "main",
+      "pushed_at": "2025-07-08T05:13:02Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "skelliam/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/skelliam/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2025-02-01T17:55:27Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "kalon33/PixMob_IR",
+      "html_url": "https://github.com/kalon33/PixMob_IR",
+      "description": "PixMob IR Reverse Engineering",
+      "default_branch": "master",
+      "pushed_at": "2025-01-22T07:32:29Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "topiux/PixMob_IR",
+      "html_url": "https://github.com/topiux/PixMob_IR",
+      "description": "PixMob IR Reverse Engineering",
+      "default_branch": "master",
+      "pushed_at": "2025-01-22T07:32:29Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "just4phil/PixMob_IR",
+      "html_url": "https://github.com/just4phil/PixMob_IR",
+      "description": "PixMob IR Reverse Engineering",
+      "default_branch": "master",
+      "pushed_at": "2025-01-22T07:32:29Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Quarks83/pixxy_PixMob",
+      "html_url": "https://github.com/Quarks83/pixxy_PixMob",
+      "description": "Pixxy is a RP-Pico&MicroPython based remote control for PixMob bracelets.",
+      "default_branch": "main",
+      "pushed_at": "2024-10-06T19:02:25Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "cryogen/Pi_Py_Ir",
+      "html_url": "https://github.com/cryogen/Pi_Py_Ir",
+      "description": "Pi Py IR - Pixmob Raspberry Pi IR Transmitter",
+      "default_branch": "main",
+      "pushed_at": "2024-09-19T14:23:58Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "sean1983/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/sean1983/pixmob-ir-reverse-engineering",
+      "description": "Control of PixMob IR Wristbands via DMX/ArtNet",
+      "default_branch": "main",
+      "pushed_at": "2024-09-18T14:22:17Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "sean1983/pixxy",
+      "html_url": "https://github.com/sean1983/pixxy",
+      "description": "Pixxy is a RP-Pico&MicroPython based remote control for PixMob bracelets.",
+      "default_branch": "main",
+      "pushed_at": "2024-09-12T13:54:54Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "wouterdedroog/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/wouterdedroog/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-21T21:06:42Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "marcoliva96/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/marcoliva96/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Jon2G/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/Jon2G/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "dl2gh/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/dl2gh/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "yffud/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/yffud/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "floherian/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/floherian/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "JDOUBLE-U/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/JDOUBLE-U/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "gvivekchary/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/gvivekchary/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Quarks83/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/Quarks83/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Laxman72002/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/Laxman72002/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "hoangminhanhtai/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/hoangminhanhtai/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "2113-smurf/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/2113-smurf/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "yvonneTseng1/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/yvonneTseng1/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "rizzrr5/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/rizzrr5/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-18T02:00:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Quarks83/PixMob_IR",
+      "html_url": "https://github.com/Quarks83/PixMob_IR",
+      "description": "PixMob IR Reverse Engineering",
+      "default_branch": "master",
+      "pushed_at": "2024-08-18T01:55:12Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "sean1983/PixMob_IR",
+      "html_url": "https://github.com/sean1983/PixMob_IR",
+      "description": "PixMob IR Reverse Engineering",
+      "default_branch": "master",
+      "pushed_at": "2024-08-18T01:55:12Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "IvanR3D/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/IvanR3D/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-08-17T15:23:31Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "redlegoman/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/redlegoman/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-06-20T07:32:29Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "javitu/PixMob_waveband",
+      "html_url": "https://github.com/javitu/PixMob_waveband",
+      "description": "reverse engineering pixmob RF enabled waveband",
+      "default_branch": "main",
+      "pushed_at": "2024-06-10T21:17:21Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "fabKalix/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+      "html_url": "https://github.com/fabKalix/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+      "description": "\"If I have seen further, it is by standing on the shoulders of Giants.\" - Sir Isaac Newton",
+      "default_branch": "main",
+      "pushed_at": "2024-06-03T02:56:44Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "Salain810/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+      "html_url": "https://github.com/Salain810/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+      "description": "\"If I have seen further, it is by standing on the shoulders of Giants.\" - Sir Isaac Newton",
+      "default_branch": "main",
+      "pushed_at": "2024-06-03T02:56:44Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "javitu/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+      "html_url": "https://github.com/javitu/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+      "description": "\"If I have seen further, it is by standing on the shoulders of Giants.\" - Sir Isaac Newton",
+      "default_branch": "main",
+      "pushed_at": "2024-06-03T02:56:44Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "MoltenCoffee/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/MoltenCoffee/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-05-26T23:09:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "jithinraj/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/jithinraj/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-05-26T23:09:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Rhea-Eve/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/Rhea-Eve/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-05-26T23:09:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Bournetoride/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/Bournetoride/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-05-26T23:09:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "MEESAM749/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/MEESAM749/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-05-26T23:09:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Tewapirat/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/Tewapirat/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-05-26T23:09:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "tangchi695/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/tangchi695/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-05-26T23:09:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "jmarcelino/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/jmarcelino/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-05-26T23:09:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "keyman9848/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/keyman9848/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-05-26T23:09:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "yogithapolavarapu/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/yogithapolavarapu/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-05-26T23:09:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "gmodena/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/gmodena/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-05-26T23:09:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "lflores10/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/lflores10/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-05-26T23:09:38Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "zacharesmer/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/zacharesmer/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-04-30T23:26:22Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "qunwang6/pixmob-web-controller",
+      "html_url": "https://github.com/qunwang6/pixmob-web-controller",
+      "description": "Controller your Pixmob IR band using Web UI and IR Blaster on your phone.",
+      "default_branch": "master",
+      "pushed_at": "2024-03-24T14:42:00Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "topiux/pixmob-web-controller",
+      "html_url": "https://github.com/topiux/pixmob-web-controller",
+      "description": "Controller your Pixmob IR band using Web UI and IR Blaster on your phone.",
+      "default_branch": "master",
+      "pushed_at": "2024-03-24T14:42:00Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "flaaaashly/pixmob-web-controller-android",
+      "html_url": "https://github.com/flaaaashly/pixmob-web-controller-android",
+      "description": "Controller your Pixmob IR band using Web UI and IR Blaster on your phone.",
+      "default_branch": "master",
+      "pushed_at": "2024-03-24T14:42:00Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "Sn0w3y/pixmob-web-controller",
+      "html_url": "https://github.com/Sn0w3y/pixmob-web-controller",
+      "description": "Controller your Pixmob IR band using Web UI and IR Blaster on your phone.",
+      "default_branch": "master",
+      "pushed_at": "2024-03-24T14:42:00Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "nb-programmer/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/nb-programmer/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2024-03-08T16:07:22Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "cuteofdragon/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/cuteofdragon/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-09-21T18:20:11Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "alexcode240/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/alexcode240/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-09-21T18:20:11Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "fengjixuchui/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/fengjixuchui/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-06-06T23:43:14Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Fl0w3rCh1ld/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/Fl0w3rCh1ld/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-06-06T23:43:14Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "eziologico/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/eziologico/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-06-06T23:43:14Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "topher097/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/topher097/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-05-10T15:27:39Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "J5Wood/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/J5Wood/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-05-10T15:27:39Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "GAL1L3OON/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/GAL1L3OON/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-03-25T16:25:28Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "hugodemiglio/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/hugodemiglio/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-03-21T02:40:36Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "rafabarzotto/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/rafabarzotto/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-03-19T16:09:02Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "luigimoraes/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/luigimoraes/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-03-19T16:09:02Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "gothicbagheera/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/gothicbagheera/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-02-20T23:33:20Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "vitao82/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/vitao82/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-02-20T23:33:20Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "JuanGarciaR/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/JuanGarciaR/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-01-02T20:41:43Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "eritsalgado/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/eritsalgado/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-01-02T20:41:43Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "ankalagon17/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/ankalagon17/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2023-01-02T20:41:43Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "hckrdan/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/hckrdan/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2022-12-15T00:08:16Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "edooper/pixmob-music-rhythm",
+      "html_url": "https://github.com/edooper/pixmob-music-rhythm",
+      "description": "project for sync your PixMob wristbands with the music",
+      "default_branch": "main",
+      "pushed_at": "2022-12-13T22:22:16Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "WingTangWong/OYHER-pixmob-music-rhythm",
+      "html_url": "https://github.com/WingTangWong/OYHER-pixmob-music-rhythm",
+      "description": "project for sync your PixMob wristbands with the music",
+      "default_branch": "main",
+      "pushed_at": "2022-12-13T22:22:16Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Dev-Fizet/Pix-Mob-Control",
+      "html_url": "https://github.com/Dev-Fizet/Pix-Mob-Control",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home and control with Python",
+      "default_branch": "main",
+      "pushed_at": "2022-11-29T15:06:16Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "pablonsky/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/pablonsky/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2022-10-20T20:39:39Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "cahebebe/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/cahebebe/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2022-10-20T20:39:39Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Joango95/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/Joango95/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2022-10-20T20:39:39Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "jccm17/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/jccm17/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2022-10-20T20:39:39Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    }
+  ]
+}

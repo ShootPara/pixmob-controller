@@ -1,0 +1,43 @@
+{
+  "unit": "EMPTY",
+  "experiment": "detroit-white",
+  "created_utc": "2026-12-04T12:20:57.836348+00:00",
+  "seed": 260009266419415242569087984334706761878,
+  "reset_to_dark": {
+    "file": "output/ford-field/direct-colors/off-quick-915000000.sub",
+    "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+  },
+  "cohort": "as-found, time since battery insertion unknown",
+  "pre_s": 2,
+  "post_s": 5,
+  "trials": [
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "detroit-white",
+      "duration_s": 1.001674,
+      "file": "output/ford-field/vectors/detroit-white-915000000.sub",
+      "sha256": "9839fc93f077d08ad4094f255f6e2af25dab746db3dab7d83567ffa46950a1f8",
+      "id": "7169130c221b"
+    },
+    {
+      "sham": true,
+      "requested_hz": 915000000,
+      "cue": "detroit-white",
+      "duration_s": 1.001674,
+      "file": "output/ford-field/vectors/detroit-white-915000000.sub",
+      "sha256": "9839fc93f077d08ad4094f255f6e2af25dab746db3dab7d83567ffa46950a1f8",
+      "id": "492433c22441"
+    },
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "detroit-white",
+      "duration_s": 1.001674,
+      "file": "output/ford-field/vectors/detroit-white-915000000.sub",
+      "sha256": "9839fc93f077d08ad4094f255f6e2af25dab746db3dab7d83567ffa46950a1f8",
+      "id": "604bd5379d92"
+    }
+  ],
+  "geometry": "owner's foil-lid shoebox; Flipper outside; relative distances unmeasured"
+}

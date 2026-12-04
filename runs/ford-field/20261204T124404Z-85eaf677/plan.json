@@ -1,0 +1,106 @@
+{
+  "unit": "FF02",
+  "experiment": "confirm",
+  "created_utc": "2026-12-04T12:44:04.187611+00:00",
+  "seed": 312556644194929245811345560496627291721,
+  "reset_to_dark": {
+    "file": "output/ford-field/direct-colors/off-quick-915000000.sub",
+    "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+  },
+  "cohort": "as-found, time since battery insertion unknown",
+  "pre_s": 2,
+  "post_s": 5,
+  "trials": [
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "66652a976cd8"
+    },
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "34cf0acad678"
+    },
+    {
+      "sham": true,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "99b098578a53"
+    },
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "b36a0d1dad89"
+    },
+    {
+      "sham": true,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "3f872025b9e2"
+    },
+    {
+      "sham": true,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "314b1cc4da5c"
+    },
+    {
+      "sham": true,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "4cc89164c6a3"
+    },
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "026fc38c2038"
+    },
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "5bf48d39e214"
+    },
+    {
+      "sham": true,
+      "requested_hz": 915000000,
+      "cue": "red-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "id": "5669438e4369"
+    }
+  ],
+  "geometry": "owner's foil-lid shoebox; Flipper outside; relative distances unmeasured"
+}

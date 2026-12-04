@@ -1,0 +1,15 @@
+{
+  "computer": "bench PC",
+  "port": "COM4",
+  "baud": 115200,
+  "data_bits": 8,
+  "parity": "None",
+  "stop_bits": 1,
+  "flow_control": "None",
+  "dtr": true,
+  "started_utc": "2026-11-29T23:47:44.5203606+00:00",
+  "requested_seconds": 25,
+  "elapsed_seconds": 25.005,
+  "log_path": "logs/light-rig-serial-20261129T234744485Z.log",
+  "error": null
+}

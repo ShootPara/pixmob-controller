@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-04T14:40:31.579188+00:00",
+  "device": "Flipper Zero",
+  "file": {
+    "sha256": "7a59bcd08aa0b14d41504f87f960eca2c025607a5227a9fda9a2159d6ece5108",
+    "duration_s": 60.0,
+    "frequency_hz": 915000000,
+    "size": 70845,
+    "path": "/ext/subghz/Ford_Field/Demo.sub"
+  },
+  "reference": "runs/ford-field/panel/20261204T142741Z/summary.json",
+  "verification": "Final SD file read back byte for byte. SHA-256 matches the full-intensity optically tested Windows demo."
+}

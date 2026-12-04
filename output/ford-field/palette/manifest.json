@@ -1,0 +1,242 @@
+[
+  {
+    "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5788,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 00",
+    "frames": 20,
+    "duration_us": 1257150,
+    "name": "red",
+    "path": "output/ford-field/palette/red.sub",
+    "zip_member": "tourmaline_868/quick_after_wake/02_RED_G0_QUICK.sub",
+    "archive_sha256": "42c192f92f08946a400fbc0127bd4e418896c48ab4f369fc985e2f47bc909213",
+    "member_sha256": "6317384896b241450a0d3995c75da06a7e64a95b8ffe157c092be72860549e95"
+  },
+  {
+    "sha256": "a2e0ff0140bf7f3490cbbee9c22abf09d81cbe197c24eb48a066ce3ca1be0249",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5648,
+    "rgb": [
+      0,
+      255,
+      0
+    ],
+    "wire_grb": [
+      63,
+      0,
+      0
+    ],
+    "body_hex": "11 3f 00 00 00 07 00",
+    "frames": 20,
+    "duration_us": 1257150,
+    "name": "green",
+    "path": "output/ford-field/palette/green.sub",
+    "zip_member": "tourmaline_868/quick_after_wake/03_GREEN_G0_QUICK.sub",
+    "archive_sha256": "42c192f92f08946a400fbc0127bd4e418896c48ab4f369fc985e2f47bc909213",
+    "member_sha256": "b1184b30d9cde7ae1999648157d6949410272782e685e57cb36ad9a48da22d42"
+  },
+  {
+    "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5768,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 00",
+    "frames": 20,
+    "duration_us": 1257150,
+    "name": "blue",
+    "path": "output/ford-field/palette/blue.sub",
+    "zip_member": "tourmaline_868/quick_after_wake/04_BLUE_G0_QUICK.sub",
+    "archive_sha256": "42c192f92f08946a400fbc0127bd4e418896c48ab4f369fc985e2f47bc909213",
+    "member_sha256": "12471f5bed75f4d4b85f79ce231379a86ff458549c6079a16f30152ecc70a171"
+  },
+  {
+    "sha256": "42ab4036fdaaa6493ea59478682620aca3d32d607fb98f0185c7b70b4c614ab8",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5982,
+    "rgb": [
+      255,
+      255,
+      0
+    ],
+    "wire_grb": [
+      63,
+      63,
+      0
+    ],
+    "body_hex": "11 3f 3f 00 00 07 00",
+    "frames": 20,
+    "duration_us": 1257150,
+    "name": "yellow",
+    "path": "output/ford-field/palette/yellow.sub",
+    "zip_member": "tourmaline_868/quick_after_wake/09_YELLOW_G0_QUICK.sub",
+    "archive_sha256": "42c192f92f08946a400fbc0127bd4e418896c48ab4f369fc985e2f47bc909213",
+    "member_sha256": "d13ee5c5f40c8b39667cb2d46482a7aa03f23147b9c5fd58f60ac2344d8f6baa"
+  },
+  {
+    "sha256": "60e7790360c8f133faaf4e7de27171ff179d06f95b932f5d9a0b5a0ecd56882c",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5827,
+    "rgb": [
+      128,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      32,
+      63
+    ],
+    "body_hex": "11 00 20 3f 00 07 00",
+    "frames": 20,
+    "duration_us": 1257150,
+    "name": "purple",
+    "path": "output/ford-field/palette/purple.sub",
+    "zip_member": "tourmaline_868/quick_after_wake/14_PURPLE_G0_QUICK.sub",
+    "archive_sha256": "42c192f92f08946a400fbc0127bd4e418896c48ab4f369fc985e2f47bc909213",
+    "member_sha256": "4040f7d5c4abfd714fe82c15b686eca9d8a1c5715af05b9f559c2274bdb10a89"
+  },
+  {
+    "sha256": "4d6523869f264a9054ded9a09a9855a5d0491793d7b5c317f769527cd56e691a",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5988,
+    "rgb": [
+      255,
+      255,
+      255
+    ],
+    "wire_grb": [
+      63,
+      63,
+      63
+    ],
+    "body_hex": "11 3f 3f 3f 00 07 00",
+    "frames": 20,
+    "duration_us": 1257150,
+    "name": "white",
+    "path": "output/ford-field/palette/white.sub",
+    "zip_member": "tourmaline_868/quick_after_wake/05_WHITE_G0_QUICK.sub",
+    "archive_sha256": "42c192f92f08946a400fbc0127bd4e418896c48ab4f369fc985e2f47bc909213",
+    "member_sha256": "65beefc1fd1b132ec8a6bc301d8c3af45f7083dbb8696d9e0e76f681d08a8eec"
+  },
+  {
+    "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5642,
+    "rgb": [
+      0,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      0,
+      0
+    ],
+    "body_hex": "11 00 00 00 00 07 00",
+    "frames": 20,
+    "duration_us": 1257150,
+    "name": "off",
+    "path": "output/ford-field/palette/off.sub",
+    "zip_member": "tourmaline_868/quick_after_wake/01_OFF_G0_QUICK.sub",
+    "archive_sha256": "42c192f92f08946a400fbc0127bd4e418896c48ab4f369fc985e2f47bc909213",
+    "member_sha256": "2d96fd53e8870e849eb1f31b80bf592c5a1e5a8fd499b3df363eb267003728e4"
+  },
+  {
+    "sha256": "8cfb39c23f60405b6480d93b9e2b3960f15047ac37177283b94c9cd199923619",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 6162,
+    "rgb": [
+      255,
+      80,
+      0
+    ],
+    "wire_grb": [
+      20,
+      63,
+      0
+    ],
+    "body_hex": "11 14 3f 00 00 07 00",
+    "frames": 20,
+    "duration_us": 1257150,
+    "name": "orange",
+    "path": "output/ford-field/palette/orange.sub",
+    "zip_member": "tourmaline_868/quick_after_wake/12_ORANGE_G0_QUICK.sub",
+    "archive_sha256": "42c192f92f08946a400fbc0127bd4e418896c48ab4f369fc985e2f47bc909213",
+    "member_sha256": "8ad6f6857b3d68a5734563d0002c0bce2cbd90ec455cb7deabfa385e53520222"
+  },
+  {
+    "sha256": "bfb62a4dbb2a30726b120d5a0e0fb4eced71ff75865688417bac326edb1ec509",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 6007,
+    "rgb": [
+      0,
+      255,
+      255
+    ],
+    "wire_grb": [
+      63,
+      0,
+      63
+    ],
+    "body_hex": "11 3f 00 3f 00 07 00",
+    "frames": 20,
+    "duration_us": 1257150,
+    "name": "cyan",
+    "path": "output/ford-field/palette/cyan.sub",
+    "zip_member": "tourmaline_868/quick_after_wake/10_CYAN_G0_QUICK.sub",
+    "archive_sha256": "42c192f92f08946a400fbc0127bd4e418896c48ab4f369fc985e2f47bc909213",
+    "member_sha256": "97c4af9b0104329ebb8c7e09e6ee552c4953f4c7c547958b056a791d9d046eb0"
+  },
+  {
+    "sha256": "42d0e5c884185b68985fe9470501b8fe760394da35ebe4dae2f3f31d67087a93",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 6027,
+    "rgb": [
+      255,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      63,
+      63
+    ],
+    "body_hex": "11 00 3f 3f 00 07 00",
+    "frames": 20,
+    "duration_us": 1257150,
+    "name": "magenta",
+    "path": "output/ford-field/palette/magenta.sub",
+    "zip_member": "tourmaline_868/quick_after_wake/11_MAGENTA_G0_QUICK.sub",
+    "archive_sha256": "42c192f92f08946a400fbc0127bd4e418896c48ab4f369fc985e2f47bc909213",
+    "member_sha256": "8e762256664b200b9bef9e1e891ba80502f6a9cdd87efd2f8d038a1c6fb87135"
+  }
+]

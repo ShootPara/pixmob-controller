@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-04T12:42:10.558102+00:00",
+  "unit_present_count": 1,
+  "powered_count": 1,
+  "lid_closed": true,
+  "specimen_id": "FF02",
+  "geometry_id": "owner-shoebox-01",
+  "observed_by": "owner",
+  "description": "Owner confirmed a different powered wristband alone in the closed fixture in place of FF01, with the sensor and Flipper positions retained. Model suffix and lot of FF02 were not read."
+}

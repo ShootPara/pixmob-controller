@@ -1,0 +1,869 @@
+{
+  "inputs": {
+    "raw": {
+      "url": "https://raw.githubusercontent.com/danielweidman/flipper-pixmob-ir-codes/4086afdf61d793f15bd8230ccfcde7159bb01e82/PixMob_main.ir",
+      "sha256": "628c7e92227636873fff476777fe077abebc9aadde044786cf0826821c5ec8a9"
+    },
+    "codec": {
+      "url": "https://raw.githubusercontent.com/jamesw343/PixMob_IR/2002f8b8c6689fbdb27ba6cc3601c0c6c1bbf7f7/pixmob_ir_protocol.py",
+      "sha256": "dacc02c1e6d011e2da888f32e8ca49d3d84fa1f4033583beeb84a38b375089e6"
+    }
+  },
+  "bit_cell_us": 700,
+  "method": "Check frame length, marker, six-to-eight-bit table membership and checksum. No hardware used.",
+  "total": 84,
+  "passed": 80,
+  "failed": [
+    "LT_GRN_FD_4",
+    "LT_GRN_FD_5",
+    "WHITISH_FD_4",
+    "WHITISH_FD_5"
+  ],
+  "presets": [
+    {
+      "name": "RED",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 29 21 56 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "29",
+      "expected_checksum_hex": "29",
+      "packet_valid": true,
+      "decoded_rgb": [
+        132,
+        32,
+        0
+      ]
+    },
+    {
+      "name": "RED_FD_1",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 29 21 56 86 21 5A 84 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "29",
+      "expected_checksum_hex": "29",
+      "packet_valid": true
+    },
+    {
+      "name": "RED_FD_2",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 29 21 56 86 21 59 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "29",
+      "expected_checksum_hex": "29",
+      "packet_valid": true
+    },
+    {
+      "name": "RED_FD_3",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 29 21 56 86 21 5A 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "29",
+      "expected_checksum_hex": "29",
+      "packet_valid": true
+    },
+    {
+      "name": "RED_FD_4",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 29 21 56 86 21 4C 94 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "29",
+      "expected_checksum_hex": "29",
+      "packet_valid": true
+    },
+    {
+      "name": "RED_FD_5",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 29 21 56 86 21 5A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "29",
+      "expected_checksum_hex": "29",
+      "packet_valid": true
+    },
+    {
+      "name": "RED_FD_6",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 29 21 56 86 21 59 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "29",
+      "expected_checksum_hex": "29",
+      "packet_valid": true
+    },
+    {
+      "name": "GRN",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 49 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "GRN_FD_1",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 49 86 21 5A 84 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "GRN_FD_2",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 49 86 21 59 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "GRN_FD_3",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 49 86 21 5A 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "GRN_FD_4",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 49 86 21 4C 94 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "GRN_FD_5",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 49 86 21 5A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "GRN_FD_6",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 49 86 21 59 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "LT_GRN",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 49 89 24",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "LT_GRN_FD_1",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 49 89 24 5A 84 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "LT_GRN_FD_2",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 49 89 24 59 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "LT_GRN_FD_3",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 49 89 24 5A 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "LT_GRN_FD_4",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 49 89 24 4C 94 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "6D",
+      "packet_valid": false
+    },
+    {
+      "name": "LT_GRN_FD_5",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 49 89 24 5A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "6D",
+      "packet_valid": false
+    },
+    {
+      "name": "LT_GRN_FD_6",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 49 89 24 59 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "YELGRN",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 8A 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "YELGRN_FD_1",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 8A 21 5A 84 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "YELGRN_FD_2",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 8A 21 59 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "YELGRN_FD_3",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 8A 21 5A 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "YELGRN_FD_4",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 8A 21 4C 94 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "YELGRN_FD_5",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 8A 21 5A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "YELGRN_FD_6",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 8A 21 59 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "BLUE",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 65 A9 22",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "BLUE_FD_1",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 65 A9 22 5A 84 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "BLUE_FD_2",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 65 A9 22 59 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "BLUE_FD_3",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 65 A9 22 5A 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "BLUE_FD_4",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 65 A9 22 4C 94 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "BLUE_FD_5",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 65 A9 22 5A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "BLUE_FD_6",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 65 A9 22 59 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "LT_BLUE",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 A5 6A 22",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "LT_BLUE_FD_1",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 A5 6A 22 5A 84 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "LT_BLUE_FD_2",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 A5 6A 22 59 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "LT_BLUE_FD_3",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 A5 6A 22 5A 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "LT_BLUE_FD_4",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 A5 6A 22 4C 94 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "LT_BLUE_FD_5",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 A5 6A 22 5A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "LT_BLUE_FD_6",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 A5 6A 22 59 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "MAG",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 46 8D 22",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "MAG_FD_1",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 46 8D 22 5A 84 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "MAG_FD_2",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 46 8D 22 59 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "MAG_FD_3",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 46 8D 22 5A 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "MAG_FD_4",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 46 8D 22 4C 94 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "MAG_FD_5",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 46 8D 22 5A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "MAG_FD_6",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 46 8D 22 59 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "YEL",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 4A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "YEL_FD_1",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 4A 86 21 5A 84 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "YEL_FD_2",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 4A 86 21 59 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "YEL_FD_3",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 4A 86 21 5A 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "YEL_FD_4",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 4A 86 21 4C 94 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "YEL_FD_5",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 4A 86 21 5A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "YEL_FD_6",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 A9 21 4A 86 21 59 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "A9",
+      "expected_checksum_hex": "A9",
+      "packet_valid": true
+    },
+    {
+      "name": "PINK",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 22",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "PINK_FD_1",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 22 5A 84 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "PINK_FD_2",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 22 59 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "PINK_FD_3",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 22 5A 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "PINK_FD_4",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 22 4C 94 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "PINK_FD_5",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 22 5A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "PINK_FD_6",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 22 59 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "OR",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 89 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "OR_FD_1",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 89 21 5A 84 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "OR_FD_2",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 89 21 59 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "OR_FD_3",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 89 21 5A 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "OR_FD_4",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 89 21 4C 94 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "OR_FD_5",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 89 21 5A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "OR_FD_6",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4A 89 21 59 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "WHITISH",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 24",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "WHITISH_FD_1",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 24 5A 84 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "WHITISH_FD_2",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 24 59 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "WHITISH_FD_3",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 24 5A 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "WHITISH_FD_4",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 24 4C 94 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "51",
+      "packet_valid": false
+    },
+    {
+      "name": "WHITISH_FD_5",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 24 5A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "51",
+      "packet_valid": false
+    },
+    {
+      "name": "WHITISH_FD_6",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 62 21 85 89 24 59 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "62",
+      "expected_checksum_hex": "62",
+      "packet_valid": true
+    },
+    {
+      "name": "TURQ",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4D 86 22",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "TURQ_FD_1",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4D 86 22 5A 84 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "TURQ_FD_2",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4D 86 22 59 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "TURQ_FD_3",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4D 86 22 5A 85 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "TURQ_FD_4",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4D 86 22 4C 94 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "TURQ_FD_5",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4D 86 22 5A 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    },
+    {
+      "name": "TURQ_FD_6",
+      "carrier_hz": 38000,
+      "duty_cycle": 0.33,
+      "encoded_frame_hex": "80 9A 21 4D 86 22 59 86 21",
+      "encoded_payload_codewords_valid": true,
+      "observed_checksum_hex": "9A",
+      "expected_checksum_hex": "9A",
+      "packet_valid": true
+    }
+  ]
+}

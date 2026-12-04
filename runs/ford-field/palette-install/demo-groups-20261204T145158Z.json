@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-04T14:52:04.876732+00:00",
+  "device": "Flipper Zero",
+  "file": {
+    "sha256": "563a86a47cc7b6a4a097df0f834183f0e3e695ad52a81a133b3169e869771f64",
+    "duration_s": 60.0,
+    "frequency_hz": 915000000,
+    "size": 70695,
+    "path": "/ext/subghz/Ford_Field/Demo.sub"
+  },
+  "group_passage": "32 to 38 s: red on group 0, blue on group 1, 0.5 s each, six pairs",
+  "verification": "Final handheld file read back byte for byte against the Windows demo."
+}

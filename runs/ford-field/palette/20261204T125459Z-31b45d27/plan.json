@@ -1,0 +1,110 @@
+{
+  "unit": "FF02",
+  "setup": {
+    "utc": "2026-12-04T12:42:10.558102+00:00",
+    "unit_present_count": 1,
+    "powered_count": 1,
+    "lid_closed": true,
+    "specimen_id": "FF02",
+    "geometry_id": "owner-shoebox-01",
+    "observed_by": "owner",
+    "description": "Owner confirmed a different powered wristband alone in the closed fixture in place of FF01, with the sensor and Flipper positions retained. Model suffix and lot of FF02 were not read."
+  },
+  "setup_sha256": "cca01f6d378e3438f127a1a9bdd23192f21d6d7ad08f392360489596e5000dd3",
+  "seed": 261204917,
+  "stages": [
+    [
+      "reference",
+      "red"
+    ],
+    [
+      "reference",
+      "green"
+    ],
+    [
+      "reference",
+      "blue"
+    ],
+    [
+      "blind",
+      "purple"
+    ],
+    [
+      "blind",
+      "sham"
+    ],
+    [
+      "blind",
+      "purple"
+    ],
+    [
+      "blind",
+      "yellow"
+    ],
+    [
+      "blind",
+      "yellow"
+    ],
+    [
+      "blind",
+      "sham"
+    ],
+    [
+      "blind",
+      "sham"
+    ],
+    [
+      "blind",
+      "yellow"
+    ],
+    [
+      "blind",
+      "purple"
+    ],
+    [
+      "drift",
+      "red"
+    ],
+    [
+      "drift",
+      "green"
+    ],
+    [
+      "drift",
+      "blue"
+    ]
+  ],
+  "fixture_hashes": {
+    "red": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+    "green": "a2e0ff0140bf7f3490cbbee9c22abf09d81cbe197c24eb48a066ce3ca1be0249",
+    "blue": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+    "yellow": "42ab4036fdaaa6493ea59478682620aca3d32d607fb98f0185c7b70b4c614ab8",
+    "purple": "60e7790360c8f133faaf4e7de27171ff179d06f95b932f5d9a0b5a0ecd56882c",
+    "off": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+  },
+  "threshold": 5.0,
+  "calibration_sha256": "5c14ab7607b0e59399bfbcef6f278681d4588f3ffffe73125bd7bc1f82e8243f",
+  "rules": {
+    "yellow_red_green_ratio": [
+      0.4,
+      2.5
+    ],
+    "purple_red_blue_ratio": [
+      0.1,
+      0.85
+    ],
+    "minimum_intended_coefficient": 0.08,
+    "maximum_unwanted_fraction": 0.18,
+    "maximum_relative_rgb_residual": 0.12,
+    "maximum_primary_drift": 0.2,
+    "require_valid_mixed_repeats": 3,
+    "require_dark_shams": 3
+  },
+  "pre_s": 1.5,
+  "post_interval_from_dispatch_s": [
+    2.5,
+    4.0
+  ],
+  "scoring": "raw sensor RGB minus trial dark median, separate clear channel detects sustained light",
+  "limits": "Coefficients are relative to this band's full primary signals in this fixture. No standard illuminant, observer, spectrum, or perceived-color coordinate was measured."
+}

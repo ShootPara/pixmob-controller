@@ -1,0 +1,35 @@
+{
+  "unit": "FF01",
+  "experiment": "idle-hold",
+  "observation_from_red_cli_completion_s": 300,
+  "previous_off": {
+    "path": "runs/ford-field/20261204T134554Z-4fa47269/final-off.json",
+    "sha256": "df548fea1a3228caddd979ec6b7981d0af4709375061749a4c3ef5b4e3eb7583",
+    "playback_end_ns": 867962031000000
+  },
+  "fixtures": {
+    "red": {
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 5788
+    },
+    "blue": {
+      "file": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 5768
+    },
+    "off": {
+      "file": "output/ford-field/direct-colors/off-quick-915000000.sub",
+      "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823",
+      "duration_s": 1.25715,
+      "frequency_hz": 915000000,
+      "size": 5642
+    }
+  },
+  "calibration_sha256": "247b9f3cb7274dacb9f8da7364193e8361c4438c24cefe34ce68f66971ae8e11",
+  "quiet_interval_evidence": "Host time from recorded OFF completion to red dispatch. RF silence was not independently monitored."
+}

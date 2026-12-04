@@ -1,0 +1,1118 @@
+{
+  "revision": "A",
+  "date": "2026-11-28",
+  "status": "PARTIAL_RECONSTRUCTION",
+  "known_board_nets": [],
+  "note": "Every ? is an independent unresolved endpoint, not a net name. Battery series relation is documented separately.",
+  "components": [
+    {
+      "reference": "BATTERY_ASSEMBLY",
+      "sheet": 1,
+      "value": "2 x 1.5 V LR03 series",
+      "kind": "assembly",
+      "evidence": [
+        "README battery assembly",
+        "P01",
+        "P07",
+        "P10"
+      ],
+      "note": "Drawing alias; physical board-contact mapping unknown. Cell series relation documented.",
+      "terminals": [
+        {
+          "id": "BATTERY_ASSEMBLY.PACK_PLUS",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "BATTERY_ASSEMBLY.PACK_MINUS",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "BAT_CONTACT_UPPER",
+      "sheet": 1,
+      "value": "battery board contact",
+      "kind": "contact_alias",
+      "evidence": [
+        "P11"
+      ],
+      "note": "Physical contact shown textually as UPPER or LOWER; polarity and net unknown.",
+      "terminals": [
+        {
+          "id": "BAT_CONTACT_UPPER.CONTACT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "BAT_CONTACT_LOWER",
+      "sheet": 1,
+      "value": "battery board contact",
+      "kind": "contact_alias",
+      "evidence": [
+        "P11"
+      ],
+      "note": "Physical contact shown textually as UPPER or LOWER; polarity and net unknown.",
+      "terminals": [
+        {
+          "id": "BAT_CONTACT_LOWER.CONTACT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "U1",
+      "sheet": 1,
+      "value": "W8XU + logo; probable power IC",
+      "kind": "unidentified_ic",
+      "evidence": [
+        "owner 2026-11-28",
+        "P23",
+        "P30"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "U1.TOP_LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U1.TOP_RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U1.BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "L1",
+      "sheet": 1,
+      "value": "15 uH ?",
+      "kind": "inductor",
+      "evidence": [
+        "P11",
+        "P30"
+      ],
+      "note": "Candidate value only; terminal positions require tracing.",
+      "terminals": [
+        {
+          "id": "L1.LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "L1.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "C1",
+      "sheet": 1,
+      "value": "UNKNOWN",
+      "kind": "capacitor",
+      "evidence": [
+        "P23",
+        "P29",
+        "P30"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "C1.LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C1.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "C2",
+      "sheet": 1,
+      "value": "UNKNOWN",
+      "kind": "capacitor",
+      "evidence": [
+        "P23",
+        "P29",
+        "P30"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "C2.TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C2.BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "C3",
+      "sheet": 1,
+      "value": "UNKNOWN",
+      "kind": "capacitor",
+      "evidence": [
+        "P23",
+        "P29",
+        "P30"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "C3.TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C3.BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "U2",
+      "sheet": 1,
+      "value": "unmarked; probable MCU",
+      "kind": "unidentified_ic",
+      "evidence": [
+        "P11",
+        "P24",
+        "P25",
+        "P39",
+        "owner 2026-11-28"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "U2.LEFT1",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U2.LEFT2",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U2.LEFT3",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U2.LEFT4",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U2.RIGHT1",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U2.RIGHT2",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U2.RIGHT3",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U2.RIGHT4",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "R9",
+      "sheet": 1,
+      "value": "4.7 kohm",
+      "kind": "resistor",
+      "evidence": [
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "R9.LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R9.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "PAD_A",
+      "sheet": 1,
+      "value": "factory copper pad",
+      "kind": "test_pad_alias",
+      "evidence": [
+        "P11",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "PAD_A.CONTACT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "PAD_B",
+      "sheet": 1,
+      "value": "factory copper pad",
+      "kind": "test_pad_alias",
+      "evidence": [
+        "P11",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "PAD_B.CONTACT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "PAD_C",
+      "sheet": 1,
+      "value": "factory copper pad",
+      "kind": "test_pad_alias",
+      "evidence": [
+        "P11",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "PAD_C.CONTACT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "PAD_D",
+      "sheet": 1,
+      "value": "factory copper pad",
+      "kind": "test_pad_alias",
+      "evidence": [
+        "P11",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "PAD_D.CONTACT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "SW1",
+      "sheet": 1,
+      "value": "footprint; mechanism absent",
+      "kind": "contact_pair",
+      "evidence": [
+        "P19",
+        "P20"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "SW1.LARGE",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "SW1.SMALL",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "R10",
+      "sheet": 1,
+      "value": "NOT FITTED",
+      "kind": "not_fitted",
+      "evidence": [
+        "P19",
+        "P20"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "R10.P20_LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R10.P20_RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "LED1",
+      "sheet": 2,
+      "value": "RGB-style; internal die mapping unknown",
+      "kind": "led_package",
+      "evidence": [
+        "P36",
+        "P11"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "LED1.P36_TOP1",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED1.P36_TOP2",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED1.P36_TOP3",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED1.P36_BOTTOM1",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED1.P36_BOTTOM2",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED1.P36_BOTTOM3",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "LED2",
+      "sheet": 2,
+      "value": "RGB-style; internal die mapping unknown",
+      "kind": "led_package",
+      "evidence": [
+        "P11",
+        "P11"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "LED2.TOP1",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED2.TOP2",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED2.TOP3",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED2.BOTTOM1",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED2.BOTTOM2",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED2.BOTTOM3",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "LED3",
+      "sheet": 2,
+      "value": "RGB-style; internal die mapping unknown",
+      "kind": "led_package",
+      "evidence": [
+        "P11",
+        "P11"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "LED3.TOP1",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED3.TOP2",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED3.TOP3",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED3.BOTTOM1",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED3.BOTTOM2",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED3.BOTTOM3",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "LED4",
+      "sheet": 2,
+      "value": "RGB-style; internal die mapping unknown",
+      "kind": "led_package",
+      "evidence": [
+        "P35",
+        "P11"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "LED4.P35_TOP1",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED4.P35_TOP2",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED4.P35_TOP3",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED4.P35_BOTTOM1",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED4.P35_BOTTOM2",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "LED4.P35_BOTTOM3",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "Q1",
+      "sheet": 2,
+      "value": "marked 7002; 2N7002-family candidate",
+      "kind": "unidentified_transistor",
+      "evidence": [
+        "P25/P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "Q1.LEFT_TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "Q1.LEFT_BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "Q1.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "Q2",
+      "sheet": 2,
+      "value": "marked 7002; 2N7002-family candidate",
+      "kind": "unidentified_transistor",
+      "evidence": [
+        "P25/P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "Q2.LEFT_TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "Q2.LEFT_BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "Q2.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "Q3",
+      "sheet": 2,
+      "value": "marked 7002; 2N7002-family candidate",
+      "kind": "unidentified_transistor",
+      "evidence": [
+        "P24"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "Q3.LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "Q3.RIGHT_TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "Q3.RIGHT_BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "R1",
+      "sheet": 2,
+      "value": "56 ohm",
+      "kind": "resistor",
+      "evidence": [
+        "P23-P29",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "R1.LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R1.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "R2",
+      "sheet": 2,
+      "value": "56 ohm",
+      "kind": "resistor",
+      "evidence": [
+        "P23-P29",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "R2.LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R2.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "R3",
+      "sheet": 2,
+      "value": "56 ohm",
+      "kind": "resistor",
+      "evidence": [
+        "P23-P29",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "R3.TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R3.BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "R4",
+      "sheet": 2,
+      "value": "56 ohm",
+      "kind": "resistor",
+      "evidence": [
+        "P23-P29",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "R4.TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R4.BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "R5",
+      "sheet": 2,
+      "value": "9.10 ohm",
+      "kind": "resistor",
+      "evidence": [
+        "P23-P29",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "R5.LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R5.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "R6",
+      "sheet": 2,
+      "value": "12 ohm",
+      "kind": "resistor",
+      "evidence": [
+        "P23-P29",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "R6.LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R6.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "R7",
+      "sheet": 2,
+      "value": "100 kohm",
+      "kind": "resistor",
+      "evidence": [
+        "P23-P29",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "R7.TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R7.BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "R11",
+      "sheet": 2,
+      "value": "100 kohm",
+      "kind": "resistor",
+      "evidence": [
+        "P23-P29",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "R11.TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R11.BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "R12",
+      "sheet": 2,
+      "value": "100 kohm",
+      "kind": "resistor",
+      "evidence": [
+        "P23-P29",
+        "P39"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "R12.TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R12.BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "U3",
+      "sheet": 3,
+      "value": "004 / 2344dQ1095; CMT2210LH candidate",
+      "kind": "unidentified_ic",
+      "evidence": [
+        "P11",
+        "P31",
+        "P38"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "U3.TOP1",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U3.TOP2",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U3.TOP3",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U3.TOP4",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U3.BOTTOM1",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U3.BOTTOM2",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U3.BOTTOM3",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "U3.BOTTOM4",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "Y1",
+      "sheet": 3,
+      "value": "26.1522 MHz marking interpretation",
+      "kind": "crystal",
+      "evidence": [
+        "P28",
+        "P31"
+      ],
+      "note": "Package-contact enumeration and oscillator/case mapping unresolved; no fabricated pin count.",
+      "terminals": []
+    },
+    {
+      "reference": "ANTENNA_STRUCTURE",
+      "sheet": 3,
+      "value": "covered folded conductors",
+      "kind": "drawing_alias",
+      "evidence": [
+        "P21",
+        "P22"
+      ],
+      "note": "Feed and return/contact count unknown. Not an observed PCB reference.",
+      "terminals": []
+    },
+    {
+      "reference": "L2",
+      "sheet": 3,
+      "value": "UNKNOWN",
+      "kind": "inductor",
+      "evidence": [
+        "P27",
+        "P28",
+        "P37"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "L2.TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "L2.BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "C4",
+      "sheet": 3,
+      "value": "UNKNOWN",
+      "kind": "capacitor",
+      "evidence": [
+        "P27",
+        "P28",
+        "P37"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "C4.TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C4.BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "L3",
+      "sheet": 3,
+      "value": "UNKNOWN",
+      "kind": "inductor",
+      "evidence": [
+        "P27",
+        "P28",
+        "P37"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "L3.TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "L3.BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "R8",
+      "sheet": 3,
+      "value": "15 kohm",
+      "kind": "resistor",
+      "evidence": [
+        "P27",
+        "P28",
+        "P37"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "R8.TOP",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "R8.BOTTOM",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "C5",
+      "sheet": 3,
+      "value": "UNKNOWN",
+      "kind": "capacitor",
+      "evidence": [
+        "P27",
+        "P28",
+        "P37"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "C5.LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C5.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "C6",
+      "sheet": 3,
+      "value": "UNKNOWN",
+      "kind": "capacitor",
+      "evidence": [
+        "P27",
+        "P28",
+        "P37"
+      ],
+      "note": "C6/C7 footprint association unresolved",
+      "terminals": [
+        {
+          "id": "C6.LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C6.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "C7",
+      "sheet": 3,
+      "value": "UNKNOWN",
+      "kind": "capacitor",
+      "evidence": [
+        "P27",
+        "P28",
+        "P37"
+      ],
+      "note": "C6/C7 footprint association unresolved",
+      "terminals": [
+        {
+          "id": "C7.LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C7.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    },
+    {
+      "reference": "C8",
+      "sheet": 3,
+      "value": "UNKNOWN",
+      "kind": "capacitor",
+      "evidence": [
+        "P27",
+        "P28",
+        "P37"
+      ],
+      "note": "",
+      "terminals": [
+        {
+          "id": "C8.LEFT",
+          "net": null,
+          "status": "UNKNOWN"
+        },
+        {
+          "id": "C8.RIGHT",
+          "net": null,
+          "status": "UNKNOWN"
+        }
+      ]
+    }
+  ]
+}

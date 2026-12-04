@@ -1,0 +1,56 @@
+Archive: 104 SHA-256 hashes match.
+European FIFO sample 94 84 91 b5 84 8c 45 84 ad 00 27 2f 00 20 13 00
+US       gold_fade_in            cells=90 symbols=94 84 91 b5 84 8c 45 84 ad  body=00 27 2f 00 20 13 00
+US       gold_fast_fade          cells=89 symbols=6d 84 91 b5 84 49 45 84 8a  body=00 27 2f 00 10 13 00
+US       nothing                 cells=90 symbols=56 84 84 84 84 62 36 84 29  body=00 00 00 00 08 0f 00
+US       rand_blue_fade          cells=89 symbols=84 84 32 84 b5 89 89 84 36  body=00 0e 00 2f 24 24 00
+US       rand_gold_blink         cells=90 symbols=42 84 91 b5 84 64 6a 84 49  body=00 27 2f 00 05 09 00
+US       rand_gold_fade          cells=88 symbols=4a 84 91 b5 84 89 a9 84 34  body=00 27 2f 00 24 22 00
+US       rand_gold_fastfade      cells=90 symbols=56 84 91 b5 84 29 65 84 61  body=00 27 2f 00 15 12 00
+US       rand_red_fade           cells=90 symbols=a4 84 84 b5 84 89 89 84 65  body=00 00 2f 00 24 24 00
+US       rand_red_fastblink      cells=90 symbols=6d 84 84 b5 84 64 6a 84 29  body=00 00 2f 00 05 09 00
+US       rand_red_fastfade       cells=90 symbols=4c 84 84 b5 84 29 65 84 45  body=00 00 2f 00 15 12 00
+US       rand_turq_blink         cells=90 symbols=36 84 b5 84 b1 b6 4d 84 91  body=00 2f 00 2e 0d 11 00
+US       rand_white_blink        cells=90 symbols=4a 84 b5 b5 b5 64 6a 84 89  body=00 2f 2f 2f 05 09 00
+US       rand_white_fade         cells=90 symbols=65 84 b5 b5 b5 89 89 84 ad  body=00 2f 2f 2f 24 24 00
+US       rand_white_fastfade     cells=90 symbols=9a 84 b5 b5 b5 29 65 84 a9  body=00 2f 2f 2f 15 12 00
+US       white_fastfade          cells=88 symbols=5a 84 b5 b5 b5 49 45 84 2c  body=00 2f 2f 2f 10 13 00
+US       wine_fade_in            cells=90 symbols=a6 84 84 b5 84 8c 45 84 a1  body=00 00 2f 00 20 13 00
+US {'no extension': 12, 'final low completed': 4}
+Guus     CMD_NOTHING             cells=90 symbols=56 84 84 84 84 62 36 84 29  body=00 00 00 00 08 0f 00
+Guus     CMD_GOLD_FADE_IN        cells=90 symbols=94 84 91 b5 84 8c 45 84 ad  body=00 27 2f 00 20 13 00
+Guus     CMD_GOLD_FAST_FADE      cells=89 symbols=6d 84 91 b5 84 49 45 84 8a  body=00 27 2f 00 10 13 00
+Guus     CMD_BLUE_FADE           cells=89 symbols=84 84 32 84 b5 89 89 84 36  body=00 0e 00 2f 24 24 00
+Guus     CMD_GOLD_BLINK          cells=90 symbols=42 84 91 b5 84 64 6a 84 49  body=00 27 2f 00 05 09 00
+Guus     CMD_GOLD_FADE           cells=88 symbols=4a 84 91 b5 84 89 a9 84 34  body=00 27 2f 00 24 22 00
+Guus     CMD_GOLD_FASTFADE       cells=90 symbols=56 84 91 b5 84 29 65 84 61  body=00 27 2f 00 15 12 00
+Guus     CMD_RED_FADE            cells=90 symbols=a4 84 84 b5 84 89 89 84 65  body=00 00 2f 00 24 24 00
+Guus     CMD_RED_FASTBLINK       cells=90 symbols=6d 84 84 b5 84 64 6a 84 29  body=00 00 2f 00 05 09 00
+Guus     CMD_RED_FASTFADE        cells=90 symbols=4c 84 84 b5 84 29 65 84 45  body=00 00 2f 00 15 12 00
+Guus     CMD_TURQ_BLINK          cells=90 symbols=36 84 b5 84 b1 b6 4d 84 91  body=00 2f 00 2e 0d 11 00
+Guus     CMD_WHITE_BLINK         cells=90 symbols=4a 84 b5 b5 b5 64 6a 84 89  body=00 2f 2f 2f 05 09 00
+Guus     CMD_WHITE_FADE          cells=90 symbols=65 84 b5 b5 b5 89 89 84 ad  body=00 2f 2f 2f 24 24 00
+Guus     CMD_WHITE_FASTFADE      cells=90 symbols=9a 84 b5 b5 b5 29 65 84 a9  body=00 2f 2f 2f 15 12 00
+Guus     CMD_WHITE_FASTFADE2     cells=88 symbols=5a 84 b5 b5 b5 49 45 84 2c  body=00 2f 2f 2f 10 13 00
+Guus     CMD_WINE_FADE_IN        cells=90 symbols=a6 84 84 b5 84 8c 45 84 a1  body=00 00 2f 00 20 13 00
+Guus     CMD_MAGENTA_FADE        cells=90 symbols=8c 84 84 b5 b5 29 45 84 25  body=00 00 2f 2f 15 13 00
+Guus {'no extension': 13, 'final low completed': 4}
+blue_0.list {(0, False): 965, (1, True): 31803}
+blue_1.list {(1, True): 32114, (0, False): 654}
+tourmaline_868/one_press/00_WAKE_G0.sub 520 33.13215 s start intervals (cells) [125]
+tourmaline_868/one_press/02_RED_G0.sub 540 37.40697 s start intervals (cells) [125, 6007]
+tourmaline_868/quick_after_wake/02_RED_G0_QUICK.sub 20 1.25715 s start intervals (cells) [125]
+Issue attachment files by frame count {520: 1, 540: 20, 20: 20}
+cavs_2023_home_opener_915Mhz files=17 frames=7843 distinct_bodies=79 terminal_edge_frames=5326 median_cell_us=510.2111
+ mode counts {0: 7767, 16: 76} group counts {0: 6999, 1: 844}
+ file headers {'Frequency: 915000000': 17} frames by tuning header {'Frequency: 915000000': 7843}
+ exact gold file counts {}
+cavs_2023_playoffs_game_1_915Mhz files=26 frames=5356 distinct_bodies=28 terminal_edge_frames=2829 median_cell_us=511.7556
+ mode counts {0: 5081, 16: 275} group counts {0: 5356}
+ file headers {'Frequency: 915000000': 21, 'Frequency: 433920000': 2, 'Frequency: 315000000': 3} frames by tuning header {'Frequency: 915000000': 5355, 'Frequency: 433920000': 1}
+ exact gold file counts {'RAW_20230415-180913.sub': 25}
+ non-915-header file/body detections {('RAW_20230415-180445.sub', '00 00 2f 00 24 24 00'): 1}
+detroit_lions_2024_playoffs_game_2_915MHz files=18 frames=15520 distinct_bodies=306 terminal_edge_frames=9241 median_cell_us=511.8444
+ mode counts {0: 11469, 16: 4051} group counts {0: 15520}
+ file headers {'Frequency: 915000000': 18} frames by tuning header {'Frequency: 915000000': 15520}
+ exact gold file counts {}

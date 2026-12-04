@@ -1,0 +1,43 @@
+{
+  "unit": "FF02",
+  "experiment": "direct-blue",
+  "created_utc": "2026-12-04T12:45:57.718265+00:00",
+  "seed": 202135915557620144168624267834648803318,
+  "reset_to_dark": {
+    "file": "output/ford-field/direct-colors/off-quick-915000000.sub",
+    "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+  },
+  "cohort": "as-found, time since battery insertion unknown",
+  "pre_s": 2,
+  "post_s": 5,
+  "trials": [
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "blue-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+      "id": "4a9f8b52a8bf"
+    },
+    {
+      "sham": true,
+      "requested_hz": 915000000,
+      "cue": "blue-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+      "id": "83931efca33e"
+    },
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "blue-quick",
+      "duration_s": 1.25715,
+      "file": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+      "id": "9c6812f000d0"
+    }
+  ],
+  "geometry": "owner's foil-lid shoebox; Flipper outside; relative distances unmeasured"
+}

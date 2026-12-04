@@ -1,0 +1,3173 @@
+{
+  "unit": "FF02",
+  "status": "specimen-confirmed visible-light subset",
+  "transport": "OOK confirmed for listed cues",
+  "detroit_archive": {
+    "receiver_setting_hz": 915000000,
+    "recovered_frames": 15520,
+    "distinct_bodies": 306,
+    "median_cell_us": 511.84444444444443
+  },
+  "candidate_settings_hz": [
+    915000000,
+    915327000
+  ],
+  "evaluated_with_valid_optical_cue_trial_hz": [
+    915000000
+  ],
+  "optical_observations": [
+    {
+      "cue": "blue-quick",
+      "hz": 915000000,
+      "positive_sessions": [
+        "20261204T124557Z-2360d4cb"
+      ],
+      "scored_sessions": [
+        "20261204T124557Z-2360d4cb"
+      ],
+      "passing_confirm_sessions": [],
+      "counts": {
+        "cue_hits": 2,
+        "cue_valid": 2,
+        "sham_hits": 0,
+        "sham_valid": 1,
+        "invalid": 0
+      }
+    },
+    {
+      "cue": "detroit-blue",
+      "hz": 915000000,
+      "positive_sessions": [
+        "20261204T124634Z-c3696e92",
+        "20261204T124722Z-c04183b9"
+      ],
+      "scored_sessions": [
+        "20261204T124634Z-c3696e92",
+        "20261204T124722Z-c04183b9"
+      ],
+      "passing_confirm_sessions": [
+        "20261204T124722Z-c04183b9"
+      ],
+      "counts": {
+        "cue_hits": 6,
+        "cue_valid": 7,
+        "sham_hits": 0,
+        "sham_valid": 6,
+        "invalid": 0
+      }
+    },
+    {
+      "cue": "dim-red",
+      "hz": 915000000,
+      "positive_sessions": [
+        "20261204T130752Z-c9b2bf97"
+      ],
+      "scored_sessions": [
+        "20261204T130752Z-c9b2bf97"
+      ],
+      "passing_confirm_sessions": [],
+      "counts": {
+        "cue_hits": 2,
+        "cue_valid": 2,
+        "sham_hits": 0,
+        "sham_valid": 1,
+        "invalid": 0
+      }
+    },
+    {
+      "cue": "red-fade-in",
+      "hz": 915000000,
+      "positive_sessions": [
+        "20261204T131025Z-011a73ed"
+      ],
+      "scored_sessions": [
+        "20261204T131025Z-011a73ed"
+      ],
+      "passing_confirm_sessions": [],
+      "counts": {
+        "cue_hits": 2,
+        "cue_valid": 2,
+        "sham_hits": 0,
+        "sham_valid": 1,
+        "invalid": 0
+      }
+    },
+    {
+      "cue": "red-fade-out",
+      "hz": 915000000,
+      "positive_sessions": [
+        "20261204T131025Z-011a73ed"
+      ],
+      "scored_sessions": [
+        "20261204T131025Z-011a73ed"
+      ],
+      "passing_confirm_sessions": [],
+      "counts": {
+        "cue_hits": 2,
+        "cue_valid": 2,
+        "sham_hits": 0,
+        "sham_valid": 1,
+        "invalid": 0
+      }
+    },
+    {
+      "cue": "red-hold-long",
+      "hz": 915000000,
+      "positive_sessions": [
+        "20261204T130752Z-c9b2bf97",
+        "20261204T131025Z-011a73ed"
+      ],
+      "scored_sessions": [
+        "20261204T130752Z-c9b2bf97",
+        "20261204T131025Z-011a73ed"
+      ],
+      "passing_confirm_sessions": [],
+      "counts": {
+        "cue_hits": 4,
+        "cue_valid": 4,
+        "sham_hits": 0,
+        "sham_valid": 2,
+        "invalid": 0
+      }
+    },
+    {
+      "cue": "red-hold-short",
+      "hz": 915000000,
+      "positive_sessions": [
+        "20261204T130752Z-c9b2bf97",
+        "20261204T131025Z-011a73ed"
+      ],
+      "scored_sessions": [
+        "20261204T130752Z-c9b2bf97",
+        "20261204T131025Z-011a73ed"
+      ],
+      "passing_confirm_sessions": [],
+      "counts": {
+        "cue_hits": 4,
+        "cue_valid": 4,
+        "sham_hits": 0,
+        "sham_valid": 2,
+        "invalid": 0
+      }
+    },
+    {
+      "cue": "red-quick",
+      "hz": 915000000,
+      "positive_sessions": [
+        "20261204T124046Z-aa83761c",
+        "20261204T124404Z-85eaf677",
+        "20261204T130752Z-c9b2bf97"
+      ],
+      "scored_sessions": [
+        "20261204T124046Z-aa83761c",
+        "20261204T124404Z-85eaf677",
+        "20261204T130752Z-c9b2bf97"
+      ],
+      "passing_confirm_sessions": [
+        "20261204T124046Z-aa83761c",
+        "20261204T124404Z-85eaf677"
+      ],
+      "counts": {
+        "cue_hits": 12,
+        "cue_valid": 12,
+        "sham_hits": 0,
+        "sham_valid": 11,
+        "invalid": 0
+      }
+    }
+  ],
+  "tested_lighting_recipes": {
+    "red-quick@915000000": {
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "frequency_hz": 915000000,
+      "duration_s": 1.25715,
+      "decoded_body_counts": {
+        "11 00 3F 00 00 07 00": 20
+      },
+      "experiment_type": "preregistered cue/sham optical scoring",
+      "cue_hits": 12,
+      "cue_valid": 12,
+      "sham_hits": 0,
+      "sham_valid": 11,
+      "evidence": [
+        "runs/ford-field/20261204T124046Z-aa83761c/51259b021e1a/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/fab2da8aa271/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/ddb6d0625ae0/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/ac0a412b5b27/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/0dff7b93c472/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/5f2d164f3576/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/08a261496cb1/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/b1a91c80e857/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/bbeda3b07cd0/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/99b098578a53/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/b36a0d1dad89/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/3f872025b9e2/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/314b1cc4da5c/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/4cc89164c6a3/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/026fc38c2038/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/5669438e4369/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/769ffb6099fa/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/68494ef351e6/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/93e4399c13b2/result.json"
+      ],
+      "positive_evidence": [
+        "runs/ford-field/20261204T124046Z-aa83761c/51259b021e1a/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/ac0a412b5b27/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/5f2d164f3576/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/bbeda3b07cd0/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/b36a0d1dad89/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/026fc38c2038/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/68494ef351e6/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/93e4399c13b2/result.json"
+      ]
+    },
+    "off-reset@915000000": {
+      "file": "output/ford-field/direct-colors/off-quick-915000000.sub",
+      "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823",
+      "frequency_hz": 915000000,
+      "duration_s": 1.25715,
+      "decoded_body_counts": {
+        "11 00 00 00 00 07 00": 20
+      },
+      "experiment_type": "OFF preparation, pre/post comparison",
+      "evidence": [
+        "runs/ford-field/20261204T124046Z-aa83761c/51259b021e1a/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/fab2da8aa271/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/ddb6d0625ae0/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/ac0a412b5b27/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/0dff7b93c472/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/5f2d164f3576/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/08a261496cb1/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/b1a91c80e857/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/bbeda3b07cd0/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/99b098578a53/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/b36a0d1dad89/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/3f872025b9e2/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/314b1cc4da5c/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/4cc89164c6a3/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/026fc38c2038/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/5669438e4369/off-playback.json",
+        "runs/ford-field/20261204T124557Z-2360d4cb/4a9f8b52a8bf/off-playback.json",
+        "runs/ford-field/20261204T124557Z-2360d4cb/83931efca33e/off-playback.json",
+        "runs/ford-field/20261204T124557Z-2360d4cb/9c6812f000d0/off-playback.json",
+        "runs/ford-field/20261204T124634Z-c3696e92/1b11b9bc1c16/off-playback.json",
+        "runs/ford-field/20261204T124634Z-c3696e92/ca4c67d0abd0/off-playback.json",
+        "runs/ford-field/20261204T124634Z-c3696e92/e26f1dd1de55/off-playback.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/352a768e6210/off-playback.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/c436fc9b266a/off-playback.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/9d12561d154d/off-playback.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/88944a0c3649/off-playback.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/53d4ec1e082d/off-playback.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/a0ca40d9f0f0/off-playback.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/4b824b9dbe36/off-playback.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/2f87dd9030db/off-playback.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/549ac17f8f9f/off-playback.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/ceb862fc7aef/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/283cd0f7e0cf/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/20e85cc396c1/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/769ffb6099fa/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/02e9f8ed4e18/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/68494ef351e6/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/0320d6e0672e/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/969b0aeb9dff/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/93e4399c13b2/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/9a3988e1b985/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/8086f0291850/off-playback.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/1e2fa0023457/off-playback.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/6145397fc054/off-playback.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/cf7a37b74ce3/off-playback.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/44c47121d0b5/off-playback.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/1f39400c7618/off-playback.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/3e29f886f6d7/off-playback.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/ce5a98f02b7f/off-playback.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/7853193bd888/off-playback.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/02ed6cdc0dee/off-playback.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/a3039c28720c/off-playback.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/d44601df8bdd/off-playback.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/20356530755b/off-playback.json"
+      ],
+      "positive_evidence": [
+        "runs/ford-field/20261204T124046Z-aa83761c/fab2da8aa271/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/08a261496cb1/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/99b098578a53/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/3f872025b9e2/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/5669438e4369/off-playback.json",
+        "runs/ford-field/20261204T124557Z-2360d4cb/83931efca33e/off-playback.json",
+        "runs/ford-field/20261204T124634Z-c3696e92/1b11b9bc1c16/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/0320d6e0672e/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/9a3988e1b985/off-playback.json"
+      ],
+      "comparator": "No randomized lit-start OFF sham",
+      "lit_to_dark_count": 15,
+      "logged_resets": 60
+    },
+    "blue-quick@915000000": {
+      "file": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+      "frequency_hz": 915000000,
+      "duration_s": 1.25715,
+      "decoded_body_counts": {
+        "11 00 00 3F 00 07 00": 20
+      },
+      "experiment_type": "preregistered cue/sham optical scoring",
+      "cue_hits": 2,
+      "cue_valid": 2,
+      "sham_hits": 0,
+      "sham_valid": 1,
+      "evidence": [
+        "runs/ford-field/20261204T124557Z-2360d4cb/4a9f8b52a8bf/result.json",
+        "runs/ford-field/20261204T124557Z-2360d4cb/83931efca33e/result.json",
+        "runs/ford-field/20261204T124557Z-2360d4cb/9c6812f000d0/result.json"
+      ],
+      "positive_evidence": [
+        "runs/ford-field/20261204T124557Z-2360d4cb/4a9f8b52a8bf/result.json",
+        "runs/ford-field/20261204T124557Z-2360d4cb/9c6812f000d0/result.json"
+      ]
+    },
+    "detroit-blue@915000000": {
+      "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+      "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+      "frequency_hz": 915000000,
+      "duration_s": 1.001746,
+      "decoded_body_counts": {
+        "00 15 09 2F 25 22 00": 20
+      },
+      "experiment_type": "preregistered cue/sham optical scoring",
+      "cue_hits": 6,
+      "cue_valid": 7,
+      "sham_hits": 0,
+      "sham_valid": 6,
+      "evidence": [
+        "runs/ford-field/20261204T124634Z-c3696e92/1b11b9bc1c16/result.json",
+        "runs/ford-field/20261204T124634Z-c3696e92/ca4c67d0abd0/result.json",
+        "runs/ford-field/20261204T124634Z-c3696e92/e26f1dd1de55/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/352a768e6210/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/c436fc9b266a/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/9d12561d154d/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/88944a0c3649/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/53d4ec1e082d/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/a0ca40d9f0f0/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/4b824b9dbe36/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/2f87dd9030db/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/549ac17f8f9f/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/ceb862fc7aef/result.json"
+      ],
+      "positive_evidence": [
+        "runs/ford-field/20261204T124634Z-c3696e92/ca4c67d0abd0/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/c436fc9b266a/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/88944a0c3649/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/53d4ec1e082d/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/a0ca40d9f0f0/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/2f87dd9030db/result.json"
+      ]
+    },
+    "red-hold-long@915000000": {
+      "file": "output/ford-field/effects/red-hold-long-915000000.sub",
+      "sha256": "a8dbd8d4c0f3f6b2fadc1bac13c3a431e3bb007dfcacfaed50c61fc7a8a0610b",
+      "frequency_hz": 915000000,
+      "duration_s": 1.001674,
+      "decoded_body_counts": {
+        "00 00 2F 00 00 15 00": 20
+      },
+      "experiment_type": "preregistered cue/sham optical scoring",
+      "cue_hits": 4,
+      "cue_valid": 4,
+      "sham_hits": 0,
+      "sham_valid": 2,
+      "evidence": [
+        "runs/ford-field/20261204T130752Z-c9b2bf97/283cd0f7e0cf/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/969b0aeb9dff/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/1e2fa0023457/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/ce5a98f02b7f/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/d44601df8bdd/result.json"
+      ],
+      "positive_evidence": [
+        "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/969b0aeb9dff/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/1e2fa0023457/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/ce5a98f02b7f/result.json"
+      ]
+    },
+    "dim-red@915000000": {
+      "file": "output/ford-field/effects/dim-red-915000000.sub",
+      "sha256": "a9e9ef91fa7aa3b0dad4d7758d1962affb3cc2a83a105de4158e6bf55db59912",
+      "frequency_hz": 915000000,
+      "duration_s": 1.25715,
+      "decoded_body_counts": {
+        "11 00 18 00 00 07 00": 20
+      },
+      "experiment_type": "preregistered cue/sham optical scoring",
+      "cue_hits": 2,
+      "cue_valid": 2,
+      "sham_hits": 0,
+      "sham_valid": 1,
+      "evidence": [
+        "runs/ford-field/20261204T130752Z-c9b2bf97/20e85cc396c1/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/02e9f8ed4e18/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/9a3988e1b985/result.json"
+      ],
+      "positive_evidence": [
+        "runs/ford-field/20261204T130752Z-c9b2bf97/20e85cc396c1/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/02e9f8ed4e18/result.json"
+      ]
+    },
+    "red-hold-short@915000000": {
+      "file": "output/ford-field/effects/red-hold-short-915000000.sub",
+      "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa",
+      "frequency_hz": 915000000,
+      "duration_s": 1.001674,
+      "decoded_body_counts": {
+        "00 00 2F 00 00 14 00": 20
+      },
+      "experiment_type": "preregistered cue/sham optical scoring",
+      "cue_hits": 4,
+      "cue_valid": 4,
+      "sham_hits": 0,
+      "sham_valid": 2,
+      "evidence": [
+        "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/0320d6e0672e/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/8086f0291850/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/44c47121d0b5/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/1f39400c7618/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/a3039c28720c/result.json"
+      ],
+      "positive_evidence": [
+        "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/8086f0291850/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/44c47121d0b5/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/a3039c28720c/result.json"
+      ]
+    },
+    "red-fade-out@915000000": {
+      "file": "output/ford-field/timing/red-fade-out-915000000.sub",
+      "sha256": "cd500f12141aa17a7d9d67a0e0533f8912c4e8bf711ae1a611cdec53cdd4d784",
+      "frequency_hz": 915000000,
+      "duration_s": 1.001674,
+      "decoded_body_counts": {
+        "00 00 2F 00 00 24 00": 20
+      },
+      "experiment_type": "preregistered cue/sham optical scoring",
+      "cue_hits": 2,
+      "cue_valid": 2,
+      "sham_hits": 0,
+      "sham_valid": 1,
+      "evidence": [
+        "runs/ford-field/20261204T131025Z-011a73ed/6145397fc054/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/cf7a37b74ce3/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/02ed6cdc0dee/result.json"
+      ],
+      "positive_evidence": [
+        "runs/ford-field/20261204T131025Z-011a73ed/6145397fc054/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/02ed6cdc0dee/result.json"
+      ]
+    },
+    "red-fade-in@915000000": {
+      "file": "output/ford-field/timing/red-fade-in-915000000.sub",
+      "sha256": "79a6c6d0e32571a91b7ca195fca3ca9715a20a065575e8d53a3ee6de4362844f",
+      "frequency_hz": 915000000,
+      "duration_s": 1.001674,
+      "decoded_body_counts": {
+        "00 00 2F 00 20 14 00": 20
+      },
+      "experiment_type": "preregistered cue/sham optical scoring",
+      "cue_hits": 2,
+      "cue_valid": 2,
+      "sham_hits": 0,
+      "sham_valid": 1,
+      "evidence": [
+        "runs/ford-field/20261204T131025Z-011a73ed/3e29f886f6d7/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/7853193bd888/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/20356530755b/result.json"
+      ],
+      "positive_evidence": [
+        "runs/ford-field/20261204T131025Z-011a73ed/3e29f886f6d7/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/7853193bd888/result.json"
+      ]
+    }
+  },
+  "frequency_grid_sessions": [],
+  "measured_effect_sessions": [
+    {
+      "unit": "FF02",
+      "session": "20261204T130752Z-c9b2bf97",
+      "plateau_red_counts": {
+        "dim-red": [
+          75.0,
+          75.5
+        ],
+        "red-quick": [
+          672.0,
+          669.5
+        ]
+      },
+      "dim_to_full_red_median_ratio": 0.11218784942228849,
+      "optical_envelope_brackets_s": {
+        "red-hold-long": [
+          [
+            1.051,
+            1.151
+          ],
+          [
+            1.0,
+            1.1
+          ]
+        ],
+        "red-hold-short": [
+          [
+            1.151,
+            1.251
+          ]
+        ]
+      },
+      "sham_with_sustained_red": 0,
+      "limitations": "Brightness is sensor counts in the fixed geometry. Brackets time observed envelopes; the firmware hold timer and actual RF end were not independently measured.",
+      "source": "runs/ford-field/20261204T130752Z-c9b2bf97/effect-measurements.json"
+    }
+  ],
+  "optical_response_figure": null,
+  "excluded_grid_points": [],
+  "controlled_off_from_lit_sessions": [],
+  "accepted_observation_vectors": {
+    "red-quick@915000000": {
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "file": "output/ford-field/vectors/red-quick-915000000.sub",
+      "evidence": [
+        "runs/ford-field/20261204T124046Z-aa83761c/51259b021e1a/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/ac0a412b5b27/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/5f2d164f3576/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/result.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/bbeda3b07cd0/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/b36a0d1dad89/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/026fc38c2038/result.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/68494ef351e6/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/93e4399c13b2/result.json"
+      ],
+      "type": "preregistered cue/sham optical scoring",
+      "scope": "FF02",
+      "carrier_evidence": "requested Flipper setting"
+    },
+    "off-reset@915000000": {
+      "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823",
+      "file": "output/ford-field/direct-colors/off-quick-915000000.sub",
+      "evidence": [
+        "runs/ford-field/20261204T124046Z-aa83761c/fab2da8aa271/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/off-playback.json",
+        "runs/ford-field/20261204T124046Z-aa83761c/08a261496cb1/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/99b098578a53/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/3f872025b9e2/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/off-playback.json",
+        "runs/ford-field/20261204T124404Z-85eaf677/5669438e4369/off-playback.json",
+        "runs/ford-field/20261204T124557Z-2360d4cb/83931efca33e/off-playback.json",
+        "runs/ford-field/20261204T124634Z-c3696e92/1b11b9bc1c16/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/0320d6e0672e/off-playback.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/9a3988e1b985/off-playback.json"
+      ],
+      "type": "OFF preparation, pre/post comparison",
+      "scope": "FF02",
+      "carrier_evidence": "requested Flipper setting"
+    },
+    "blue-quick@915000000": {
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+      "file": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+      "evidence": [
+        "runs/ford-field/20261204T124557Z-2360d4cb/4a9f8b52a8bf/result.json",
+        "runs/ford-field/20261204T124557Z-2360d4cb/9c6812f000d0/result.json"
+      ],
+      "type": "preregistered cue/sham optical scoring",
+      "scope": "FF02",
+      "carrier_evidence": "requested Flipper setting"
+    },
+    "detroit-blue@915000000": {
+      "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+      "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+      "evidence": [
+        "runs/ford-field/20261204T124634Z-c3696e92/ca4c67d0abd0/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/c436fc9b266a/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/88944a0c3649/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/53d4ec1e082d/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/a0ca40d9f0f0/result.json",
+        "runs/ford-field/20261204T124722Z-c04183b9/2f87dd9030db/result.json"
+      ],
+      "type": "preregistered cue/sham optical scoring",
+      "scope": "FF02",
+      "carrier_evidence": "requested Flipper setting"
+    },
+    "red-hold-long@915000000": {
+      "sha256": "a8dbd8d4c0f3f6b2fadc1bac13c3a431e3bb007dfcacfaed50c61fc7a8a0610b",
+      "file": "output/ford-field/effects/red-hold-long-915000000.sub",
+      "evidence": [
+        "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/969b0aeb9dff/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/1e2fa0023457/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/ce5a98f02b7f/result.json"
+      ],
+      "type": "preregistered cue/sham optical scoring",
+      "scope": "FF02",
+      "carrier_evidence": "requested Flipper setting"
+    },
+    "dim-red@915000000": {
+      "sha256": "a9e9ef91fa7aa3b0dad4d7758d1962affb3cc2a83a105de4158e6bf55db59912",
+      "file": "output/ford-field/effects/dim-red-915000000.sub",
+      "evidence": [
+        "runs/ford-field/20261204T130752Z-c9b2bf97/20e85cc396c1/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/02e9f8ed4e18/result.json"
+      ],
+      "type": "preregistered cue/sham optical scoring",
+      "scope": "FF02",
+      "carrier_evidence": "requested Flipper setting"
+    },
+    "red-hold-short@915000000": {
+      "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa",
+      "file": "output/ford-field/effects/red-hold-short-915000000.sub",
+      "evidence": [
+        "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/result.json",
+        "runs/ford-field/20261204T130752Z-c9b2bf97/8086f0291850/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/44c47121d0b5/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/a3039c28720c/result.json"
+      ],
+      "type": "preregistered cue/sham optical scoring",
+      "scope": "FF02",
+      "carrier_evidence": "requested Flipper setting"
+    },
+    "red-fade-out@915000000": {
+      "sha256": "cd500f12141aa17a7d9d67a0e0533f8912c4e8bf711ae1a611cdec53cdd4d784",
+      "file": "output/ford-field/timing/red-fade-out-915000000.sub",
+      "evidence": [
+        "runs/ford-field/20261204T131025Z-011a73ed/6145397fc054/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/02ed6cdc0dee/result.json"
+      ],
+      "type": "preregistered cue/sham optical scoring",
+      "scope": "FF02",
+      "carrier_evidence": "requested Flipper setting"
+    },
+    "red-fade-in@915000000": {
+      "sha256": "79a6c6d0e32571a91b7ca195fca3ca9715a20a065575e8d53a3ee6de4362844f",
+      "file": "output/ford-field/timing/red-fade-in-915000000.sub",
+      "evidence": [
+        "runs/ford-field/20261204T131025Z-011a73ed/3e29f886f6d7/result.json",
+        "runs/ford-field/20261204T131025Z-011a73ed/7853193bd888/result.json"
+      ],
+      "type": "preregistered cue/sham optical scoring",
+      "scope": "FF02",
+      "carrier_evidence": "requested Flipper setting"
+    }
+  },
+  "measured_emitted_carrier_hz": null,
+  "measured_receiver_peak_hz": null,
+  "rf_equipment_availability": "runs/ford-field/rf-metrology/20261204T124236Z/availability.json",
+  "observation_scope": "individual specimen",
+  "replicated_optical_blocks": [
+    {
+      "geometry_id": "owner-shoebox-01",
+      "cue": "red-quick",
+      "requested_hz": 915000000,
+      "sessions": [
+        "20261204T124046Z-aa83761c",
+        "20261204T124404Z-85eaf677"
+      ],
+      "empty_sessions": [
+        "20261204T121424Z-daefbf75"
+      ]
+    }
+  ],
+  "specimen_confirmed_operating_hz": [
+    915000000
+  ],
+  "group_confirmed_operating_hz": null,
+  "confirmed_color_families": [
+    "blue",
+    "red"
+  ],
+  "heldout_additional_color_confirmed": true,
+  "validated_secondary_predictions": [
+    {
+      "geometry_id": "owner-shoebox-01",
+      "cue": "blue-quick",
+      "requested_hz": 915000000,
+      "session": "20261204T124557Z-2360d4cb",
+      "empty_sessions": [
+        "20261204T122021Z-4df77608"
+      ],
+      "color": "blue",
+      "cue_hits": 2,
+      "cue_valid": 2,
+      "sham_hits": 0,
+      "sham_valid": 1
+    }
+  ],
+  "local_wake_requirement": null,
+  "local_timing_tolerance_us": null,
+  "archive_framing": {
+    "prefix": "101010101010101001",
+    "cells": 90,
+    "field_order": [
+      "mode",
+      "green",
+      "red",
+      "blue",
+      "attack_random",
+      "release_hold",
+      "group"
+    ],
+    "field_value_histograms": {
+      "mode": {
+        "0": 11469,
+        "16": 4051
+      },
+      "green": {
+        "63": 6926,
+        "47": 1737,
+        "34": 63,
+        "48": 70,
+        "19": 153,
+        "17": 185,
+        "29": 3,
+        "50": 6,
+        "35": 7,
+        "10": 47,
+        "14": 666,
+        "3": 24,
+        "58": 5,
+        "53": 9,
+        "52": 3,
+        "46": 5,
+        "39": 3,
+        "38": 8,
+        "37": 9,
+        "33": 47,
+        "21": 306,
+        "0": 4096,
+        "20": 189,
+        "18": 19,
+        "16": 3,
+        "15": 6,
+        "13": 14,
+        "12": 10,
+        "11": 325,
+        "7": 16,
+        "6": 8,
+        "5": 15,
+        "9": 148,
+        "8": 55,
+        "4": 15,
+        "2": 33,
+        "1": 23,
+        "22": 4,
+        "28": 32,
+        "32": 6,
+        "36": 66,
+        "40": 3,
+        "41": 3,
+        "42": 2,
+        "43": 3,
+        "44": 3,
+        "25": 64,
+        "23": 4,
+        "30": 1,
+        "54": 13,
+        "60": 2,
+        "49": 9,
+        "26": 2,
+        "24": 5,
+        "31": 2,
+        "56": 12,
+        "62": 2,
+        "59": 3,
+        "45": 3,
+        "55": 14,
+        "51": 3,
+        "57": 1,
+        "61": 1
+      },
+      "red": {
+        "63": 6926,
+        "47": 1725,
+        "21": 69,
+        "42": 67,
+        "0": 5848,
+        "41": 7,
+        "18": 3,
+        "50": 11,
+        "30": 5,
+        "8": 190,
+        "10": 1,
+        "2": 1,
+        "56": 4,
+        "48": 4,
+        "40": 16,
+        "38": 5,
+        "28": 4,
+        "27": 2,
+        "26": 6,
+        "22": 6,
+        "20": 37,
+        "9": 304,
+        "11": 2,
+        "4": 3,
+        "3": 1,
+        "25": 1,
+        "29": 2,
+        "32": 70,
+        "33": 3,
+        "34": 3,
+        "35": 2,
+        "36": 3,
+        "37": 3,
+        "43": 6,
+        "45": 4,
+        "16": 62,
+        "31": 1,
+        "15": 3,
+        "1": 4,
+        "6": 2,
+        "13": 31,
+        "24": 2,
+        "44": 3,
+        "60": 1,
+        "54": 3,
+        "53": 14,
+        "49": 6,
+        "46": 3,
+        "23": 2,
+        "7": 7,
+        "17": 1,
+        "19": 2,
+        "39": 2,
+        "5": 2,
+        "62": 2,
+        "58": 3,
+        "51": 12,
+        "59": 2,
+        "52": 4,
+        "55": 1,
+        "61": 1
+      },
+      "blue": {
+        "63": 7408,
+        "47": 3031,
+        "62": 3,
+        "58": 92,
+        "55": 3,
+        "50": 2,
+        "45": 3,
+        "34": 10,
+        "26": 7,
+        "10": 11,
+        "4": 10,
+        "0": 4087,
+        "60": 7,
+        "57": 80,
+        "56": 9,
+        "54": 3,
+        "52": 1,
+        "51": 4,
+        "49": 3,
+        "48": 3,
+        "46": 5,
+        "44": 5,
+        "43": 5,
+        "42": 4,
+        "41": 4,
+        "40": 2,
+        "37": 19,
+        "24": 5,
+        "23": 5,
+        "20": 3,
+        "18": 7,
+        "17": 5,
+        "30": 15,
+        "38": 234,
+        "39": 62,
+        "36": 13,
+        "35": 11,
+        "33": 26,
+        "32": 91,
+        "28": 44,
+        "25": 3,
+        "21": 5,
+        "19": 3,
+        "15": 6,
+        "13": 5,
+        "12": 5,
+        "11": 9,
+        "9": 8,
+        "8": 7,
+        "7": 19,
+        "2": 6,
+        "6": 6,
+        "5": 6,
+        "3": 5,
+        "1": 4,
+        "29": 12,
+        "14": 3,
+        "16": 2,
+        "22": 1,
+        "31": 41,
+        "27": 1,
+        "59": 8,
+        "61": 10,
+        "53": 3
+      },
+      "attack_random": {
+        "55": 945,
+        "4": 2018,
+        "0": 3194,
+        "13": 47,
+        "12": 591,
+        "10": 60,
+        "9": 2290,
+        "14": 300,
+        "37": 1386,
+        "8": 4051,
+        "44": 588,
+        "16": 1,
+        "11": 49
+      },
+      "release_hold": {
+        "51": 945,
+        "9": 4888,
+        "25": 2559,
+        "35": 300,
+        "15": 4574,
+        "34": 1386,
+        "40": 588,
+        "7": 5,
+        "24": 275
+      },
+      "group": {
+        "0": 15520
+      }
+    },
+    "crc_seed": 3177,
+    "crc_right_shift_feedback_mask": 2291,
+    "line_code_6_to_8": [
+      132,
+      172,
+      52,
+      44,
+      102,
+      100,
+      53,
+      36,
+      98,
+      106,
+      34,
+      42,
+      38,
+      182,
+      50,
+      54,
+      73,
+      77,
+      101,
+      69,
+      45,
+      41,
+      97,
+      105,
+      66,
+      70,
+      84,
+      86,
+      109,
+      108,
+      68,
+      76,
+      140,
+      141,
+      169,
+      173,
+      137,
+      153,
+      161,
+      145,
+      165,
+      37,
+      49,
+      33,
+      133,
+      149,
+      177,
+      181,
+      89,
+      81,
+      90,
+      82,
+      146,
+      154,
+      74,
+      138,
+      164,
+      180,
+      150,
+      148,
+      178,
+      162,
+      134,
+      166
+    ]
+  },
+  "calibration": "runs/ford-field/rig-qualification/calibration.json",
+  "sessions": [
+    {
+      "session": "20261204T124046Z-aa83761c",
+      "plan": "runs/ford-field/20261204T124046Z-aa83761c/plan.json",
+      "cohort": "as-found, time since battery insertion unknown",
+      "unit": "FF02",
+      "setup": {
+        "utc": "2026-12-04T12:42:10.558102+00:00",
+        "unit_present_count": 1,
+        "powered_count": 1,
+        "lid_closed": true,
+        "specimen_id": "FF02",
+        "geometry_id": "owner-shoebox-01",
+        "observed_by": "owner",
+        "description": "Owner confirmed a different powered wristband alone in the closed fixture in place of FF01, with the sensor and Flipper positions retained. Model suffix and lot of FF02 were not read."
+      },
+      "optical_positive_control_passed": true,
+      "off_reset_observations": [
+        {
+          "id": "51259b021e1a",
+          "status": "other",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124046Z-aa83761c/51259b021e1a/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "fab2da8aa271",
+          "status": "lit_to_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 710.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124046Z-aa83761c/fab2da8aa271/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "ddb6d0625ae0",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124046Z-aa83761c/ddb6d0625ae0/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "ac0a412b5b27",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124046Z-aa83761c/ac0a412b5b27/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "0dff7b93c472",
+          "status": "other",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 708.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124046Z-aa83761c/0dff7b93c472/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "5f2d164f3576",
+          "status": "other",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124046Z-aa83761c/5f2d164f3576/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "95bbbba3f9e7",
+          "status": "lit_to_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 706.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "08a261496cb1",
+          "status": "lit_to_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 702.5,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124046Z-aa83761c/08a261496cb1/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "b1a91c80e857",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124046Z-aa83761c/b1a91c80e857/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "bbeda3b07cd0",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124046Z-aa83761c/bbeda3b07cd0/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        }
+      ],
+      "preconditioning": "OFF before each trial",
+      "scored_trials": [
+        {
+          "id": "51259b021e1a",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124046Z-aa83761c/51259b021e1a/result.json"
+        },
+        {
+          "id": "fab2da8aa271",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124046Z-aa83761c/fab2da8aa271/result.json"
+        },
+        {
+          "id": "ddb6d0625ae0",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124046Z-aa83761c/ddb6d0625ae0/result.json"
+        },
+        {
+          "id": "ac0a412b5b27",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124046Z-aa83761c/ac0a412b5b27/result.json"
+        },
+        {
+          "id": "0dff7b93c472",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124046Z-aa83761c/0dff7b93c472/result.json"
+        },
+        {
+          "id": "5f2d164f3576",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124046Z-aa83761c/5f2d164f3576/result.json"
+        },
+        {
+          "id": "95bbbba3f9e7",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/result.json"
+        },
+        {
+          "id": "08a261496cb1",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124046Z-aa83761c/08a261496cb1/result.json"
+        },
+        {
+          "id": "b1a91c80e857",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124046Z-aa83761c/b1a91c80e857/result.json"
+        },
+        {
+          "id": "bbeda3b07cd0",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124046Z-aa83761c/bbeda3b07cd0/result.json"
+        }
+      ],
+      "experiment": "confirm",
+      "trial_ids": [
+        "51259b021e1a",
+        "fab2da8aa271",
+        "ddb6d0625ae0",
+        "ac0a412b5b27",
+        "0dff7b93c472",
+        "5f2d164f3576",
+        "95bbbba3f9e7",
+        "08a261496cb1",
+        "b1a91c80e857",
+        "bbeda3b07cd0"
+      ],
+      "groups": [
+        {
+          "cue": "red-quick",
+          "requested_hz": 915000000,
+          "cue_valid": 5,
+          "cue_hits": 5,
+          "cue_any_color": 5,
+          "sham_valid": 5,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        }
+      ]
+    },
+    {
+      "session": "20261204T124404Z-85eaf677",
+      "plan": "runs/ford-field/20261204T124404Z-85eaf677/plan.json",
+      "cohort": "as-found, time since battery insertion unknown",
+      "unit": "FF02",
+      "setup": {
+        "utc": "2026-12-04T12:42:10.558102+00:00",
+        "unit_present_count": 1,
+        "powered_count": 1,
+        "lid_closed": true,
+        "specimen_id": "FF02",
+        "geometry_id": "owner-shoebox-01",
+        "observed_by": "owner",
+        "description": "Owner confirmed a different powered wristband alone in the closed fixture in place of FF01, with the sensor and Flipper positions retained. Model suffix and lot of FF02 were not read."
+      },
+      "optical_positive_control_passed": true,
+      "off_reset_observations": [
+        {
+          "id": "66652a976cd8",
+          "status": "lit_to_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 703.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "34cf0acad678",
+          "status": "lit_to_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 700.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "99b098578a53",
+          "status": "lit_to_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 698.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124404Z-85eaf677/99b098578a53/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "b36a0d1dad89",
+          "status": "other",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124404Z-85eaf677/b36a0d1dad89/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "3f872025b9e2",
+          "status": "lit_to_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 701.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124404Z-85eaf677/3f872025b9e2/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "314b1cc4da5c",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124404Z-85eaf677/314b1cc4da5c/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "4cc89164c6a3",
+          "status": "other",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124404Z-85eaf677/4cc89164c6a3/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "026fc38c2038",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124404Z-85eaf677/026fc38c2038/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "5bf48d39e214",
+          "status": "lit_to_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 705.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "5669438e4369",
+          "status": "lit_to_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 702.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124404Z-85eaf677/5669438e4369/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        }
+      ],
+      "preconditioning": "OFF before each trial",
+      "scored_trials": [
+        {
+          "id": "66652a976cd8",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/result.json"
+        },
+        {
+          "id": "34cf0acad678",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/result.json"
+        },
+        {
+          "id": "99b098578a53",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124404Z-85eaf677/99b098578a53/result.json"
+        },
+        {
+          "id": "b36a0d1dad89",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124404Z-85eaf677/b36a0d1dad89/result.json"
+        },
+        {
+          "id": "3f872025b9e2",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124404Z-85eaf677/3f872025b9e2/result.json"
+        },
+        {
+          "id": "314b1cc4da5c",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124404Z-85eaf677/314b1cc4da5c/result.json"
+        },
+        {
+          "id": "4cc89164c6a3",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124404Z-85eaf677/4cc89164c6a3/result.json"
+        },
+        {
+          "id": "026fc38c2038",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124404Z-85eaf677/026fc38c2038/result.json"
+        },
+        {
+          "id": "5bf48d39e214",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/result.json"
+        },
+        {
+          "id": "5669438e4369",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T124404Z-85eaf677/5669438e4369/result.json"
+        }
+      ],
+      "experiment": "confirm",
+      "trial_ids": [
+        "66652a976cd8",
+        "34cf0acad678",
+        "99b098578a53",
+        "b36a0d1dad89",
+        "3f872025b9e2",
+        "314b1cc4da5c",
+        "4cc89164c6a3",
+        "026fc38c2038",
+        "5bf48d39e214",
+        "5669438e4369"
+      ],
+      "groups": [
+        {
+          "cue": "red-quick",
+          "requested_hz": 915000000,
+          "cue_valid": 5,
+          "cue_hits": 5,
+          "cue_any_color": 5,
+          "sham_valid": 5,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        }
+      ]
+    },
+    {
+      "session": "20261204T124557Z-2360d4cb",
+      "plan": "runs/ford-field/20261204T124557Z-2360d4cb/plan.json",
+      "cohort": "as-found, time since battery insertion unknown",
+      "unit": "FF02",
+      "setup": {
+        "utc": "2026-12-04T12:42:10.558102+00:00",
+        "unit_present_count": 1,
+        "powered_count": 1,
+        "lid_closed": true,
+        "specimen_id": "FF02",
+        "geometry_id": "owner-shoebox-01",
+        "observed_by": "owner",
+        "description": "Owner confirmed a different powered wristband alone in the closed fixture in place of FF01, with the sensor and Flipper positions retained. Model suffix and lot of FF02 were not read."
+      },
+      "optical_positive_control_passed": true,
+      "off_reset_observations": [
+        {
+          "id": "4a9f8b52a8bf",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124557Z-2360d4cb/4a9f8b52a8bf/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "83931efca33e",
+          "status": "lit_to_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 686.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124557Z-2360d4cb/83931efca33e/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "9c6812f000d0",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124557Z-2360d4cb/9c6812f000d0/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        }
+      ],
+      "preconditioning": "OFF before each trial",
+      "scored_trials": [
+        {
+          "id": "4a9f8b52a8bf",
+          "cue": "blue-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+          "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+          "result": "runs/ford-field/20261204T124557Z-2360d4cb/4a9f8b52a8bf/result.json"
+        },
+        {
+          "id": "83931efca33e",
+          "cue": "blue-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+          "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+          "result": "runs/ford-field/20261204T124557Z-2360d4cb/83931efca33e/result.json"
+        },
+        {
+          "id": "9c6812f000d0",
+          "cue": "blue-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+          "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+          "result": "runs/ford-field/20261204T124557Z-2360d4cb/9c6812f000d0/result.json"
+        }
+      ],
+      "experiment": "direct-blue",
+      "trial_ids": [
+        "4a9f8b52a8bf",
+        "83931efca33e",
+        "9c6812f000d0"
+      ],
+      "groups": [
+        {
+          "cue": "blue-quick",
+          "requested_hz": 915000000,
+          "cue_valid": 2,
+          "cue_hits": 2,
+          "cue_any_color": 2,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        }
+      ]
+    },
+    {
+      "session": "20261204T124634Z-c3696e92",
+      "plan": "runs/ford-field/20261204T124634Z-c3696e92/plan.json",
+      "cohort": "as-found, time since battery insertion unknown",
+      "unit": "FF02",
+      "setup": {
+        "utc": "2026-12-04T12:42:10.558102+00:00",
+        "unit_present_count": 1,
+        "powered_count": 1,
+        "lid_closed": true,
+        "specimen_id": "FF02",
+        "geometry_id": "owner-shoebox-01",
+        "observed_by": "owner",
+        "description": "Owner confirmed a different powered wristband alone in the closed fixture in place of FF01, with the sensor and Flipper positions retained. Model suffix and lot of FF02 were not read."
+      },
+      "optical_positive_control_passed": true,
+      "off_reset_observations": [
+        {
+          "id": "1b11b9bc1c16",
+          "status": "lit_to_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 685.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124634Z-c3696e92/1b11b9bc1c16/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "ca4c67d0abd0",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124634Z-c3696e92/ca4c67d0abd0/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "e26f1dd1de55",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124634Z-c3696e92/e26f1dd1de55/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        }
+      ],
+      "preconditioning": "OFF before each trial",
+      "scored_trials": [
+        {
+          "id": "1b11b9bc1c16",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": false,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124634Z-c3696e92/1b11b9bc1c16/result.json"
+        },
+        {
+          "id": "ca4c67d0abd0",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124634Z-c3696e92/ca4c67d0abd0/result.json"
+        },
+        {
+          "id": "e26f1dd1de55",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124634Z-c3696e92/e26f1dd1de55/result.json"
+        }
+      ],
+      "experiment": "detroit-blue",
+      "trial_ids": [
+        "1b11b9bc1c16",
+        "ca4c67d0abd0",
+        "e26f1dd1de55"
+      ],
+      "groups": [
+        {
+          "cue": "detroit-blue",
+          "requested_hz": 915000000,
+          "cue_valid": 2,
+          "cue_hits": 1,
+          "cue_any_color": 1,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        }
+      ]
+    },
+    {
+      "session": "20261204T124722Z-c04183b9",
+      "plan": "runs/ford-field/20261204T124722Z-c04183b9/plan.json",
+      "cohort": "as-found, time since battery insertion unknown",
+      "unit": "FF02",
+      "setup": {
+        "utc": "2026-12-04T12:42:10.558102+00:00",
+        "unit_present_count": 1,
+        "powered_count": 1,
+        "lid_closed": true,
+        "specimen_id": "FF02",
+        "geometry_id": "owner-shoebox-01",
+        "observed_by": "owner",
+        "description": "Owner confirmed a different powered wristband alone in the closed fixture in place of FF01, with the sensor and Flipper positions retained. Model suffix and lot of FF02 were not read."
+      },
+      "optical_positive_control_passed": true,
+      "off_reset_observations": [
+        {
+          "id": "352a768e6210",
+          "status": "other",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124722Z-c04183b9/352a768e6210/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "c436fc9b266a",
+          "status": "other",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124722Z-c04183b9/c436fc9b266a/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "9d12561d154d",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124722Z-c04183b9/9d12561d154d/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "88944a0c3649",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124722Z-c04183b9/88944a0c3649/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "53d4ec1e082d",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124722Z-c04183b9/53d4ec1e082d/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "a0ca40d9f0f0",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124722Z-c04183b9/a0ca40d9f0f0/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "4b824b9dbe36",
+          "status": "other",
+          "threshold": 5.0,
+          "before_n": 5,
+          "after_n": 9,
+          "before_clear_median": 3,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124722Z-c04183b9/4b824b9dbe36/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "2f87dd9030db",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124722Z-c04183b9/2f87dd9030db/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "549ac17f8f9f",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124722Z-c04183b9/549ac17f8f9f/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "ceb862fc7aef",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T124722Z-c04183b9/ceb862fc7aef/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        }
+      ],
+      "preconditioning": "OFF before each trial",
+      "scored_trials": [
+        {
+          "id": "352a768e6210",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124722Z-c04183b9/352a768e6210/result.json"
+        },
+        {
+          "id": "c436fc9b266a",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124722Z-c04183b9/c436fc9b266a/result.json"
+        },
+        {
+          "id": "9d12561d154d",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124722Z-c04183b9/9d12561d154d/result.json"
+        },
+        {
+          "id": "88944a0c3649",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124722Z-c04183b9/88944a0c3649/result.json"
+        },
+        {
+          "id": "53d4ec1e082d",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124722Z-c04183b9/53d4ec1e082d/result.json"
+        },
+        {
+          "id": "a0ca40d9f0f0",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124722Z-c04183b9/a0ca40d9f0f0/result.json"
+        },
+        {
+          "id": "4b824b9dbe36",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124722Z-c04183b9/4b824b9dbe36/result.json"
+        },
+        {
+          "id": "2f87dd9030db",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124722Z-c04183b9/2f87dd9030db/result.json"
+        },
+        {
+          "id": "549ac17f8f9f",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124722Z-c04183b9/549ac17f8f9f/result.json"
+        },
+        {
+          "id": "ceb862fc7aef",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T124722Z-c04183b9/ceb862fc7aef/result.json"
+        }
+      ],
+      "experiment": "confirm",
+      "trial_ids": [
+        "352a768e6210",
+        "c436fc9b266a",
+        "9d12561d154d",
+        "88944a0c3649",
+        "53d4ec1e082d",
+        "a0ca40d9f0f0",
+        "4b824b9dbe36",
+        "2f87dd9030db",
+        "549ac17f8f9f",
+        "ceb862fc7aef"
+      ],
+      "groups": [
+        {
+          "cue": "detroit-blue",
+          "requested_hz": 915000000,
+          "sham_valid": 5,
+          "sham_hits": 0,
+          "sham_any_color": 0,
+          "cue_valid": 5,
+          "cue_hits": 5,
+          "cue_any_color": 5
+        }
+      ]
+    },
+    {
+      "session": "20261204T130752Z-c9b2bf97",
+      "plan": "runs/ford-field/20261204T130752Z-c9b2bf97/plan.json",
+      "cohort": "as-found, time since battery insertion unknown",
+      "unit": "FF02",
+      "setup": {
+        "utc": "2026-12-04T13:07:52.244317+00:00",
+        "unit_present_count": 1,
+        "powered_count": 1,
+        "lid_closed": true,
+        "geometry_id": "owner-shoebox-01",
+        "specimen_id": "FF02"
+      },
+      "optical_positive_control_passed": true,
+      "off_reset_observations": [
+        {
+          "id": "283cd0f7e0cf",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T130752Z-c9b2bf97/283cd0f7e0cf/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "20e85cc396c1",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T130752Z-c9b2bf97/20e85cc396c1/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "7905aaa81870",
+          "status": "lit_to_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 84.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "769ffb6099fa",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T130752Z-c9b2bf97/769ffb6099fa/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "02e9f8ed4e18",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 5,
+          "after_n": 9,
+          "before_clear_median": 3,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T130752Z-c9b2bf97/02e9f8ed4e18/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "e2d3970a092a",
+          "status": "lit_to_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 81.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "68494ef351e6",
+          "status": "other",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T130752Z-c9b2bf97/68494ef351e6/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "0320d6e0672e",
+          "status": "lit_to_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 716.5,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T130752Z-c9b2bf97/0320d6e0672e/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "969b0aeb9dff",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T130752Z-c9b2bf97/969b0aeb9dff/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "93e4399c13b2",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T130752Z-c9b2bf97/93e4399c13b2/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "9a3988e1b985",
+          "status": "lit_to_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 714.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T130752Z-c9b2bf97/9a3988e1b985/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "8086f0291850",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T130752Z-c9b2bf97/8086f0291850/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        }
+      ],
+      "preconditioning": "OFF before each trial",
+      "scored_trials": [
+        {
+          "id": "283cd0f7e0cf",
+          "cue": "red-hold-long",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/effects/red-hold-long-915000000.sub",
+          "sha256": "a8dbd8d4c0f3f6b2fadc1bac13c3a431e3bb007dfcacfaed50c61fc7a8a0610b",
+          "result": "runs/ford-field/20261204T130752Z-c9b2bf97/283cd0f7e0cf/result.json"
+        },
+        {
+          "id": "20e85cc396c1",
+          "cue": "dim-red",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/effects/dim-red-915000000.sub",
+          "sha256": "a9e9ef91fa7aa3b0dad4d7758d1962affb3cc2a83a105de4158e6bf55db59912",
+          "result": "runs/ford-field/20261204T130752Z-c9b2bf97/20e85cc396c1/result.json"
+        },
+        {
+          "id": "7905aaa81870",
+          "cue": "red-hold-short",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/effects/red-hold-short-915000000.sub",
+          "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa",
+          "result": "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/result.json"
+        },
+        {
+          "id": "769ffb6099fa",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T130752Z-c9b2bf97/769ffb6099fa/result.json"
+        },
+        {
+          "id": "02e9f8ed4e18",
+          "cue": "dim-red",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/effects/dim-red-915000000.sub",
+          "sha256": "a9e9ef91fa7aa3b0dad4d7758d1962affb3cc2a83a105de4158e6bf55db59912",
+          "result": "runs/ford-field/20261204T130752Z-c9b2bf97/02e9f8ed4e18/result.json"
+        },
+        {
+          "id": "e2d3970a092a",
+          "cue": "red-hold-long",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/effects/red-hold-long-915000000.sub",
+          "sha256": "a8dbd8d4c0f3f6b2fadc1bac13c3a431e3bb007dfcacfaed50c61fc7a8a0610b",
+          "result": "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/result.json"
+        },
+        {
+          "id": "68494ef351e6",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T130752Z-c9b2bf97/68494ef351e6/result.json"
+        },
+        {
+          "id": "0320d6e0672e",
+          "cue": "red-hold-short",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/effects/red-hold-short-915000000.sub",
+          "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa",
+          "result": "runs/ford-field/20261204T130752Z-c9b2bf97/0320d6e0672e/result.json"
+        },
+        {
+          "id": "969b0aeb9dff",
+          "cue": "red-hold-long",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/effects/red-hold-long-915000000.sub",
+          "sha256": "a8dbd8d4c0f3f6b2fadc1bac13c3a431e3bb007dfcacfaed50c61fc7a8a0610b",
+          "result": "runs/ford-field/20261204T130752Z-c9b2bf97/969b0aeb9dff/result.json"
+        },
+        {
+          "id": "93e4399c13b2",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T130752Z-c9b2bf97/93e4399c13b2/result.json"
+        },
+        {
+          "id": "9a3988e1b985",
+          "cue": "dim-red",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/effects/dim-red-915000000.sub",
+          "sha256": "a9e9ef91fa7aa3b0dad4d7758d1962affb3cc2a83a105de4158e6bf55db59912",
+          "result": "runs/ford-field/20261204T130752Z-c9b2bf97/9a3988e1b985/result.json"
+        },
+        {
+          "id": "8086f0291850",
+          "cue": "red-hold-short",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/effects/red-hold-short-915000000.sub",
+          "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa",
+          "result": "runs/ford-field/20261204T130752Z-c9b2bf97/8086f0291850/result.json"
+        }
+      ],
+      "experiment": "effects",
+      "trial_ids": [
+        "283cd0f7e0cf",
+        "20e85cc396c1",
+        "7905aaa81870",
+        "769ffb6099fa",
+        "02e9f8ed4e18",
+        "e2d3970a092a",
+        "68494ef351e6",
+        "0320d6e0672e",
+        "969b0aeb9dff",
+        "93e4399c13b2",
+        "9a3988e1b985",
+        "8086f0291850"
+      ],
+      "groups": [
+        {
+          "cue": "red-hold-long",
+          "requested_hz": 915000000,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0,
+          "cue_valid": 2,
+          "cue_hits": 2,
+          "cue_any_color": 2
+        },
+        {
+          "cue": "dim-red",
+          "requested_hz": 915000000,
+          "cue_valid": 2,
+          "cue_hits": 2,
+          "cue_any_color": 2,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        },
+        {
+          "cue": "red-hold-short",
+          "requested_hz": 915000000,
+          "cue_valid": 2,
+          "cue_hits": 2,
+          "cue_any_color": 2,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        },
+        {
+          "cue": "red-quick",
+          "requested_hz": 915000000,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0,
+          "cue_valid": 2,
+          "cue_hits": 2,
+          "cue_any_color": 2
+        }
+      ]
+    },
+    {
+      "session": "20261204T131025Z-011a73ed",
+      "plan": "runs/ford-field/20261204T131025Z-011a73ed/plan.json",
+      "cohort": "as-found, time since battery insertion unknown",
+      "unit": "FF02",
+      "setup": {
+        "utc": "2026-12-04T13:10:25.933490+00:00",
+        "unit_present_count": 1,
+        "powered_count": 1,
+        "lid_closed": true,
+        "geometry_id": "owner-shoebox-01",
+        "specimen_id": "FF02"
+      },
+      "optical_positive_control_passed": true,
+      "off_reset_observations": [
+        {
+          "id": "1e2fa0023457",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 5,
+          "after_n": 10,
+          "before_clear_median": 3,
+          "after_clear_median": 3.0,
+          "playback": "runs/ford-field/20261204T131025Z-011a73ed/1e2fa0023457/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "6145397fc054",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T131025Z-011a73ed/6145397fc054/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "cf7a37b74ce3",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T131025Z-011a73ed/cf7a37b74ce3/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "44c47121d0b5",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T131025Z-011a73ed/44c47121d0b5/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "1f39400c7618",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T131025Z-011a73ed/1f39400c7618/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "3e29f886f6d7",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T131025Z-011a73ed/3e29f886f6d7/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "ce5a98f02b7f",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T131025Z-011a73ed/ce5a98f02b7f/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "7853193bd888",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T131025Z-011a73ed/7853193bd888/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "02ed6cdc0dee",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 10,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3.0,
+          "playback": "runs/ford-field/20261204T131025Z-011a73ed/02ed6cdc0dee/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "a3039c28720c",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T131025Z-011a73ed/a3039c28720c/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "d44601df8bdd",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T131025Z-011a73ed/d44601df8bdd/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "20356530755b",
+          "status": "already_dark",
+          "threshold": 9,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T131025Z-011a73ed/20356530755b/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        }
+      ],
+      "preconditioning": "OFF before each trial",
+      "scored_trials": [
+        {
+          "id": "1e2fa0023457",
+          "cue": "red-hold-long",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/effects/red-hold-long-915000000.sub",
+          "sha256": "a8dbd8d4c0f3f6b2fadc1bac13c3a431e3bb007dfcacfaed50c61fc7a8a0610b",
+          "result": "runs/ford-field/20261204T131025Z-011a73ed/1e2fa0023457/result.json"
+        },
+        {
+          "id": "6145397fc054",
+          "cue": "red-fade-out",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/timing/red-fade-out-915000000.sub",
+          "sha256": "cd500f12141aa17a7d9d67a0e0533f8912c4e8bf711ae1a611cdec53cdd4d784",
+          "result": "runs/ford-field/20261204T131025Z-011a73ed/6145397fc054/result.json"
+        },
+        {
+          "id": "cf7a37b74ce3",
+          "cue": "red-fade-out",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/timing/red-fade-out-915000000.sub",
+          "sha256": "cd500f12141aa17a7d9d67a0e0533f8912c4e8bf711ae1a611cdec53cdd4d784",
+          "result": "runs/ford-field/20261204T131025Z-011a73ed/cf7a37b74ce3/result.json"
+        },
+        {
+          "id": "44c47121d0b5",
+          "cue": "red-hold-short",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/effects/red-hold-short-915000000.sub",
+          "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa",
+          "result": "runs/ford-field/20261204T131025Z-011a73ed/44c47121d0b5/result.json"
+        },
+        {
+          "id": "1f39400c7618",
+          "cue": "red-hold-short",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/effects/red-hold-short-915000000.sub",
+          "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa",
+          "result": "runs/ford-field/20261204T131025Z-011a73ed/1f39400c7618/result.json"
+        },
+        {
+          "id": "3e29f886f6d7",
+          "cue": "red-fade-in",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/timing/red-fade-in-915000000.sub",
+          "sha256": "79a6c6d0e32571a91b7ca195fca3ca9715a20a065575e8d53a3ee6de4362844f",
+          "result": "runs/ford-field/20261204T131025Z-011a73ed/3e29f886f6d7/result.json"
+        },
+        {
+          "id": "ce5a98f02b7f",
+          "cue": "red-hold-long",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/effects/red-hold-long-915000000.sub",
+          "sha256": "a8dbd8d4c0f3f6b2fadc1bac13c3a431e3bb007dfcacfaed50c61fc7a8a0610b",
+          "result": "runs/ford-field/20261204T131025Z-011a73ed/ce5a98f02b7f/result.json"
+        },
+        {
+          "id": "7853193bd888",
+          "cue": "red-fade-in",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/timing/red-fade-in-915000000.sub",
+          "sha256": "79a6c6d0e32571a91b7ca195fca3ca9715a20a065575e8d53a3ee6de4362844f",
+          "result": "runs/ford-field/20261204T131025Z-011a73ed/7853193bd888/result.json"
+        },
+        {
+          "id": "02ed6cdc0dee",
+          "cue": "red-fade-out",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/timing/red-fade-out-915000000.sub",
+          "sha256": "cd500f12141aa17a7d9d67a0e0533f8912c4e8bf711ae1a611cdec53cdd4d784",
+          "result": "runs/ford-field/20261204T131025Z-011a73ed/02ed6cdc0dee/result.json"
+        },
+        {
+          "id": "a3039c28720c",
+          "cue": "red-hold-short",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": true,
+          "file": "output/ford-field/effects/red-hold-short-915000000.sub",
+          "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa",
+          "result": "runs/ford-field/20261204T131025Z-011a73ed/a3039c28720c/result.json"
+        },
+        {
+          "id": "d44601df8bdd",
+          "cue": "red-hold-long",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/effects/red-hold-long-915000000.sub",
+          "sha256": "a8dbd8d4c0f3f6b2fadc1bac13c3a431e3bb007dfcacfaed50c61fc7a8a0610b",
+          "result": "runs/ford-field/20261204T131025Z-011a73ed/d44601df8bdd/result.json"
+        },
+        {
+          "id": "20356530755b",
+          "cue": "red-fade-in",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/timing/red-fade-in-915000000.sub",
+          "sha256": "79a6c6d0e32571a91b7ca195fca3ca9715a20a065575e8d53a3ee6de4362844f",
+          "result": "runs/ford-field/20261204T131025Z-011a73ed/20356530755b/result.json"
+        }
+      ],
+      "experiment": "timing",
+      "trial_ids": [
+        "1e2fa0023457",
+        "6145397fc054",
+        "cf7a37b74ce3",
+        "44c47121d0b5",
+        "1f39400c7618",
+        "3e29f886f6d7",
+        "ce5a98f02b7f",
+        "7853193bd888",
+        "02ed6cdc0dee",
+        "a3039c28720c",
+        "d44601df8bdd",
+        "20356530755b"
+      ],
+      "groups": [
+        {
+          "cue": "red-hold-long",
+          "requested_hz": 915000000,
+          "cue_valid": 2,
+          "cue_hits": 2,
+          "cue_any_color": 2,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        },
+        {
+          "cue": "red-fade-out",
+          "requested_hz": 915000000,
+          "cue_valid": 2,
+          "cue_hits": 2,
+          "cue_any_color": 2,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        },
+        {
+          "cue": "red-hold-short",
+          "requested_hz": 915000000,
+          "cue_valid": 2,
+          "cue_hits": 2,
+          "cue_any_color": 2,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        },
+        {
+          "cue": "red-fade-in",
+          "requested_hz": 915000000,
+          "cue_valid": 2,
+          "cue_hits": 2,
+          "cue_any_color": 2,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        }
+      ]
+    }
+  ],
+  "blank_sessions": [
+    {
+      "session": "20261204T121424Z-daefbf75",
+      "plan": "runs/ford-field/20261204T121424Z-daefbf75/plan.json",
+      "cohort": "as-found, time since battery insertion unknown",
+      "unit": "EMPTY",
+      "setup": {
+        "utc": "2026-12-04T12:19:07.531017+00:00",
+        "unit_present_count": 0,
+        "powered_count": 0,
+        "lid_closed": true,
+        "geometry_id": "owner-shoebox-01",
+        "specimen_id": "EMPTY"
+      },
+      "optical_positive_control_passed": true,
+      "off_reset_observations": [
+        {
+          "id": "2b4abb5a9dec",
+          "status": "other",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T121424Z-daefbf75/2b4abb5a9dec/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "b1405b382a25",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 5,
+          "after_n": 9,
+          "before_clear_median": 3,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T121424Z-daefbf75/b1405b382a25/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "133b32d009d1",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T121424Z-daefbf75/133b32d009d1/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        }
+      ],
+      "preconditioning": "OFF before each trial",
+      "scored_trials": [
+        {
+          "id": "2b4abb5a9dec",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T121424Z-daefbf75/2b4abb5a9dec/result.json"
+        },
+        {
+          "id": "b1405b382a25",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T121424Z-daefbf75/b1405b382a25/result.json"
+        },
+        {
+          "id": "133b32d009d1",
+          "cue": "red-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "result": "runs/ford-field/20261204T121424Z-daefbf75/133b32d009d1/result.json"
+        }
+      ],
+      "experiment": "first-light",
+      "trial_ids": [
+        "2b4abb5a9dec",
+        "b1405b382a25",
+        "133b32d009d1"
+      ],
+      "groups": [
+        {
+          "cue": "red-quick",
+          "requested_hz": 915000000,
+          "cue_valid": 2,
+          "cue_hits": 0,
+          "cue_any_color": 0,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        }
+      ]
+    },
+    {
+      "session": "20261204T122021Z-4df77608",
+      "plan": "runs/ford-field/20261204T122021Z-4df77608/plan.json",
+      "cohort": "as-found, time since battery insertion unknown",
+      "unit": "EMPTY",
+      "setup": {
+        "utc": "2026-12-04T12:19:07.531017+00:00",
+        "unit_present_count": 0,
+        "powered_count": 0,
+        "lid_closed": true,
+        "geometry_id": "owner-shoebox-01",
+        "specimen_id": "EMPTY"
+      },
+      "optical_positive_control_passed": true,
+      "off_reset_observations": [
+        {
+          "id": "4a2489c6fc07",
+          "status": "other",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T122021Z-4df77608/4a2489c6fc07/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "55b790a65cd0",
+          "status": "other",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T122021Z-4df77608/55b790a65cd0/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "4f96d472abfe",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 8,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3.0,
+          "playback": "runs/ford-field/20261204T122021Z-4df77608/4f96d472abfe/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        }
+      ],
+      "preconditioning": "OFF before each trial",
+      "scored_trials": [
+        {
+          "id": "4a2489c6fc07",
+          "cue": "blue-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": false,
+          "file": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+          "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+          "result": "runs/ford-field/20261204T122021Z-4df77608/4a2489c6fc07/result.json"
+        },
+        {
+          "id": "55b790a65cd0",
+          "cue": "blue-quick",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+          "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+          "result": "runs/ford-field/20261204T122021Z-4df77608/55b790a65cd0/result.json"
+        },
+        {
+          "id": "4f96d472abfe",
+          "cue": "blue-quick",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": false,
+          "file": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+          "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+          "result": "runs/ford-field/20261204T122021Z-4df77608/4f96d472abfe/result.json"
+        }
+      ],
+      "experiment": "direct-blue",
+      "trial_ids": [
+        "4a2489c6fc07",
+        "55b790a65cd0",
+        "4f96d472abfe"
+      ],
+      "groups": [
+        {
+          "cue": "blue-quick",
+          "requested_hz": 915000000,
+          "cue_valid": 2,
+          "cue_hits": 0,
+          "cue_any_color": 0,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        }
+      ]
+    },
+    {
+      "session": "20261204T122133Z-dc0fd404",
+      "plan": "runs/ford-field/20261204T122133Z-dc0fd404/plan.json",
+      "cohort": "as-found, time since battery insertion unknown",
+      "unit": "EMPTY",
+      "setup": {
+        "utc": "2026-12-04T12:19:07.531017+00:00",
+        "unit_present_count": 0,
+        "powered_count": 0,
+        "lid_closed": true,
+        "geometry_id": "owner-shoebox-01",
+        "specimen_id": "EMPTY"
+      },
+      "optical_positive_control_passed": true,
+      "off_reset_observations": [
+        {
+          "id": "ec59d12f6199",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T122133Z-dc0fd404/ec59d12f6199/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "7450fc7a07d1",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T122133Z-dc0fd404/7450fc7a07d1/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        },
+        {
+          "id": "8e0ab8ada4c1",
+          "status": "already_dark",
+          "threshold": 5.0,
+          "before_n": 6,
+          "after_n": 9,
+          "before_clear_median": 3.0,
+          "after_clear_median": 3,
+          "playback": "runs/ford-field/20261204T122133Z-dc0fd404/8e0ab8ada4c1/off-playback.json",
+          "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+        }
+      ],
+      "preconditioning": "OFF before each trial",
+      "scored_trials": [
+        {
+          "id": "ec59d12f6199",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": false,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T122133Z-dc0fd404/ec59d12f6199/result.json"
+        },
+        {
+          "id": "7450fc7a07d1",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "cue",
+          "hit": false,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T122133Z-dc0fd404/7450fc7a07d1/result.json"
+        },
+        {
+          "id": "8e0ab8ada4c1",
+          "cue": "detroit-blue",
+          "hz": 915000000,
+          "arm": "sham",
+          "hit": false,
+          "file": "output/ford-field/vectors/detroit-blue-915000000.sub",
+          "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540",
+          "result": "runs/ford-field/20261204T122133Z-dc0fd404/8e0ab8ada4c1/result.json"
+        }
+      ],
+      "experiment": "detroit-blue",
+      "trial_ids": [
+        "ec59d12f6199",
+        "7450fc7a07d1",
+        "8e0ab8ada4c1"
+      ],
+      "groups": [
+        {
+          "cue": "detroit-blue",
+          "requested_hz": 915000000,
+          "cue_valid": 2,
+          "cue_hits": 0,
+          "cue_any_color": 0,
+          "sham_valid": 1,
+          "sham_hits": 0,
+          "sham_any_color": 0
+        }
+      ]
+    }
+  ],
+  "fixture_manifest": "output/ford-field/vectors/manifest.json",
+  "qualification_rule": "Primary working frequency requires two 5+5 blocks and a matched empty control. A second predeclared color in the same geometry at that primary frequency establishes the tested subset with repeated correct cue hits, clear shams and its own matched empty control.",
+  "scope": "Independent second-band replication of first-light red and selected blue lighting cues. Separate optical trials measured yellow and purple against the band's RGB primaries.",
+  "venue_repeat_check": {
+    "prior_session": "20261204T124634Z-c3696e92",
+    "followup_session": "20261204T124722Z-c04183b9",
+    "design": "runs/ford-field/20261204T124722Z-c04183b9/followup.json",
+    "scope": "One follow-up of 5 cues and 5 shams after the initial 2 cues and 1 sham.",
+    "initial": {
+      "cue_hits": 1,
+      "cue_valid": 2,
+      "sham_hits": 0,
+      "sham_valid": 1,
+      "invalid": 0,
+      "incomplete": 0,
+      "unstarted": 0
+    },
+    "followup": {
+      "cue_hits": 5,
+      "cue_valid": 5,
+      "sham_hits": 0,
+      "sham_valid": 5,
+      "invalid": 0,
+      "incomplete": 0,
+      "unstarted": 0
+    },
+    "pooled": {
+      "cue_hits": 6,
+      "cue_valid": 7,
+      "sham_hits": 0,
+      "sham_valid": 6,
+      "invalid": 0,
+      "incomplete": 0,
+      "unstarted": 0
+    },
+    "ten_scored": true
+  },
+  "measured_palette_mixtures": [
+    {
+      "session": "20261204T125459Z-31b45d27",
+      "unit": "FF02",
+      "summary": "runs/ford-field/palette/20261204T125459Z-31b45d27/summary.json",
+      "raw_trace": "runs/ford-field/palette/20261204T125459Z-31b45d27/optical.jsonl",
+      "operator_guide": "bench/README.md",
+      "frequency_setting_hz": 915000000,
+      "dark_shams": 3,
+      "final_off_verified": true,
+      "mixtures": {
+        "yellow": {
+          "passed": 3,
+          "tested": 3,
+          "file": "output/ford-field/palette/yellow.sub",
+          "sha256": "42ab4036fdaaa6493ea59478682620aca3d32d607fb98f0185c7b70b4c614ab8",
+          "intended_ratios": [
+            0.9933528298145416,
+            0.9837516232001645,
+            0.9886099540463236
+          ]
+        },
+        "purple": {
+          "passed": 3,
+          "tested": 3,
+          "file": "output/ford-field/palette/purple.sub",
+          "sha256": "60e7790360c8f133faaf4e7de27171ff179d06f95b932f5d9a0b5a0ecd56882c",
+          "intended_ratios": [
+            0.19684110569241522,
+            0.20578499426254687,
+            0.2023116360933745
+          ]
+        }
+      }
+    }
+  ],
+  "optical_phase_measurements": [
+    "runs/ford-field/20261204T130752Z-c9b2bf97/phase-measurements.json",
+    "runs/ford-field/20261204T131025Z-011a73ed/phase-measurements.json"
+  ],
+  "matched_timing_blank_plans": {
+    "20261204T131025Z-011a73ed": []
+  },
+  "named_rgb_chase_installation": {
+    "utc": "2026-12-04T13:52:19.792562+00:00",
+    "source": "runs/ford-field/palette-install/chase-20261204T135219Z.json",
+    "fixture": "output/ford-field/rgb-chase/rgb-chase-200ms-915000000.sub",
+    "installed_path": "/ext/subghz/Ford_Field/rgb-chase.sub",
+    "sha256": "37a70b1812e8f644c94f1cc308a65a1ed66f600312d9d1814176ab65eb42c4c2"
+  },
+  "direct_color_group_screens": [
+    {
+      "unit": "FF02",
+      "session": "runs/ford-field/direct-groups/20261204T140312Z-770d738c",
+      "screen_hits": [
+        1
+      ],
+      "screen_misses": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "transient_blue_groups": [],
+      "controls": [
+        [
+          0,
+          "blue"
+        ],
+        [
+          null,
+          "red"
+        ],
+        [
+          0,
+          "blue"
+        ],
+        [
+          0,
+          "blue"
+        ],
+        [
+          0,
+          "blue"
+        ]
+      ],
+      "repeats": [
+        [
+          1,
+          "blue"
+        ],
+        [
+          18,
+          "red"
+        ],
+        [
+          0,
+          "blue"
+        ]
+      ],
+      "final_dark": true,
+      "source": "runs/ford-field/direct-groups/20261204T140312Z-770d738c/summary.json",
+      "trials": "runs/ford-field/direct-groups/20261204T140312Z-770d738c/trials.json",
+      "geometry_id": "owner-shoebox-01"
+    }
+  ],
+  "operator_led_observations": [
+    {
+      "utc_recorded": "2026-12-04T14:03:29.659777+00:00",
+      "specimen_id": "FF02",
+      "method": "operator visual observation outside the shoebox",
+      "cue_order": [
+        "red",
+        "blue",
+        "off"
+      ],
+      "fixture": "group-zero quick red, quick blue, OFF",
+      "observation": "All four visibly changed together",
+      "inference_limit": "Applies to the three commands observed; other drive patterns and electrical routing remain unmeasured.",
+      "receipts": {
+        "red": "red.json",
+        "blue": "blue.json",
+        "off": "off.json"
+      },
+      "source": "runs/ford-field/visual-observation/20261204T140131Z/observation.json"
+    }
+  ]
+}

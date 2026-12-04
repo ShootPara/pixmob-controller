@@ -1,0 +1,1282 @@
+[
+  {
+    "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5788,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 00",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub"
+  },
+  {
+    "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5768,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 00",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub"
+  },
+  {
+    "sha256": "30464337727cdcdf16d1b84ee6de4a1e2a1632565c154578a8fd1bc67cee7a85",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5967,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 01",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/30464337727cdcdf16d1b84ee6de4a1e2a1632565c154578a8fd1bc67cee7a85.sub"
+  },
+  {
+    "sha256": "c4057ca0a37195b6f1463e3d359f4103b248f154dbf8a2fb10caa0741585e338",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5982,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 01",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/c4057ca0a37195b6f1463e3d359f4103b248f154dbf8a2fb10caa0741585e338.sub"
+  },
+  {
+    "sha256": "7f8e73fd06d5109f6a8d0e7e1270b9ceb4fb93f688a83054835a7e904b105366",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5827,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 02",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/7f8e73fd06d5109f6a8d0e7e1270b9ceb4fb93f688a83054835a7e904b105366.sub"
+  },
+  {
+    "sha256": "b3f074963bcb86fa3a514a32747af894cdd151964bdc549da12c8c3a477ef23d",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5822,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 02",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/b3f074963bcb86fa3a514a32747af894cdd151964bdc549da12c8c3a477ef23d.sub"
+  },
+  {
+    "sha256": "bc4c4fa796e1620a62c8cc6e90ab1a4a6de9cbe088e7349c62c7505b83f830c4",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5982,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 03",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/bc4c4fa796e1620a62c8cc6e90ab1a4a6de9cbe088e7349c62c7505b83f830c4.sub"
+  },
+  {
+    "sha256": "0be01e4f0f268852adfba60b3ff62e4e7775254f82bc89072489338a6a238dc0",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5987,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 03",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/0be01e4f0f268852adfba60b3ff62e4e7775254f82bc89072489338a6a238dc0.sub"
+  },
+  {
+    "sha256": "0e6132e90f0c4822ec62742b7a09f6c3f455718d588ae53f51f65990096a7f57",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5842,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 04",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/0e6132e90f0c4822ec62742b7a09f6c3f455718d588ae53f51f65990096a7f57.sub"
+  },
+  {
+    "sha256": "a1e48baeb54d9b64023ce592d2a32bd1b08e483c71f9df2c34c51888e634e7db",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5807,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 04",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/a1e48baeb54d9b64023ce592d2a32bd1b08e483c71f9df2c34c51888e634e7db.sub"
+  },
+  {
+    "sha256": "bad49d62145691c0c895a458c8426df32ba2e229c49410151ec36f053f0acf58",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 6002,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 05",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/bad49d62145691c0c895a458c8426df32ba2e229c49410151ec36f053f0acf58.sub"
+  },
+  {
+    "sha256": "8a71684c4f3001bb04d91ea1658f23b803f4a7458c1fad7aaee7a9051a3397fe",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5827,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 05",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/8a71684c4f3001bb04d91ea1658f23b803f4a7458c1fad7aaee7a9051a3397fe.sub"
+  },
+  {
+    "sha256": "238e2be45b305d9e8a3ef6eb18ec7069cd190dc86c7d93d3a5dabb8e0636ca1e",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 6142,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 06",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/238e2be45b305d9e8a3ef6eb18ec7069cd190dc86c7d93d3a5dabb8e0636ca1e.sub"
+  },
+  {
+    "sha256": "2d39af8b758a9c602687977b779b152820a2dc7a33c8357c2e89ff06c726f6c2",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5987,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 06",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/2d39af8b758a9c602687977b779b152820a2dc7a33c8357c2e89ff06c726f6c2.sub"
+  },
+  {
+    "sha256": "f7dbb40d31685f48b950cc10a4da419e1473b1ac174dbb7079939ca69d3fc377",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5947,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 07",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/f7dbb40d31685f48b950cc10a4da419e1473b1ac174dbb7079939ca69d3fc377.sub"
+  },
+  {
+    "sha256": "e0fc08a85eeca5a403791e63d3f52ae46f16a8ddad8b96d17bf9595093f7c2bd",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5962,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 07",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/e0fc08a85eeca5a403791e63d3f52ae46f16a8ddad8b96d17bf9595093f7c2bd.sub"
+  },
+  {
+    "sha256": "08d9cf364b3d859a28397911eded03807116704c36dd3797c05d730cbda91f07",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5967,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 08",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/08d9cf364b3d859a28397911eded03807116704c36dd3797c05d730cbda91f07.sub"
+  },
+  {
+    "sha256": "c9895c4508852661b3c5a68efb87afa066e95cb9469eae55d077d18f3e66eaea",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5962,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 08",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/c9895c4508852661b3c5a68efb87afa066e95cb9469eae55d077d18f3e66eaea.sub"
+  },
+  {
+    "sha256": "f7b25cfa4e4cc0edc5a19db8f619e7dab6566fc084216524d3dcfccb7a8b7f1c",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5982,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 09",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/f7b25cfa4e4cc0edc5a19db8f619e7dab6566fc084216524d3dcfccb7a8b7f1c.sub"
+  },
+  {
+    "sha256": "450030a2e37931a70f9b79b8126550910f49ca64569c29207a0cb749e6669f74",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5967,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 09",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/450030a2e37931a70f9b79b8126550910f49ca64569c29207a0cb749e6669f74.sub"
+  },
+  {
+    "sha256": "0b389ae6e3bb9a0dc475d5811885fc738e84e4ac4b99be5134ac2cafddf438d2",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5608,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 0a",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/0b389ae6e3bb9a0dc475d5811885fc738e84e4ac4b99be5134ac2cafddf438d2.sub"
+  },
+  {
+    "sha256": "111d47c9ff7cbcd4a3d1c14813c0dd5f0ed2f2e9b84d9f4bccca94cdf49efcff",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5768,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 0a",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/111d47c9ff7cbcd4a3d1c14813c0dd5f0ed2f2e9b84d9f4bccca94cdf49efcff.sub"
+  },
+  {
+    "sha256": "4075b0ebd044633bc955ae9685c010339990f44b11935134d9f13cf8374d7eb7",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5807,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 0b",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/4075b0ebd044633bc955ae9685c010339990f44b11935134d9f13cf8374d7eb7.sub"
+  },
+  {
+    "sha256": "5936d2c7f4689b7e44e5666080dd0539ac4d93c1186d57814b71e6b5087f8f6a",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5982,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 0b",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/5936d2c7f4689b7e44e5666080dd0539ac4d93c1186d57814b71e6b5087f8f6a.sub"
+  },
+  {
+    "sha256": "70d3be692bde698508fbf2b5d44cae83c8ac6f7d01bf7dfe54aebcfa96df4cd7",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5968,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 0c",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/70d3be692bde698508fbf2b5d44cae83c8ac6f7d01bf7dfe54aebcfa96df4cd7.sub"
+  },
+  {
+    "sha256": "70d066a941c16af54b95385d5a4c2c8b356ac953e890b6f8c830fac4e3fc85cf",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5982,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 0c",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/70d066a941c16af54b95385d5a4c2c8b356ac953e890b6f8c830fac4e3fc85cf.sub"
+  },
+  {
+    "sha256": "c73df9e35fb4d89ce1c72e197fd4ed01420dd1d12a29f4fd8566f9610e106d89",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5808,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 0d",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/c73df9e35fb4d89ce1c72e197fd4ed01420dd1d12a29f4fd8566f9610e106d89.sub"
+  },
+  {
+    "sha256": "0c705a2d5d854ccf5ffaa2dd2642120861764e9fbd2c8b10ec847ee824573a61",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5968,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 0d",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/0c705a2d5d854ccf5ffaa2dd2642120861764e9fbd2c8b10ec847ee824573a61.sub"
+  },
+  {
+    "sha256": "90d98a300eec5ae2e4a06e28a490919a35df92b8c6fe9aa24f6ad13d8d55cb96",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5822,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 0e",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/90d98a300eec5ae2e4a06e28a490919a35df92b8c6fe9aa24f6ad13d8d55cb96.sub"
+  },
+  {
+    "sha256": "c705c16e0847cd55f9b5a4b9e10cd9ac7fee5c2444ac00e1c23637715be76150",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5667,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 0e",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/c705c16e0847cd55f9b5a4b9e10cd9ac7fee5c2444ac00e1c23637715be76150.sub"
+  },
+  {
+    "sha256": "3f33c2b3b4fe643622bec953722ccf9f4980028a57dba27ab3239f733e827a72",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5987,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 0f",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/3f33c2b3b4fe643622bec953722ccf9f4980028a57dba27ab3239f733e827a72.sub"
+  },
+  {
+    "sha256": "37a5f03c4a5e1394e0b6d633fa876d26df894556fc18110d733d7aa73189ff73",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5982,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 0f",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/37a5f03c4a5e1394e0b6d633fa876d26df894556fc18110d733d7aa73189ff73.sub"
+  },
+  {
+    "sha256": "17ae929bed0d401494de27183ca5e7e45c8c61ed79283e8549d372d87cb9a3b9",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5828,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 10",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/17ae929bed0d401494de27183ca5e7e45c8c61ed79283e8549d372d87cb9a3b9.sub"
+  },
+  {
+    "sha256": "5e9a6cbe0b37ba842a955945a1c4a234f1a6b15fdfd778d013e2468d68b20f1f",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 6002,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 10",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/5e9a6cbe0b37ba842a955945a1c4a234f1a6b15fdfd778d013e2468d68b20f1f.sub"
+  },
+  {
+    "sha256": "cb57661a51437e94873c88825a1a4c0f8fd0161d111fbfae919bebc6ba3a31c9",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5822,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 11",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/cb57661a51437e94873c88825a1a4c0f8fd0161d111fbfae919bebc6ba3a31c9.sub"
+  },
+  {
+    "sha256": "84768d1e7a45b45bf066eb500c6101a2d005d526fd42f86307f7ca7514c04df4",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5667,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 11",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/84768d1e7a45b45bf066eb500c6101a2d005d526fd42f86307f7ca7514c04df4.sub"
+  },
+  {
+    "sha256": "1ae53f67ed714d0b0acea99b8bd58bb03439aaa00a89f2b3ee73bdad1b1d1209",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 6007,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 12",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/1ae53f67ed714d0b0acea99b8bd58bb03439aaa00a89f2b3ee73bdad1b1d1209.sub"
+  },
+  {
+    "sha256": "88479454c04d5875edbca46979429083af468723c76e35033dfddd16b402dd94",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5982,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 12",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/88479454c04d5875edbca46979429083af468723c76e35033dfddd16b402dd94.sub"
+  },
+  {
+    "sha256": "cb312e7b635afc89e62e92b7468b1dcda77be9d58489253bea8fe2c7b21d7fbc",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5987,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 13",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/cb312e7b635afc89e62e92b7468b1dcda77be9d58489253bea8fe2c7b21d7fbc.sub"
+  },
+  {
+    "sha256": "000b8d71494414dd883c3d0a6c90b376ad39f88fa2ddcfaea3207f43bb01ca6c",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 6142,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 13",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/000b8d71494414dd883c3d0a6c90b376ad39f88fa2ddcfaea3207f43bb01ca6c.sub"
+  },
+  {
+    "sha256": "d556b32fce9168d07b9d2518c50229b1785ff3f14dfa57081e8c3390cb235894",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5808,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 14",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/d556b32fce9168d07b9d2518c50229b1785ff3f14dfa57081e8c3390cb235894.sub"
+  },
+  {
+    "sha256": "d09639fbdc7c9aca8601cf0df548d57b26e985f75c9e3e0cbadf0e3ddaf29d9f",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5808,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 14",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/d09639fbdc7c9aca8601cf0df548d57b26e985f75c9e3e0cbadf0e3ddaf29d9f.sub"
+  },
+  {
+    "sha256": "e9ecf66c409acac8c94fae36c70fae91a4b1ac45d91c739ff18ccfd3a1897d0c",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5808,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 15",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/e9ecf66c409acac8c94fae36c70fae91a4b1ac45d91c739ff18ccfd3a1897d0c.sub"
+  },
+  {
+    "sha256": "0df1484e8bfecc571837dcc46996fce47f1a6718ad6d3645e7487522a065f92e",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 6002,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 15",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/0df1484e8bfecc571837dcc46996fce47f1a6718ad6d3645e7487522a065f92e.sub"
+  },
+  {
+    "sha256": "c5be26cb48ece5366185f6ca59fa9e051a95a3d4bdf23bc6bc3ae31785f0bcb7",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5822,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 16",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/c5be26cb48ece5366185f6ca59fa9e051a95a3d4bdf23bc6bc3ae31785f0bcb7.sub"
+  },
+  {
+    "sha256": "79637430c4bffbec9255e4e58df007a87d53ba14fcf80610ecd58642eb678b6f",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5667,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 16",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/79637430c4bffbec9255e4e58df007a87d53ba14fcf80610ecd58642eb678b6f.sub"
+  },
+  {
+    "sha256": "409a5d3d7eb78e202c20a78e62b793b8b01dbaefaee30024e518e517421c64ec",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5828,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 17",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/409a5d3d7eb78e202c20a78e62b793b8b01dbaefaee30024e518e517421c64ec.sub"
+  },
+  {
+    "sha256": "2f6b98f71db61b17d4dfe6c479b5312888a0e3f76aec449a55a1942e269bf703",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5968,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 17",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/2f6b98f71db61b17d4dfe6c479b5312888a0e3f76aec449a55a1942e269bf703.sub"
+  },
+  {
+    "sha256": "b86e2db762f75cf666c0776747ac2767760516a94ebe2e49e82ad6ee8290bd54",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5808,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 18",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/b86e2db762f75cf666c0776747ac2767760516a94ebe2e49e82ad6ee8290bd54.sub"
+  },
+  {
+    "sha256": "e7f6a2bf4e4712e184bb7ab2096921a3b796a07cb8a2362e28c486f78b117571",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5808,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 18",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/e7f6a2bf4e4712e184bb7ab2096921a3b796a07cb8a2362e28c486f78b117571.sub"
+  },
+  {
+    "sha256": "7598f69e0d97848b9caa1f9e329acc7a2138fa9949ddd0b6fee7f7498c140046",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 6002,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 19",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/7598f69e0d97848b9caa1f9e329acc7a2138fa9949ddd0b6fee7f7498c140046.sub"
+  },
+  {
+    "sha256": "f26392772aa3cc7b63fffc8686aba877e536d550ec41f562941db011aa553594",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5847,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 19",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/f26392772aa3cc7b63fffc8686aba877e536d550ec41f562941db011aa553594.sub"
+  },
+  {
+    "sha256": "c82fe5040bdc9e89029eac8e2688a162cada89d4832c0df4b5d42b3083d75fd2",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5948,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 1a",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/c82fe5040bdc9e89029eac8e2688a162cada89d4832c0df4b5d42b3083d75fd2.sub"
+  },
+  {
+    "sha256": "35a232a0d2c1a366576191fc55cb33f8f316e97a70ac00c373e29c41f7bf9ca5",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5788,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 1a",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/35a232a0d2c1a366576191fc55cb33f8f316e97a70ac00c373e29c41f7bf9ca5.sub"
+  },
+  {
+    "sha256": "6310cdfa56a214d4e9143df8477d09f3652d11b2fe0494a625eaec3f11035b94",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 6302,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 1b",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/6310cdfa56a214d4e9143df8477d09f3652d11b2fe0494a625eaec3f11035b94.sub"
+  },
+  {
+    "sha256": "1eefcb2ce4a2740501d3a6bbd584c54f329e7ce2b773ef249b273290f6457dd0",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 6162,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 1b",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/1eefcb2ce4a2740501d3a6bbd584c54f329e7ce2b773ef249b273290f6457dd0.sub"
+  },
+  {
+    "sha256": "8f5dc003c78a0dfdd33c768d869a391ecb4834f64fdd0ddca7e1b76d0b4332ef",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5827,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 1c",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/8f5dc003c78a0dfdd33c768d869a391ecb4834f64fdd0ddca7e1b76d0b4332ef.sub"
+  },
+  {
+    "sha256": "7f155ed443eade8b03a4bfc4033f83cddee401c901563e5ea420847a07f9bfa5",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5668,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 1c",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/7f155ed443eade8b03a4bfc4033f83cddee401c901563e5ea420847a07f9bfa5.sub"
+  },
+  {
+    "sha256": "1ddb979d9777fcf96e21ba866903704345fc72994e83f9e6f24fae797bf9aa1e",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5848,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 1d",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/1ddb979d9777fcf96e21ba866903704345fc72994e83f9e6f24fae797bf9aa1e.sub"
+  },
+  {
+    "sha256": "903bb79d0688f1ee599a84a42ce16e193837f01cfcc653ddfa9c08829e4fe49e",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5688,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 1d",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/903bb79d0688f1ee599a84a42ce16e193837f01cfcc653ddfa9c08829e4fe49e.sub"
+  },
+  {
+    "sha256": "2c8127b16eca9697f39a65b0c4b3db950ab048733c858cdd5660eb22a794da46",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5982,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 1e",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/2c8127b16eca9697f39a65b0c4b3db950ab048733c858cdd5660eb22a794da46.sub"
+  },
+  {
+    "sha256": "ac9b4c8d30b59c51370f48696293b8677ebd6adbd9c795ed3cf2ea7cdb634463",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5967,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 1e",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/ac9b4c8d30b59c51370f48696293b8677ebd6adbd9c795ed3cf2ea7cdb634463.sub"
+  },
+  {
+    "sha256": "d73871f8df4aa226da26582a3dc7bfaaa7eebba29a63dc55ff74b03c4bb92cca",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5988,
+    "rgb": [
+      255,
+      0,
+      0
+    ],
+    "wire_grb": [
+      0,
+      63,
+      0
+    ],
+    "body_hex": "11 00 3f 00 00 07 1f",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/d73871f8df4aa226da26582a3dc7bfaaa7eebba29a63dc55ff74b03c4bb92cca.sub"
+  },
+  {
+    "sha256": "1bf7cd637f15751ab325330adfbc7660442227cff918a8f4f45c9c75fa35bb8f",
+    "duration_s": 1.25715,
+    "frequency_hz": 915000000,
+    "size": 5827,
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "wire_grb": [
+      0,
+      0,
+      63
+    ],
+    "body_hex": "11 00 00 3f 00 07 1f",
+    "frames": 20,
+    "duration_us": 1257150,
+    "path": "/ext/subghz/pixmob_bench/1bf7cd637f15751ab325330adfbc7660442227cff918a8f4f45c9c75fa35bb8f.sub"
+  }
+]

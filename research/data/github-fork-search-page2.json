@@ -1,0 +1,329 @@
+{
+  "total_count": 127,
+  "incomplete_results": false,
+  "items": [
+    {
+      "full_name": "FernandoPrzGmz/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/FernandoPrzGmz/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2022-10-20T20:39:39Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "nicoloaiza/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/nicoloaiza/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2022-08-24T13:40:39Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "RafaScripts/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/RafaScripts/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2022-08-24T13:40:39Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "marcosscriven/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/marcosscriven/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2022-08-17T14:17:43Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "danielweidman/Flipper-IRDB",
+      "html_url": "https://github.com/danielweidman/Flipper-IRDB",
+      "description": "A collective of different IRs for the Flipper (fork to add PixMob bracelet support)",
+      "default_branch": "main",
+      "pushed_at": "2022-08-08T22:49:31Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "GonzaTorre/flipper-pixmob-ir-codes",
+      "html_url": "https://github.com/GonzaTorre/flipper-pixmob-ir-codes",
+      "description": "Control your PixMob wristbands at home with a Flipper Zero",
+      "default_branch": "main",
+      "pushed_at": "2022-08-08T22:39:46Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "shershams/flipper-pixmob-ir-codes",
+      "html_url": "https://github.com/shershams/flipper-pixmob-ir-codes",
+      "description": "Control your PixMob wristbands at home with a Flipper Zero",
+      "default_branch": "main",
+      "pushed_at": "2022-08-08T22:39:46Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Linker982/flipper-pixmob-ir-codes",
+      "html_url": "https://github.com/Linker982/flipper-pixmob-ir-codes",
+      "description": "Control your PixMob wristbands at home with a Flipper Zero",
+      "default_branch": "main",
+      "pushed_at": "2022-08-08T22:39:46Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "ArgeeGabrielII/flipper-pixmob-ir-codes",
+      "html_url": "https://github.com/ArgeeGabrielII/flipper-pixmob-ir-codes",
+      "description": "Control your PixMob wristbands at home with a Flipper Zero",
+      "default_branch": "main",
+      "pushed_at": "2022-08-08T22:39:46Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "ogmkp/flipper-pixmob-ir-codes",
+      "html_url": "https://github.com/ogmkp/flipper-pixmob-ir-codes",
+      "description": "Control your PixMob wristbands at home with a Flipper Zero",
+      "default_branch": "main",
+      "pushed_at": "2022-08-08T22:39:46Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "famatte69/flipper-pixmob-ir-codes",
+      "html_url": "https://github.com/famatte69/flipper-pixmob-ir-codes",
+      "description": "Control your PixMob wristbands at home with a Flipper Zero",
+      "default_branch": "main",
+      "pushed_at": "2022-08-08T22:39:46Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "luigimoraes/flipper-pixmob-ir-codes",
+      "html_url": "https://github.com/luigimoraes/flipper-pixmob-ir-codes",
+      "description": "Control your PixMob wristbands at home with a Flipper Zero",
+      "default_branch": "main",
+      "pushed_at": "2022-08-08T22:39:46Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "cuteofdragon/ndp2019-wristband-teardown",
+      "html_url": "https://github.com/cuteofdragon/ndp2019-wristband-teardown",
+      "description": "Tear-down effort of the Pixmob wristband used in NDP2019.",
+      "default_branch": "master",
+      "pushed_at": "2019-08-05T13:36:14Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "hoangminhanhtai/ndp2019-wristband-teardown",
+      "html_url": "https://github.com/hoangminhanhtai/ndp2019-wristband-teardown",
+      "description": "Tear-down effort of the Pixmob wristband used in NDP2019.",
+      "default_branch": "master",
+      "pushed_at": "2019-08-05T13:36:14Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "sobhydo/ndp2019-wristband-teardown",
+      "html_url": "https://github.com/sobhydo/ndp2019-wristband-teardown",
+      "description": "Tear-down effort of the Pixmob wristband used in NDP2019.",
+      "default_branch": "master",
+      "pushed_at": "2019-08-05T13:36:14Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "borgified/PIXMOB-reversing",
+      "html_url": "https://github.com/borgified/PIXMOB-reversing",
+      "description": "Work to reverse engineer PIXMOB BLE LED bracelets",
+      "default_branch": "master",
+      "pushed_at": "2018-03-05T13:25:43Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "luigimoraes/PIXMOB-reversing",
+      "html_url": "https://github.com/luigimoraes/PIXMOB-reversing",
+      "description": "Work to reverse engineer PIXMOB BLE LED bracelets",
+      "default_branch": "master",
+      "pushed_at": "2018-03-05T13:25:43Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "sean1983/PIXMOB-reversing",
+      "html_url": "https://github.com/sean1983/PIXMOB-reversing",
+      "description": "Work to reverse engineer PIXMOB BLE LED bracelets",
+      "default_branch": "master",
+      "pushed_at": "2018-03-05T13:25:43Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "mdshamsfiroz/PIXMOB-reversing",
+      "html_url": "https://github.com/mdshamsfiroz/PIXMOB-reversing",
+      "description": "Work to reverse engineer PIXMOB BLE LED bracelets",
+      "default_branch": "master",
+      "pushed_at": "2018-03-05T13:25:43Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "ThiagoTresse/PIXMOB-reversing",
+      "html_url": "https://github.com/ThiagoTresse/PIXMOB-reversing",
+      "description": "Work to reverse engineer PIXMOB BLE LED bracelets",
+      "default_branch": "master",
+      "pushed_at": "2018-03-05T13:25:43Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "Googulator/PIXMOB-reversing",
+      "html_url": "https://github.com/Googulator/PIXMOB-reversing",
+      "description": "Work to reverse engineer PIXMOB BLE LED bracelets",
+      "default_branch": "master",
+      "pushed_at": "2018-03-05T12:43:29Z",
+      "fork": true,
+      "archived": false
+    },
+    {
+      "full_name": "fengjixuchui/reverse-engineering-ndp2016-wristband",
+      "html_url": "https://github.com/fengjixuchui/reverse-engineering-ndp2016-wristband",
+      "description": "Schematics of the reverse engineered Pixmob wristband used in NDP2016. Sample IR brute-force code is available but has not been fully tested in practice.",
+      "default_branch": "master",
+      "pushed_at": "2016-09-01T02:42:37Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "hoangminhanhtai/reverse-engineering-ndp2016-wristband",
+      "html_url": "https://github.com/hoangminhanhtai/reverse-engineering-ndp2016-wristband",
+      "description": "Schematics of the reverse engineered Pixmob wristband used in NDP2016. Sample IR brute-force code is available but has not been fully tested in practice.",
+      "default_branch": "master",
+      "pushed_at": "2016-09-01T02:42:37Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "Tech2morrow/reverse-engineering-ndp2016-wristband",
+      "html_url": "https://github.com/Tech2morrow/reverse-engineering-ndp2016-wristband",
+      "description": "Schematics of the reverse engineered Pixmob wristband used in NDP2016. Sample IR brute-force code is available but has not been fully tested in practice.",
+      "default_branch": "master",
+      "pushed_at": "2016-09-01T02:42:37Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "borgified/reverse-engineering-ndp2016-wristband",
+      "html_url": "https://github.com/borgified/reverse-engineering-ndp2016-wristband",
+      "description": "Schematics of the reverse engineered Pixmob wristband used in NDP2016. Sample IR brute-force code is available but has not been fully tested in practice.",
+      "default_branch": "master",
+      "pushed_at": "2016-09-01T02:42:37Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "jeylites/reverse-engineering-ndp2016-wristband",
+      "html_url": "https://github.com/jeylites/reverse-engineering-ndp2016-wristband",
+      "description": "Schematics of the reverse engineered Pixmob wristband used in NDP2016. Sample IR brute-force code is available but has not been fully tested in practice.",
+      "default_branch": "master",
+      "pushed_at": "2016-09-01T02:42:37Z",
+      "fork": true,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "danidewitt/pixmobile",
+      "html_url": "https://github.com/danidewitt/pixmobile",
+      "description": null,
+      "default_branch": "master",
+      "pushed_at": "2016-04-19T00:23:49Z",
+      "fork": true,
+      "archived": false
+    }
+  ]
+}

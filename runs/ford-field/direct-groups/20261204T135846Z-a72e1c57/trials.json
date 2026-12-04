@@ -1,0 +1,1335 @@
+[
+  {
+    "index": 1,
+    "phase": "screen",
+    "group": 0,
+    "reset": {
+      "status": "cli_complete",
+      "start_ns": 868714875000000,
+      "end_ns": 868716796000000,
+      "rf_independently_observed": null,
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "pre": {
+      "lo_ns": 868716796000000,
+      "hi_ns": 868717346000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868717359000000,
+      "end_ns": 868719281000000,
+      "rf_independently_observed": null,
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868719281000000,
+      "hi_ns": 868719831000000,
+      "counts": {
+        "blue": 11
+      },
+      "color": "blue"
+    },
+    "cue_window_counts": {
+      "red": 12,
+      "blue": 37
+    },
+    "blue_seen": true
+  },
+  {
+    "index": 2,
+    "phase": "screen",
+    "group": null,
+    "reset": {
+      "status": "cli_complete",
+      "start_ns": 868720406000000,
+      "end_ns": 868722312000000,
+      "rf_independently_observed": null,
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "pre": {
+      "lo_ns": 868722312000000,
+      "hi_ns": 868722862000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": null,
+    "post": {
+      "lo_ns": 868724140000000,
+      "hi_ns": 868724690000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 37
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 3,
+    "phase": "screen",
+    "group": 18,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868724703000000,
+      "hi_ns": 868725253000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868725265000000,
+      "end_ns": 868727203000000,
+      "rf_independently_observed": null,
+      "sha256": "88479454c04d5875edbca46979429083af468723c76e35033dfddd16b402dd94",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/88479454c04d5875edbca46979429083af468723c76e35033dfddd16b402dd94.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/88479454c04d5875edbca46979429083af468723c76e35033dfddd16b402dd94.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868727203000000,
+      "hi_ns": 868727753000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 4,
+    "phase": "screen",
+    "group": 23,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868727781000000,
+      "hi_ns": 868728331000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868728343000000,
+      "end_ns": 868730265000000,
+      "rf_independently_observed": null,
+      "sha256": "2f6b98f71db61b17d4dfe6c479b5312888a0e3f76aec449a55a1942e269bf703",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/2f6b98f71db61b17d4dfe6c479b5312888a0e3f76aec449a55a1942e269bf703.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/2f6b98f71db61b17d4dfe6c479b5312888a0e3f76aec449a55a1942e269bf703.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868730265000000,
+      "hi_ns": 868730815000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 5,
+    "phase": "screen",
+    "group": 26,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868730843000000,
+      "hi_ns": 868731393000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868731406000000,
+      "end_ns": 868733343000000,
+      "rf_independently_observed": null,
+      "sha256": "35a232a0d2c1a366576191fc55cb33f8f316e97a70ac00c373e29c41f7bf9ca5",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/35a232a0d2c1a366576191fc55cb33f8f316e97a70ac00c373e29c41f7bf9ca5.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/35a232a0d2c1a366576191fc55cb33f8f316e97a70ac00c373e29c41f7bf9ca5.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868733343000000,
+      "hi_ns": 868733893000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 6,
+    "phase": "screen",
+    "group": 10,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868733906000000,
+      "hi_ns": 868734456000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868734468000000,
+      "end_ns": 868736390000000,
+      "rf_independently_observed": null,
+      "sha256": "111d47c9ff7cbcd4a3d1c14813c0dd5f0ed2f2e9b84d9f4bccca94cdf49efcff",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/111d47c9ff7cbcd4a3d1c14813c0dd5f0ed2f2e9b84d9f4bccca94cdf49efcff.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/111d47c9ff7cbcd4a3d1c14813c0dd5f0ed2f2e9b84d9f4bccca94cdf49efcff.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868736390000000,
+      "hi_ns": 868736940000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 49
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 7,
+    "phase": "screen",
+    "group": 7,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868736953000000,
+      "hi_ns": 868737503000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868737515000000,
+      "end_ns": 868739437000000,
+      "rf_independently_observed": null,
+      "sha256": "e0fc08a85eeca5a403791e63d3f52ae46f16a8ddad8b96d17bf9595093f7c2bd",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/e0fc08a85eeca5a403791e63d3f52ae46f16a8ddad8b96d17bf9595093f7c2bd.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/e0fc08a85eeca5a403791e63d3f52ae46f16a8ddad8b96d17bf9595093f7c2bd.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868739437000000,
+      "hi_ns": 868739987000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 49
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 8,
+    "phase": "screen",
+    "group": 31,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868740000000000,
+      "hi_ns": 868740550000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868740562000000,
+      "end_ns": 868742515000000,
+      "rf_independently_observed": null,
+      "sha256": "1bf7cd637f15751ab325330adfbc7660442227cff918a8f4f45c9c75fa35bb8f",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/1bf7cd637f15751ab325330adfbc7660442227cff918a8f4f45c9c75fa35bb8f.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/1bf7cd637f15751ab325330adfbc7660442227cff918a8f4f45c9c75fa35bb8f.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868742515000000,
+      "hi_ns": 868743065000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 9,
+    "phase": "screen",
+    "group": 5,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868743078000000,
+      "hi_ns": 868743628000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868743640000000,
+      "end_ns": 868745578000000,
+      "rf_independently_observed": null,
+      "sha256": "8a71684c4f3001bb04d91ea1658f23b803f4a7458c1fad7aaee7a9051a3397fe",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/8a71684c4f3001bb04d91ea1658f23b803f4a7458c1fad7aaee7a9051a3397fe.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/8a71684c4f3001bb04d91ea1658f23b803f4a7458c1fad7aaee7a9051a3397fe.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868745578000000,
+      "hi_ns": 868746128000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 10,
+    "phase": "screen",
+    "group": 13,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868746140000000,
+      "hi_ns": 868746690000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868746703000000,
+      "end_ns": 868748640000000,
+      "rf_independently_observed": null,
+      "sha256": "0c705a2d5d854ccf5ffaa2dd2642120861764e9fbd2c8b10ec847ee824573a61",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/0c705a2d5d854ccf5ffaa2dd2642120861764e9fbd2c8b10ec847ee824573a61.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/0c705a2d5d854ccf5ffaa2dd2642120861764e9fbd2c8b10ec847ee824573a61.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868748640000000,
+      "hi_ns": 868749190000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 11,
+    "phase": "screen",
+    "group": 14,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868749203000000,
+      "hi_ns": 868749753000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868749765000000,
+      "end_ns": 868751703000000,
+      "rf_independently_observed": null,
+      "sha256": "c705c16e0847cd55f9b5a4b9e10cd9ac7fee5c2444ac00e1c23637715be76150",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/c705c16e0847cd55f9b5a4b9e10cd9ac7fee5c2444ac00e1c23637715be76150.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/c705c16e0847cd55f9b5a4b9e10cd9ac7fee5c2444ac00e1c23637715be76150.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868751703000000,
+      "hi_ns": 868752253000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 12,
+    "phase": "screen",
+    "group": 19,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868752265000000,
+      "hi_ns": 868752815000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868752828000000,
+      "end_ns": 868754765000000,
+      "rf_independently_observed": null,
+      "sha256": "000b8d71494414dd883c3d0a6c90b376ad39f88fa2ddcfaea3207f43bb01ca6c",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/000b8d71494414dd883c3d0a6c90b376ad39f88fa2ddcfaea3207f43bb01ca6c.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/000b8d71494414dd883c3d0a6c90b376ad39f88fa2ddcfaea3207f43bb01ca6c.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868754765000000,
+      "hi_ns": 868755315000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 13,
+    "phase": "screen",
+    "group": 21,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868755328000000,
+      "hi_ns": 868755878000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868755890000000,
+      "end_ns": 868757828000000,
+      "rf_independently_observed": null,
+      "sha256": "0df1484e8bfecc571837dcc46996fce47f1a6718ad6d3645e7487522a065f92e",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/0df1484e8bfecc571837dcc46996fce47f1a6718ad6d3645e7487522a065f92e.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/0df1484e8bfecc571837dcc46996fce47f1a6718ad6d3645e7487522a065f92e.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868757828000000,
+      "hi_ns": 868758378000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 14,
+    "phase": "screen",
+    "group": 28,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868758390000000,
+      "hi_ns": 868758940000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868758953000000,
+      "end_ns": 868760890000000,
+      "rf_independently_observed": null,
+      "sha256": "7f155ed443eade8b03a4bfc4033f83cddee401c901563e5ea420847a07f9bfa5",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/7f155ed443eade8b03a4bfc4033f83cddee401c901563e5ea420847a07f9bfa5.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/7f155ed443eade8b03a4bfc4033f83cddee401c901563e5ea420847a07f9bfa5.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868760890000000,
+      "hi_ns": 868761440000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 15,
+    "phase": "screen",
+    "group": 30,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868761453000000,
+      "hi_ns": 868762003000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868762015000000,
+      "end_ns": 868763968000000,
+      "rf_independently_observed": null,
+      "sha256": "ac9b4c8d30b59c51370f48696293b8677ebd6adbd9c795ed3cf2ea7cdb634463",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/ac9b4c8d30b59c51370f48696293b8677ebd6adbd9c795ed3cf2ea7cdb634463.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/ac9b4c8d30b59c51370f48696293b8677ebd6adbd9c795ed3cf2ea7cdb634463.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868763968000000,
+      "hi_ns": 868764518000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 16,
+    "phase": "screen",
+    "group": 12,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868764531000000,
+      "hi_ns": 868765081000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868765093000000,
+      "end_ns": 868767046000000,
+      "rf_independently_observed": null,
+      "sha256": "70d066a941c16af54b95385d5a4c2c8b356ac953e890b6f8c830fac4e3fc85cf",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/70d066a941c16af54b95385d5a4c2c8b356ac953e890b6f8c830fac4e3fc85cf.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/70d066a941c16af54b95385d5a4c2c8b356ac953e890b6f8c830fac4e3fc85cf.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868767046000000,
+      "hi_ns": 868767596000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 17,
+    "phase": "screen",
+    "group": 2,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868767609000000,
+      "hi_ns": 868768159000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868768171000000,
+      "end_ns": 868770093000000,
+      "rf_independently_observed": null,
+      "sha256": "b3f074963bcb86fa3a514a32747af894cdd151964bdc549da12c8c3a477ef23d",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/b3f074963bcb86fa3a514a32747af894cdd151964bdc549da12c8c3a477ef23d.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/b3f074963bcb86fa3a514a32747af894cdd151964bdc549da12c8c3a477ef23d.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868770093000000,
+      "hi_ns": 868770643000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 18,
+    "phase": "screen",
+    "group": 0,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868770656000000,
+      "hi_ns": 868771206000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868771218000000,
+      "end_ns": 868773125000000,
+      "rf_independently_observed": null,
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868773125000000,
+      "hi_ns": 868773675000000,
+      "counts": {
+        "blue": 11
+      },
+      "color": "blue"
+    },
+    "cue_window_counts": {
+      "red": 12,
+      "blue": 37
+    },
+    "blue_seen": true
+  },
+  {
+    "index": 19,
+    "phase": "screen",
+    "group": 3,
+    "reset": {
+      "status": "cli_complete",
+      "start_ns": 868774250000000,
+      "end_ns": 868776171000000,
+      "rf_independently_observed": null,
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "pre": {
+      "lo_ns": 868776171000000,
+      "hi_ns": 868776721000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868776734000000,
+      "end_ns": 868778656000000,
+      "rf_independently_observed": null,
+      "sha256": "0be01e4f0f268852adfba60b3ff62e4e7775254f82bc89072489338a6a238dc0",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/0be01e4f0f268852adfba60b3ff62e4e7775254f82bc89072489338a6a238dc0.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/0be01e4f0f268852adfba60b3ff62e4e7775254f82bc89072489338a6a238dc0.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868778656000000,
+      "hi_ns": 868779206000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 20,
+    "phase": "screen",
+    "group": 4,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868779218000000,
+      "hi_ns": 868779768000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868779781000000,
+      "end_ns": 868781703000000,
+      "rf_independently_observed": null,
+      "sha256": "a1e48baeb54d9b64023ce592d2a32bd1b08e483c71f9df2c34c51888e634e7db",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/a1e48baeb54d9b64023ce592d2a32bd1b08e483c71f9df2c34c51888e634e7db.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/a1e48baeb54d9b64023ce592d2a32bd1b08e483c71f9df2c34c51888e634e7db.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868781703000000,
+      "hi_ns": 868782253000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 21,
+    "phase": "screen",
+    "group": 20,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868782265000000,
+      "hi_ns": 868782815000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868782828000000,
+      "end_ns": 868784750000000,
+      "rf_independently_observed": null,
+      "sha256": "d09639fbdc7c9aca8601cf0df548d57b26e985f75c9e3e0cbadf0e3ddaf29d9f",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/d09639fbdc7c9aca8601cf0df548d57b26e985f75c9e3e0cbadf0e3ddaf29d9f.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/d09639fbdc7c9aca8601cf0df548d57b26e985f75c9e3e0cbadf0e3ddaf29d9f.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868784750000000,
+      "hi_ns": 868785300000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 22,
+    "phase": "screen",
+    "group": 8,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868785328000000,
+      "hi_ns": 868785878000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868785890000000,
+      "end_ns": 868787828000000,
+      "rf_independently_observed": null,
+      "sha256": "c9895c4508852661b3c5a68efb87afa066e95cb9469eae55d077d18f3e66eaea",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/c9895c4508852661b3c5a68efb87afa066e95cb9469eae55d077d18f3e66eaea.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/c9895c4508852661b3c5a68efb87afa066e95cb9469eae55d077d18f3e66eaea.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868787828000000,
+      "hi_ns": 868788378000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 23,
+    "phase": "screen",
+    "group": 17,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868788390000000,
+      "hi_ns": 868788940000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868788953000000,
+      "end_ns": 868790890000000,
+      "rf_independently_observed": null,
+      "sha256": "84768d1e7a45b45bf066eb500c6101a2d005d526fd42f86307f7ca7514c04df4",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/84768d1e7a45b45bf066eb500c6101a2d005d526fd42f86307f7ca7514c04df4.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/84768d1e7a45b45bf066eb500c6101a2d005d526fd42f86307f7ca7514c04df4.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868790890000000,
+      "hi_ns": 868791440000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 24,
+    "phase": "screen",
+    "group": 29,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868791453000000,
+      "hi_ns": 868792003000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868792015000000,
+      "end_ns": 868793968000000,
+      "rf_independently_observed": null,
+      "sha256": "903bb79d0688f1ee599a84a42ce16e193837f01cfcc653ddfa9c08829e4fe49e",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/903bb79d0688f1ee599a84a42ce16e193837f01cfcc653ddfa9c08829e4fe49e.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/903bb79d0688f1ee599a84a42ce16e193837f01cfcc653ddfa9c08829e4fe49e.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868793968000000,
+      "hi_ns": 868794518000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 25,
+    "phase": "screen",
+    "group": 16,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868794531000000,
+      "hi_ns": 868795081000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868795093000000,
+      "end_ns": 868797031000000,
+      "rf_independently_observed": null,
+      "sha256": "5e9a6cbe0b37ba842a955945a1c4a234f1a6b15fdfd778d013e2468d68b20f1f",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/5e9a6cbe0b37ba842a955945a1c4a234f1a6b15fdfd778d013e2468d68b20f1f.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/5e9a6cbe0b37ba842a955945a1c4a234f1a6b15fdfd778d013e2468d68b20f1f.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868797031000000,
+      "hi_ns": 868797581000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 26,
+    "phase": "screen",
+    "group": 22,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868797593000000,
+      "hi_ns": 868798143000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868798156000000,
+      "end_ns": 868800093000000,
+      "rf_independently_observed": null,
+      "sha256": "79637430c4bffbec9255e4e58df007a87d53ba14fcf80610ecd58642eb678b6f",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/79637430c4bffbec9255e4e58df007a87d53ba14fcf80610ecd58642eb678b6f.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/79637430c4bffbec9255e4e58df007a87d53ba14fcf80610ecd58642eb678b6f.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868800093000000,
+      "hi_ns": 868800643000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 27,
+    "phase": "screen",
+    "group": 25,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868800656000000,
+      "hi_ns": 868801206000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868801218000000,
+      "end_ns": 868803156000000,
+      "rf_independently_observed": null,
+      "sha256": "f26392772aa3cc7b63fffc8686aba877e536d550ec41f562941db011aa553594",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/f26392772aa3cc7b63fffc8686aba877e536d550ec41f562941db011aa553594.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/f26392772aa3cc7b63fffc8686aba877e536d550ec41f562941db011aa553594.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868803156000000,
+      "hi_ns": 868803706000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 28,
+    "phase": "screen",
+    "group": 1,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868803718000000,
+      "hi_ns": 868804268000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868804281000000,
+      "end_ns": 868806218000000,
+      "rf_independently_observed": null,
+      "sha256": "c4057ca0a37195b6f1463e3d359f4103b248f154dbf8a2fb10caa0741585e338",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/c4057ca0a37195b6f1463e3d359f4103b248f154dbf8a2fb10caa0741585e338.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/c4057ca0a37195b6f1463e3d359f4103b248f154dbf8a2fb10caa0741585e338.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868806218000000,
+      "hi_ns": 868806768000000,
+      "counts": {
+        "blue": 12
+      },
+      "color": "blue"
+    },
+    "cue_window_counts": {
+      "red": 13,
+      "blue": 37
+    },
+    "blue_seen": true
+  },
+  {
+    "index": 29,
+    "phase": "screen",
+    "group": 27,
+    "reset": {
+      "status": "cli_complete",
+      "start_ns": 868807343000000,
+      "end_ns": 868809250000000,
+      "rf_independently_observed": null,
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "pre": {
+      "lo_ns": 868809250000000,
+      "hi_ns": 868809800000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868809812000000,
+      "end_ns": 868811781000000,
+      "rf_independently_observed": null,
+      "sha256": "1eefcb2ce4a2740501d3a6bbd584c54f329e7ce2b773ef249b273290f6457dd0",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/1eefcb2ce4a2740501d3a6bbd584c54f329e7ce2b773ef249b273290f6457dd0.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/1eefcb2ce4a2740501d3a6bbd584c54f329e7ce2b773ef249b273290f6457dd0.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868811781000000,
+      "hi_ns": 868812331000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 51
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 30,
+    "phase": "screen",
+    "group": 9,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868812343000000,
+      "hi_ns": 868812893000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868812906000000,
+      "end_ns": 868814843000000,
+      "rf_independently_observed": null,
+      "sha256": "450030a2e37931a70f9b79b8126550910f49ca64569c29207a0cb749e6669f74",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/450030a2e37931a70f9b79b8126550910f49ca64569c29207a0cb749e6669f74.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/450030a2e37931a70f9b79b8126550910f49ca64569c29207a0cb749e6669f74.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868814843000000,
+      "hi_ns": 868815393000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 31,
+    "phase": "screen",
+    "group": 15,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868815421000000,
+      "hi_ns": 868815971000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868815984000000,
+      "end_ns": 868817921000000,
+      "rf_independently_observed": null,
+      "sha256": "37a5f03c4a5e1394e0b6d633fa876d26df894556fc18110d733d7aa73189ff73",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/37a5f03c4a5e1394e0b6d633fa876d26df894556fc18110d733d7aa73189ff73.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/37a5f03c4a5e1394e0b6d633fa876d26df894556fc18110d733d7aa73189ff73.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868817921000000,
+      "hi_ns": 868818471000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 32,
+    "phase": "screen",
+    "group": 24,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868818484000000,
+      "hi_ns": 868819034000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868819046000000,
+      "end_ns": 868821000000000,
+      "rf_independently_observed": null,
+      "sha256": "e7f6a2bf4e4712e184bb7ab2096921a3b796a07cb8a2362e28c486f78b117571",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/e7f6a2bf4e4712e184bb7ab2096921a3b796a07cb8a2362e28c486f78b117571.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/e7f6a2bf4e4712e184bb7ab2096921a3b796a07cb8a2362e28c486f78b117571.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868821000000000,
+      "hi_ns": 868821550000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 33,
+    "phase": "screen",
+    "group": 11,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868821562000000,
+      "hi_ns": 868822112000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868822125000000,
+      "end_ns": 868824062000000,
+      "rf_independently_observed": null,
+      "sha256": "5936d2c7f4689b7e44e5666080dd0539ac4d93c1186d57814b71e6b5087f8f6a",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/5936d2c7f4689b7e44e5666080dd0539ac4d93c1186d57814b71e6b5087f8f6a.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/5936d2c7f4689b7e44e5666080dd0539ac4d93c1186d57814b71e6b5087f8f6a.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868824062000000,
+      "hi_ns": 868824612000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 34,
+    "phase": "screen",
+    "group": 6,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868824625000000,
+      "hi_ns": 868825175000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868825187000000,
+      "end_ns": 868827125000000,
+      "rf_independently_observed": null,
+      "sha256": "2d39af8b758a9c602687977b779b152820a2dc7a33c8357c2e89ff06c726f6c2",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/2d39af8b758a9c602687977b779b152820a2dc7a33c8357c2e89ff06c726f6c2.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/2d39af8b758a9c602687977b779b152820a2dc7a33c8357c2e89ff06c726f6c2.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868827125000000,
+      "hi_ns": 868827675000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 49
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 35,
+    "phase": "screen",
+    "group": 0,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868827687000000,
+      "hi_ns": 868828237000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868828250000000,
+      "end_ns": 868830171000000,
+      "rf_independently_observed": null,
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868830171000000,
+      "hi_ns": 868830721000000,
+      "counts": {
+        "blue": 11
+      },
+      "color": "blue"
+    },
+    "cue_window_counts": {
+      "red": 12,
+      "blue": 37
+    },
+    "blue_seen": true
+  },
+  {
+    "index": 36,
+    "phase": "repeat",
+    "group": 1,
+    "reset": {
+      "status": "cli_complete",
+      "start_ns": 868831296000000,
+      "end_ns": 868833203000000,
+      "rf_independently_observed": null,
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "pre": {
+      "lo_ns": 868833203000000,
+      "hi_ns": 868833753000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868833765000000,
+      "end_ns": 868835703000000,
+      "rf_independently_observed": null,
+      "sha256": "c4057ca0a37195b6f1463e3d359f4103b248f154dbf8a2fb10caa0741585e338",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/c4057ca0a37195b6f1463e3d359f4103b248f154dbf8a2fb10caa0741585e338.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/c4057ca0a37195b6f1463e3d359f4103b248f154dbf8a2fb10caa0741585e338.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868835703000000,
+      "hi_ns": 868836253000000,
+      "counts": {
+        "blue": 11
+      },
+      "color": "blue"
+    },
+    "cue_window_counts": {
+      "red": 13,
+      "blue": 37
+    },
+    "blue_seen": true
+  },
+  {
+    "index": 37,
+    "phase": "repeat",
+    "group": 18,
+    "reset": {
+      "status": "cli_complete",
+      "start_ns": 868836828000000,
+      "end_ns": 868838750000000,
+      "rf_independently_observed": null,
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "pre": {
+      "lo_ns": 868838750000000,
+      "hi_ns": 868839300000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868839312000000,
+      "end_ns": 868841250000000,
+      "rf_independently_observed": null,
+      "sha256": "88479454c04d5875edbca46979429083af468723c76e35033dfddd16b402dd94",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/88479454c04d5875edbca46979429083af468723c76e35033dfddd16b402dd94.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/88479454c04d5875edbca46979429083af468723c76e35033dfddd16b402dd94.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868841250000000,
+      "hi_ns": 868841800000000,
+      "counts": {
+        "red": 12
+      },
+      "color": "red"
+    },
+    "cue_window_counts": {
+      "red": 50
+    },
+    "blue_seen": false
+  },
+  {
+    "index": 38,
+    "phase": "repeat",
+    "group": 0,
+    "reset": null,
+    "pre": {
+      "lo_ns": 868841812000000,
+      "hi_ns": 868842362000000,
+      "counts": {
+        "red": 11
+      },
+      "color": "red"
+    },
+    "playback": {
+      "status": "cli_complete",
+      "start_ns": 868842375000000,
+      "end_ns": 868844281000000,
+      "rf_independently_observed": null,
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+      "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0.sub. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+    },
+    "post": {
+      "lo_ns": 868844281000000,
+      "hi_ns": 868844831000000,
+      "counts": {
+        "blue": 11
+      },
+      "color": "blue"
+    },
+    "cue_window_counts": {
+      "red": 12,
+      "blue": 37
+    },
+    "blue_seen": true
+  }
+]

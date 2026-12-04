@@ -1,0 +1,2 @@
+# Preserve recorded waveform bytes, CSV line endings and evidence digests on checkout.
+* -text

@@ -1,0 +1,51 @@
+{
+  "unit": "FF01",
+  "session": "20261204T132346Z-21eeb83a",
+  "observation_seconds": 60,
+  "window": "1 to 61 seconds after playback completion, or matched time in silent trial",
+  "plan_sha256": "e495bd0deaebce15bf41110416b57a49b574f3aded3a4879f3ef07bc86699dda",
+  "trials": [
+    {
+      "id": "ad18a4d0b3b2",
+      "sham": false,
+      "optical_sha256": "6d535ab03340eb0b935f30b4f71f52ec3b68eb2ae44918bcb0a8db126577f331",
+      "red": 1199,
+      "dark": 0,
+      "count": 1199,
+      "steady_red": true,
+      "steady_dark": false,
+      "seconds_steady_red": 60,
+      "seconds_steady_dark": 0,
+      "first_second_red": 282.0,
+      "last_second_red": 277.0
+    },
+    {
+      "id": "368da2531db5",
+      "sham": false,
+      "optical_sha256": "0e288d0e170b8a853d78c28bcba1b12e5902d44bae0cd89fdb8c28884045241a",
+      "red": 1198,
+      "dark": 0,
+      "count": 1198,
+      "steady_red": true,
+      "steady_dark": false,
+      "seconds_steady_red": 60,
+      "seconds_steady_dark": 0,
+      "first_second_red": 278.0,
+      "last_second_red": 276.0
+    },
+    {
+      "id": "76fce4ed2c95",
+      "sham": true,
+      "optical_sha256": "592f937d43dc282ac557742198de42ba6ed00d56408d66e94f20a2b61f3b1ef6",
+      "red": 0,
+      "dark": 1199,
+      "count": 1199,
+      "steady_red": false,
+      "steady_dark": true,
+      "seconds_steady_red": 0,
+      "seconds_steady_dark": 60,
+      "first_second_red": 0.0,
+      "last_second_red": 0.0
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "source_registers": 4,
+  "source_records": 197,
+  "authored_markdown_files": 16,
+  "local_file_links_checked": 116,
+  "readme_snapshot_hashes_checked": 0,
+  "optional_links_requiring_fetch": 5,
+  "errors": [],
+  "limits": "Checks local file targets, not remote URL availability or Markdown fragment anchors. Specialist validators check retained protocol data. No hardware validation."
+}

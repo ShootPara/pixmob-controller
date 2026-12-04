@@ -1,0 +1,9 @@
+{"utc": "2026-12-04T12:29:13.954214+00:00", "host_ns": 863322421000000, "event": "reset_to_dark", "trial": "9e941fa9ec42"}
+{"utc": "2026-12-04T12:29:15.874291+00:00", "host_ns": 863324343000000, "event": "armed", "trial": "9e941fa9ec42"}
+{"utc": "2026-12-04T12:29:18.399355+00:00", "host_ns": 863326859000000, "event": "sham", "trial": "9e941fa9ec42"}
+{"utc": "2026-12-04T12:29:24.665677+00:00", "host_ns": 863333125000000, "event": "committed", "trial": "9e941fa9ec42"}
+{"utc": "2026-12-04T12:29:24.686595+00:00", "host_ns": 863333156000000, "event": "reset_to_dark", "trial": "6c1bd54395e5"}
+{"utc": "2026-12-04T12:29:26.598021+00:00", "host_ns": 863335062000000, "event": "armed", "trial": "6c1bd54395e5"}
+{"utc": "2026-12-04T12:29:29.125244+00:00", "host_ns": 863337593000000, "event": "dispatch", "trial": "6c1bd54395e5"}
+{"utc": "2026-12-04T12:29:29.721216+00:00", "host_ns": 863338187000000, "event": "interrupted", "trial": "6c1bd54395e5"}
+{"utc": "2026-12-04T12:29:29.722216+00:00", "host_ns": 863338187000000, "event": "session_error", "trial": null, "error": "OSError", "detail": "Flipper playback rejected: subghz tx_from_file /ext/subghz/pixmob_bench/57dd865cd4b91ff6644a13348bf208525562dbcb273bc1de4297733c13c9aa4c.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/57dd865cd4b91ff6644a13348bf208525562dbcb273bc1de4297733c13c9aa4c.sub. Frequency=914800000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\nTransmission on this frequency is restricted in your region\r\n\r\n>: "}

@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="1191" height="842" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1191 842" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>02 Leds And Drivers</title>
+	<desc>Partial Tourmaline schematic with unresolved terminals and unverified functional relationships explicitly marked.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1191" height="842"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-842)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1191" height="842" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="0" y="0" width="12" height="842" style="stroke: rgb(7%,41%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,41%,51%); fill-rule: evenodd;"/>
+			<text x="28" y="808" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,1616) scale(1,-1)">PIXMOB / TOURMALINE V0.5.0</text>
+			<text x="28" y="785" style="font-family: Helvetica; font-size: 16px;fill: rgb(7%,41%,51%); stroke:none;" transform="translate(0,1570) scale(1,-1)">LED packages, switching candidates and nearby resistors</text>
+			<text x="28" y="765" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1530) scale(1,-1)">No common-anode/cathode assumption; no transistor-to-color assignment. This sheet records components, not inferred branch wiring.</text>
+			<text x="1096.304" y="809" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(7%,41%,51%); stroke:none;" transform="translate(0,1618) scale(1,-1)">SHEET 2 / 3</text>
+			<text x="1068.13" y="789" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1578) scale(1,-1)">REV A  |  2026-11-28</text>
+			<rect x="28" y="472" width="272" height="276" rx="5" ry="5" style="stroke: rgb(77%,82%,86%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,98%,98%); fill-rule: evenodd;"/>
+			<text x="42" y="725" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,41%,51%); stroke:none;" transform="translate(0,1450) scale(1,-1)">LED1  /  RGB-style package</text>
+			<text x="42" y="707" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1414) scale(1,-1)">Folded end tab; orientation P36</text>
+			<rect x="87" y="566" width="154" height="87" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 110,653 L 110,676 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="104" y="670" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="106.945" y="672.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1345) scale(1,-1)">?</text>
+			<text x="99.55199999999999" y="688" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1376) scale(1,-1)">TOP1</text>
+			<path d="M 164,653 L 164,676 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="158" y="670" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="160.945" y="672.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1345) scale(1,-1)">?</text>
+			<text x="153.552" y="688" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1376) scale(1,-1)">TOP2</text>
+			<path d="M 218,653 L 218,676 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="212" y="670" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="214.945" y="672.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1345) scale(1,-1)">?</text>
+			<text x="207.552" y="688" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1376) scale(1,-1)">TOP3</text>
+			<path d="M 110,566 L 110,543 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="104" y="537" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="106.945" y="539.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1079) scale(1,-1)">?</text>
+			<text x="90.664" y="522" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1044) scale(1,-1)">BOTTOM1</text>
+			<path d="M 164,566 L 164,543 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="158" y="537" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="160.945" y="539.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1079) scale(1,-1)">?</text>
+			<text x="144.664" y="522" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1044) scale(1,-1)">BOTTOM2</text>
+			<path d="M 218,566 L 218,543 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="212" y="537" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="214.945" y="539.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1079) scale(1,-1)">?</text>
+			<text x="198.664" y="522" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1044) scale(1,-1)">BOTTOM3</text>
+			<text x="142.274" y="619" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,1238) scale(1,-1)">LED1</text>
+			<text x="120.1" y="599" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1198) scale(1,-1)">6 physical terminals</text>
+			<text x="42" y="499" style="font-family: Helvetica; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,998) scale(1,-1)">RGB die / polarity / internal pad map ?</text>
+			<text x="42" y="484" style="font-family: Helvetica; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,968) scale(1,-1)">External routing and channel sharing ?</text>
+			<rect x="316" y="472" width="272" height="276" rx="5" ry="5" style="stroke: rgb(77%,82%,86%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,98%,98%); fill-rule: evenodd;"/>
+			<text x="330" y="725" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,41%,51%); stroke:none;" transform="translate(0,1450) scale(1,-1)">LED2  /  RGB-style package</text>
+			<text x="330" y="707" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1414) scale(1,-1)">Flat main-board package; orientation P11</text>
+			<rect x="375" y="566" width="154" height="87" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 398,653 L 398,676 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="392" y="670" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="394.945" y="672.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1345) scale(1,-1)">?</text>
+			<text x="387.552" y="688" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1376) scale(1,-1)">TOP1</text>
+			<path d="M 452,653 L 452,676 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="446" y="670" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="448.945" y="672.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1345) scale(1,-1)">?</text>
+			<text x="441.552" y="688" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1376) scale(1,-1)">TOP2</text>
+			<path d="M 506,653 L 506,676 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="500" y="670" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="502.945" y="672.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1345) scale(1,-1)">?</text>
+			<text x="495.552" y="688" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1376) scale(1,-1)">TOP3</text>
+			<path d="M 398,566 L 398,543 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="392" y="537" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="394.945" y="539.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1079) scale(1,-1)">?</text>
+			<text x="378.664" y="522" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1044) scale(1,-1)">BOTTOM1</text>
+			<path d="M 452,566 L 452,543 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="446" y="537" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="448.945" y="539.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1079) scale(1,-1)">?</text>
+			<text x="432.664" y="522" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1044) scale(1,-1)">BOTTOM2</text>
+			<path d="M 506,566 L 506,543 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="500" y="537" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="502.945" y="539.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1079) scale(1,-1)">?</text>
+			<text x="486.664" y="522" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1044) scale(1,-1)">BOTTOM3</text>
+			<text x="430.274" y="619" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,1238) scale(1,-1)">LED2</text>
+			<text x="408.1" y="599" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1198) scale(1,-1)">6 physical terminals</text>
+			<text x="330" y="499" style="font-family: Helvetica; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,998) scale(1,-1)">RGB die / polarity / internal pad map ?</text>
+			<text x="330" y="484" style="font-family: Helvetica; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,968) scale(1,-1)">External routing and channel sharing ?</text>
+			<rect x="604" y="472" width="272" height="276" rx="5" ry="5" style="stroke: rgb(77%,82%,86%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,98%,98%); fill-rule: evenodd;"/>
+			<text x="618" y="725" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,41%,51%); stroke:none;" transform="translate(0,1450) scale(1,-1)">LED3  /  RGB-style package</text>
+			<text x="618" y="707" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1414) scale(1,-1)">Flat main-board package; orientation P11</text>
+			<rect x="663" y="566" width="154" height="87" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 686,653 L 686,676 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="680" y="670" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="682.945" y="672.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1345) scale(1,-1)">?</text>
+			<text x="675.552" y="688" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1376) scale(1,-1)">TOP1</text>
+			<path d="M 740,653 L 740,676 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="734" y="670" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="736.945" y="672.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1345) scale(1,-1)">?</text>
+			<text x="729.552" y="688" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1376) scale(1,-1)">TOP2</text>
+			<path d="M 794,653 L 794,676 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="788" y="670" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="790.945" y="672.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1345) scale(1,-1)">?</text>
+			<text x="783.552" y="688" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1376) scale(1,-1)">TOP3</text>
+			<path d="M 686,566 L 686,543 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="680" y="537" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="682.945" y="539.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1079) scale(1,-1)">?</text>
+			<text x="666.664" y="522" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1044) scale(1,-1)">BOTTOM1</text>
+			<path d="M 740,566 L 740,543 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="734" y="537" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="736.945" y="539.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1079) scale(1,-1)">?</text>
+			<text x="720.664" y="522" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1044) scale(1,-1)">BOTTOM2</text>
+			<path d="M 794,566 L 794,543 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="788" y="537" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="790.945" y="539.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1079) scale(1,-1)">?</text>
+			<text x="774.664" y="522" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1044) scale(1,-1)">BOTTOM3</text>
+			<text x="718.274" y="619" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,1238) scale(1,-1)">LED3</text>
+			<text x="696.1" y="599" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1198) scale(1,-1)">6 physical terminals</text>
+			<text x="618" y="499" style="font-family: Helvetica; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,998) scale(1,-1)">RGB die / polarity / internal pad map ?</text>
+			<text x="618" y="484" style="font-family: Helvetica; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,968) scale(1,-1)">External routing and channel sharing ?</text>
+			<rect x="892" y="472" width="272" height="276" rx="5" ry="5" style="stroke: rgb(77%,82%,86%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,98%,98%); fill-rule: evenodd;"/>
+			<text x="906" y="725" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,41%,51%); stroke:none;" transform="translate(0,1450) scale(1,-1)">LED4  /  RGB-style package</text>
+			<text x="906" y="707" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1414) scale(1,-1)">Folded end tab; orientation P35</text>
+			<rect x="951" y="566" width="154" height="87" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 974,653 L 974,676 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="968" y="670" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="970.945" y="672.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1345) scale(1,-1)">?</text>
+			<text x="963.552" y="688" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1376) scale(1,-1)">TOP1</text>
+			<path d="M 1028,653 L 1028,676 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="1022" y="670" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="1024.945" y="672.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1345) scale(1,-1)">?</text>
+			<text x="1017.552" y="688" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1376) scale(1,-1)">TOP2</text>
+			<path d="M 1082,653 L 1082,676 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="1076" y="670" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="1078.945" y="672.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1345) scale(1,-1)">?</text>
+			<text x="1071.552" y="688" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1376) scale(1,-1)">TOP3</text>
+			<path d="M 974,566 L 974,543 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="968" y="537" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="970.945" y="539.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1079) scale(1,-1)">?</text>
+			<text x="954.664" y="522" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1044) scale(1,-1)">BOTTOM1</text>
+			<path d="M 1028,566 L 1028,543 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="1022" y="537" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="1024.945" y="539.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1079) scale(1,-1)">?</text>
+			<text x="1008.664" y="522" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1044) scale(1,-1)">BOTTOM2</text>
+			<path d="M 1082,566 L 1082,543 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="1076" y="537" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="1078.945" y="539.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,1079) scale(1,-1)">?</text>
+			<text x="1062.664" y="522" style="font-family: Helvetica; font-size: 8px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1044) scale(1,-1)">BOTTOM3</text>
+			<text x="1006.274" y="619" style="font-family: Helvetica-Bold; font-size: 17px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,1238) scale(1,-1)">LED4</text>
+			<text x="984.1" y="599" style="font-family: Helvetica; font-size: 10px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,1198) scale(1,-1)">6 physical terminals</text>
+			<text x="906" y="499" style="font-family: Helvetica; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,998) scale(1,-1)">RGB die / polarity / internal pad map ?</text>
+			<text x="906" y="484" style="font-family: Helvetica; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,968) scale(1,-1)">External routing and channel sharing ?</text>
+			<rect x="28" y="106" width="548" height="347" rx="5" ry="5" style="stroke: rgb(77%,82%,86%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,98%,98%); fill-rule: evenodd;"/>
+			<text x="42" y="430" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,41%,51%); stroke:none;" transform="translate(0,860) scale(1,-1)">04  Probable channel switches</text>
+			<text x="42" y="412" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,824) scale(1,-1)">Generic terminal blocks retain the observed physical pad arrangement.</text>
+			<text x="123.662" y="388" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,776) scale(1,-1)">Q1</text>
+			<rect x="78" y="278" width="110" height="90" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 78,343 L 62,343 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="56" y="337.0" width="12" height="12.0" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="58.945" y="339.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,679) scale(1,-1)">?</text>
+			<text x="86" y="340.0" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,680) scale(1,-1)">LEFT_TOP</text>
+			<path d="M 78,303 L 62,303 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="56" y="297.0" width="12" height="12.0" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="58.945" y="299.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,599) scale(1,-1)">?</text>
+			<text x="86" y="300.0" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,600) scale(1,-1)">LEFT_BOTTOM</text>
+			<path d="M 188,323 L 204,323 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="198" y="317.0" width="12" height="12.0" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="200.945" y="319.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,639) scale(1,-1)">?</text>
+			<text x="153.5565" y="320.0" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,640) scale(1,-1)">RIGHT</text>
+			<text x="105.489" y="248" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,496) scale(1,-1)">mark: 7002</text>
+			<text x="292.662" y="388" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,776) scale(1,-1)">Q2</text>
+			<rect x="247" y="278" width="110" height="90" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 247,343 L 231,343 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="225" y="337.0" width="12" height="12.0" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="227.945" y="339.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,679) scale(1,-1)">?</text>
+			<text x="255" y="340.0" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,680) scale(1,-1)">LEFT_TOP</text>
+			<path d="M 247,303 L 231,303 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="225" y="297.0" width="12" height="12.0" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="227.945" y="299.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,599) scale(1,-1)">?</text>
+			<text x="255" y="300.0" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,600) scale(1,-1)">LEFT_BOTTOM</text>
+			<path d="M 357,323 L 373,323 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="367" y="317.0" width="12" height="12.0" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="369.945" y="319.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,639) scale(1,-1)">?</text>
+			<text x="322.5565" y="320.0" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,640) scale(1,-1)">RIGHT</text>
+			<text x="274.489" y="248" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,496) scale(1,-1)">mark: 7002</text>
+			<text x="461.662" y="388" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,776) scale(1,-1)">Q3</text>
+			<rect x="416" y="278" width="110" height="90" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<path d="M 416,323 L 400,323 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="394" y="317.0" width="12" height="12.0" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="396.945" y="319.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,639) scale(1,-1)">?</text>
+			<text x="424" y="320.0" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,640) scale(1,-1)">LEFT</text>
+			<path d="M 526,343 L 542,343 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="536" y="337.0" width="12" height="12.0" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="538.945" y="339.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,679) scale(1,-1)">?</text>
+			<text x="469.35450000000003" y="340.0" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,680) scale(1,-1)">RIGHT_TOP</text>
+			<path d="M 526,303 L 542,303 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="536" y="297.0" width="12" height="12.0" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="538.945" y="299.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,599) scale(1,-1)">?</text>
+			<text x="450.4675" y="300.0" style="font-family: Helvetica; font-size: 8.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,600) scale(1,-1)">RIGHT_BOTTOM</text>
+			<text x="443.489" y="248" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,496) scale(1,-1)">mark: 7002</text>
+			<text x="48" y="204" style="font-family: Helvetica; font-size: 11px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,408) scale(1,-1)">7002 markings suggest 2N7002-family MOSFETs.</text>
+			<text x="48" y="185" style="font-family: Helvetica; font-size: 11px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,370) scale(1,-1)">G / S / D pin mapping is not established on this unit.</text>
+			<text x="48" y="166" style="font-family: Helvetica; font-size: 11px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,332) scale(1,-1)">Supply polarity, PWM polarity and driven colors remain unknown.</text>
+			<text x="48" y="147" style="font-family: Helvetica; font-size: 11px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,294) scale(1,-1)">Three packages do not prove that all four LEDs share channels.</text>
+			<text x="48" y="128" style="font-family: Helvetica; font-size: 11px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,256) scale(1,-1)">Evidence: P24/P25/P39. Unresolved references: E06-E08.</text>
+			<rect x="592" y="106" width="572" height="347" rx="5" ry="5" style="stroke: rgb(77%,82%,86%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,98%,98%); fill-rule: evenodd;"/>
+			<text x="606" y="430" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(7%,41%,51%); stroke:none;" transform="translate(0,860) scale(1,-1)">05  Resistors around the LEDs/controller</text>
+			<text x="606" y="412" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,824) scale(1,-1)">Placement grouping only; each endpoint is an independent unknown.</text>
+			<text x="678.693" y="397" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,794) scale(1,-1)">R1</text>
+			<text x="668.6575" y="381" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,762) scale(1,-1)">56 ohm</text>
+			<path d="M 636,362 L 663,362 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 711,362 L 738,362 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="663" y="355" width="48" height="14" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="623" y="356" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="625.945" y="358.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,717) scale(1,-1)">?</text>
+			<rect x="739" y="356" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="741.945" y="358.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,717) scale(1,-1)">?</text>
+			<text x="619.83125" y="342" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,684) scale(1,-1)">LEFT</text>
+			<text x="733.33375" y="342" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,684) scale(1,-1)">RIGHT</text>
+			<text x="666.993" y="326" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,652) scale(1,-1)">mark: 560</text>
+			<text x="864.693" y="397" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,794) scale(1,-1)">R2</text>
+			<text x="854.6575" y="381" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,762) scale(1,-1)">56 ohm</text>
+			<path d="M 822,362 L 849,362 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 897,362 L 924,362 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="849" y="355" width="48" height="14" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="809" y="356" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="811.945" y="358.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,717) scale(1,-1)">?</text>
+			<rect x="925" y="356" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="927.945" y="358.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,717) scale(1,-1)">?</text>
+			<text x="805.83125" y="342" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,684) scale(1,-1)">LEFT</text>
+			<text x="919.33375" y="342" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,684) scale(1,-1)">RIGHT</text>
+			<text x="852.993" y="326" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,652) scale(1,-1)">mark: 560</text>
+			<text x="1050.693" y="397" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,794) scale(1,-1)">R3</text>
+			<text x="1040.6575" y="381" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,762) scale(1,-1)">56 ohm</text>
+			<path d="M 1008,362 L 1035,362 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 1083,362 L 1110,362 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="1035" y="355" width="48" height="14" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="995" y="356" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="997.945" y="358.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,717) scale(1,-1)">?</text>
+			<rect x="1111" y="356" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="1113.945" y="358.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,717) scale(1,-1)">?</text>
+			<text x="993.29" y="342" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,684) scale(1,-1)">TOP</text>
+			<text x="1100.9575" y="342" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,684) scale(1,-1)">BOTTOM</text>
+			<text x="1038.993" y="326" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,652) scale(1,-1)">mark: 560</text>
+			<text x="678.693" y="295" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,590) scale(1,-1)">R4</text>
+			<text x="668.6575" y="279" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,558) scale(1,-1)">56 ohm</text>
+			<path d="M 636,260 L 663,260 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 711,260 L 738,260 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="663" y="253" width="48" height="14" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="623" y="254" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="625.945" y="256.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,513) scale(1,-1)">?</text>
+			<rect x="739" y="254" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="741.945" y="256.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,513) scale(1,-1)">?</text>
+			<text x="621.29" y="240" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,480) scale(1,-1)">TOP</text>
+			<text x="728.9575" y="240" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,480) scale(1,-1)">BOTTOM</text>
+			<text x="666.993" y="224" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,448) scale(1,-1)">mark: 560</text>
+			<text x="864.693" y="295" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,590) scale(1,-1)">R5</text>
+			<text x="850.0705" y="279" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,558) scale(1,-1)">9.10 ohm</text>
+			<path d="M 822,260 L 849,260 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 897,260 L 924,260 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="849" y="253" width="48" height="14" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="809" y="254" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="811.945" y="256.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,513) scale(1,-1)">?</text>
+			<rect x="925" y="254" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="927.945" y="256.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,513) scale(1,-1)">?</text>
+			<text x="805.83125" y="240" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,480) scale(1,-1)">LEFT</text>
+			<text x="919.33375" y="240" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,480) scale(1,-1)">RIGHT</text>
+			<text x="849.744" y="224" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,448) scale(1,-1)">mark: 9R10</text>
+			<text x="1050.693" y="295" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,590) scale(1,-1)">R6</text>
+			<text x="1040.6575" y="279" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,558) scale(1,-1)">12 ohm</text>
+			<path d="M 1008,260 L 1035,260 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 1083,260 L 1110,260 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="1035" y="253" width="48" height="14" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="995" y="254" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="997.945" y="256.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,513) scale(1,-1)">?</text>
+			<rect x="1111" y="254" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="1113.945" y="256.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,513) scale(1,-1)">?</text>
+			<text x="991.83125" y="240" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,480) scale(1,-1)">LEFT</text>
+			<text x="1105.33375" y="240" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,480) scale(1,-1)">RIGHT</text>
+			<text x="1038.993" y="224" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,448) scale(1,-1)">mark: 120</text>
+			<text x="678.693" y="193" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,386) scale(1,-1)">R7</text>
+			<text x="662.8495" y="177" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,354) scale(1,-1)">100 kohm</text>
+			<path d="M 636,158 L 663,158 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 711,158 L 738,158 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="663" y="151" width="48" height="14" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="623" y="152" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="625.945" y="154.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,309) scale(1,-1)">?</text>
+			<rect x="739" y="152" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="741.945" y="154.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,309) scale(1,-1)">?</text>
+			<text x="621.29" y="138" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,276) scale(1,-1)">TOP</text>
+			<text x="728.9575" y="138" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,276) scale(1,-1)">BOTTOM</text>
+			<text x="666.993" y="122" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,244) scale(1,-1)">mark: 104</text>
+			<text x="861.079" y="193" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,386) scale(1,-1)">R11</text>
+			<text x="848.8495" y="177" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,354) scale(1,-1)">100 kohm</text>
+			<path d="M 822,158 L 849,158 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 897,158 L 924,158 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="849" y="151" width="48" height="14" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="809" y="152" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="811.945" y="154.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,309) scale(1,-1)">?</text>
+			<rect x="925" y="152" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="927.945" y="154.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,309) scale(1,-1)">?</text>
+			<text x="807.29" y="138" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,276) scale(1,-1)">TOP</text>
+			<text x="914.9575" y="138" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,276) scale(1,-1)">BOTTOM</text>
+			<text x="852.993" y="122" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,244) scale(1,-1)">mark: 104</text>
+			<text x="1047.079" y="193" style="font-family: Helvetica-Bold; font-size: 13px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,386) scale(1,-1)">R12</text>
+			<text x="1034.8495" y="177" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,354) scale(1,-1)">100 kohm</text>
+			<path d="M 1008,158 L 1035,158 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 1083,158 L 1110,158 Z" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="1035" y="151" width="48" height="14" style="stroke: rgb(9%,16%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="995" y="152" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="997.945" y="154.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,309) scale(1,-1)">?</text>
+			<rect x="1111" y="152" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="1113.945" y="154.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,309) scale(1,-1)">?</text>
+			<text x="993.29" y="138" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,276) scale(1,-1)">TOP</text>
+			<text x="1100.9575" y="138" style="font-family: Helvetica; font-size: 7.5px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,276) scale(1,-1)">BOTTOM</text>
+			<text x="1038.993" y="122" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,244) scale(1,-1)">mark: 104</text>
+			<path d="M 28,88 L 1163,88 Z" style="stroke: rgb(77%,82%,86%); stroke-linecap: butt; stroke-width: 1;"/>
+			<rect x="31" y="61" width="12" height="12" style="stroke: rgb(60%,34%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,96%,90%); fill-rule: evenodd;"/>
+			<text x="33.945" y="63.5" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,127) scale(1,-1)">?</text>
+			<text x="51" y="63" style="font-family: Helvetica; font-size: 10px;fill: rgb(60%,34%,0%); stroke:none;" transform="translate(0,126) scale(1,-1)">Unresolved terminal; not NC and not a shared net name.</text>
+			<path d="M 439,67 L 475,67 Z" style="stroke: rgb(7%,41%,51%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 5, 4;"/>
+			<text x="484" y="63" style="font-family: Helvetica; font-size: 10px;fill: rgb(7%,41%,51%); stroke:none;" transform="translate(0,126) scale(1,-1)">Dashed arrows = functional hypothesis, not electrical wiring.</text>
+			<text x="28" y="41" style="font-family: Helvetica-Bold; font-size: 12px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,82) scale(1,-1)">Partial reverse-engineered reconstruction - unresolved connections marked</text>
+			<text x="28" y="22" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,44) scale(1,-1)">Sources: SCHEMATIC_PREPARATION.md + photos P11-P39 + owner observations. Values decoded from markings, not measured.</text>
+			<text x="1068.986" y="22" style="font-family: Helvetica; font-size: 9px;fill: rgb(32%,39%,45%); stroke:none;" transform="translate(0,44) scale(1,-1)">W-4-RGB-009A-AA-1-1</text>
+		</g>
+	</g>
+</svg>

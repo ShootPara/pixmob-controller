@@ -1,0 +1,12 @@
+{
+  "transport": "simulated CLI with fragmented binary responses",
+  "fixtures_checked": 6,
+  "storage": "hash match after stage, round-trip with read_chunks and reuse",
+  "play_success": "mock only",
+  "failure_cases": [
+    "unregistered",
+    "region restriction",
+    "abort",
+    "early return"
+  ]
+}

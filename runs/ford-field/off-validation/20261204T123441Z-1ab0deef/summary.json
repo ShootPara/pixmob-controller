@@ -1,0 +1,83 @@
+{
+  "unit": "FF01",
+  "trials": [
+    {
+      "index": 1,
+      "action": "sham",
+      "pre": {
+        "red": 40,
+        "dark": 0,
+        "count": 40,
+        "steady_red": true,
+        "steady_dark": false
+      },
+      "post": {
+        "red": 40,
+        "dark": 0,
+        "count": 40,
+        "steady_red": true,
+        "steady_dark": false
+      },
+      "correct": true
+    },
+    {
+      "index": 2,
+      "action": "off",
+      "pre": {
+        "red": 40,
+        "dark": 0,
+        "count": 40,
+        "steady_red": true,
+        "steady_dark": false
+      },
+      "post": {
+        "red": 0,
+        "dark": 40,
+        "count": 40,
+        "steady_red": false,
+        "steady_dark": true
+      },
+      "correct": true
+    },
+    {
+      "index": 3,
+      "action": "sham",
+      "pre": {
+        "red": 40,
+        "dark": 0,
+        "count": 40,
+        "steady_red": true,
+        "steady_dark": false
+      },
+      "post": {
+        "red": 40,
+        "dark": 0,
+        "count": 40,
+        "steady_red": true,
+        "steady_dark": false
+      },
+      "correct": true
+    },
+    {
+      "index": 4,
+      "action": "off",
+      "pre": {
+        "red": 40,
+        "dark": 0,
+        "count": 40,
+        "steady_red": true,
+        "steady_dark": false
+      },
+      "post": {
+        "red": 0,
+        "dark": 40,
+        "count": 40,
+        "steady_red": false,
+        "steady_dark": true
+      },
+      "correct": true
+    }
+  ],
+  "final_dark": true,
+  "passed": true
+}

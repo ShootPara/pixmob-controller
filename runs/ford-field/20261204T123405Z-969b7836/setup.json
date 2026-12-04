@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-04T12:22:59.943785+00:00",
+  "unit_present_count": 1,
+  "powered_count": 1,
+  "lid_closed": true,
+  "specimen_id": "FF01",
+  "geometry_id": "owner-shoebox-01",
+  "observed_by": "owner",
+  "description": "Single powered band placed at the sensor after empty-box controls. Other bands outside the box; teardown-label match unverified."
+}

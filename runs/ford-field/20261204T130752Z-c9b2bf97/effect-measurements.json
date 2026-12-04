@@ -1,0 +1,536 @@
+{
+  "unit": "FF02",
+  "session": "20261204T130752Z-c9b2bf97",
+  "trials": [
+    {
+      "id": "283cd0f7e0cf",
+      "cue": "red-hold-long",
+      "sham": true,
+      "valid": true,
+      "dark": {
+        "red": 1,
+        "green": 1,
+        "blue": 1,
+        "clear": 3
+      },
+      "peak_clear": 3,
+      "max_counts": {
+        "red": 1,
+        "green": 1,
+        "blue": 1,
+        "clear": 3
+      },
+      "full_scale": 4095,
+      "board_interval_median_ms": 50,
+      "board_interval_max_ms": 51,
+      "observed_s": 6.031,
+      "red_bouts": [],
+      "plateau_above_dark": null,
+      "plateau_window": "0.5 to 1.5 seconds after CLI completion",
+      "timing_reference": "Host dispatch for latency; board ticks for light duration. Envelope includes attack, repeated frames, hold and decay."
+    },
+    {
+      "id": "20e85cc396c1",
+      "cue": "dim-red",
+      "sham": false,
+      "valid": true,
+      "dark": {
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0,
+        "clear": 3.0
+      },
+      "peak_clear": 84,
+      "max_counts": {
+        "red": 77,
+        "green": 7,
+        "blue": 11,
+        "clear": 84
+      },
+      "full_scale": 4095,
+      "board_interval_median_ms": 50.0,
+      "board_interval_max_ms": 51,
+      "observed_s": 6.906,
+      "red_bouts": [
+        {
+          "onset_s": 0.656,
+          "onset_dispatch_bracket_s": [
+            0.609,
+            0.656
+          ],
+          "last_lit_s": 6.906,
+          "observed_duration_s": 6.253,
+          "offset_s": null,
+          "right_censored": true,
+          "settled_dark_after": false,
+          "optical_envelope_bracket_s": null,
+          "median_red_above_dark": 75.5,
+          "median_clear_above_dark": 80.0
+        }
+      ],
+      "plateau_above_dark": {
+        "red": 75.0,
+        "green": 6.0,
+        "blue": 10.0,
+        "clear": 80.0
+      },
+      "plateau_window": "0.5 to 1.5 seconds after CLI completion",
+      "timing_reference": "Host dispatch for latency; board ticks for light duration. Envelope includes attack, repeated frames, hold and decay."
+    },
+    {
+      "id": "7905aaa81870",
+      "cue": "red-hold-short",
+      "sham": false,
+      "valid": true,
+      "dark": {
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0,
+        "clear": 3.0
+      },
+      "peak_clear": 372,
+      "max_counts": {
+        "red": 346,
+        "green": 25,
+        "blue": 48,
+        "clear": 372
+      },
+      "full_scale": 4095,
+      "board_interval_median_ms": 50,
+      "board_interval_max_ms": 51,
+      "observed_s": 6.578,
+      "red_bouts": [
+        {
+          "onset_s": 0.672,
+          "onset_dispatch_bracket_s": [
+            0.625,
+            0.672
+          ],
+          "last_lit_s": 1.172,
+          "observed_duration_s": 0.5,
+          "offset_s": null,
+          "right_censored": false,
+          "settled_dark_after": false,
+          "optical_envelope_bracket_s": null,
+          "median_red_above_dark": 338.0,
+          "median_clear_above_dark": 360.0
+        },
+        {
+          "onset_s": 1.266,
+          "onset_dispatch_bracket_s": [
+            1.219,
+            1.266
+          ],
+          "last_lit_s": 1.766,
+          "observed_duration_s": 0.5,
+          "offset_s": 1.813,
+          "right_censored": false,
+          "settled_dark_after": true,
+          "optical_envelope_bracket_s": [
+            0.5,
+            0.6
+          ],
+          "median_red_above_dark": 335.0,
+          "median_clear_above_dark": 358.0
+        }
+      ],
+      "plateau_above_dark": null,
+      "plateau_window": "0.5 to 1.5 seconds after CLI completion",
+      "timing_reference": "Host dispatch for latency; board ticks for light duration. Envelope includes attack, repeated frames, hold and decay."
+    },
+    {
+      "id": "769ffb6099fa",
+      "cue": "red-quick",
+      "sham": true,
+      "valid": true,
+      "dark": {
+        "red": 1,
+        "green": 1,
+        "blue": 1,
+        "clear": 3
+      },
+      "peak_clear": 3,
+      "max_counts": {
+        "red": 1,
+        "green": 1,
+        "blue": 1,
+        "clear": 3
+      },
+      "full_scale": 4095,
+      "board_interval_median_ms": 50,
+      "board_interval_max_ms": 51,
+      "observed_s": 6.234,
+      "red_bouts": [],
+      "plateau_above_dark": null,
+      "plateau_window": "0.5 to 1.5 seconds after CLI completion",
+      "timing_reference": "Host dispatch for latency; board ticks for light duration. Envelope includes attack, repeated frames, hold and decay."
+    },
+    {
+      "id": "02e9f8ed4e18",
+      "cue": "dim-red",
+      "sham": false,
+      "valid": true,
+      "dark": {
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0,
+        "clear": 3.0
+      },
+      "peak_clear": 84,
+      "max_counts": {
+        "red": 77,
+        "green": 7,
+        "blue": 11,
+        "clear": 84
+      },
+      "full_scale": 4095,
+      "board_interval_median_ms": 50,
+      "board_interval_max_ms": 51,
+      "observed_s": 6.86,
+      "red_bouts": [
+        {
+          "onset_s": 0.656,
+          "onset_dispatch_bracket_s": [
+            0.61,
+            0.656
+          ],
+          "last_lit_s": 6.86,
+          "observed_duration_s": 6.202,
+          "offset_s": null,
+          "right_censored": true,
+          "settled_dark_after": false,
+          "optical_envelope_bracket_s": null,
+          "median_red_above_dark": 75.0,
+          "median_clear_above_dark": 80.0
+        }
+      ],
+      "plateau_above_dark": {
+        "red": 75.5,
+        "green": 6.0,
+        "blue": 10.0,
+        "clear": 80.5
+      },
+      "plateau_window": "0.5 to 1.5 seconds after CLI completion",
+      "timing_reference": "Host dispatch for latency; board ticks for light duration. Envelope includes attack, repeated frames, hold and decay."
+    },
+    {
+      "id": "e2d3970a092a",
+      "cue": "red-hold-long",
+      "sham": false,
+      "valid": true,
+      "dark": {
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0,
+        "clear": 3.0
+      },
+      "peak_clear": 372,
+      "max_counts": {
+        "red": 346,
+        "green": 25,
+        "blue": 48,
+        "clear": 372
+      },
+      "full_scale": 4095,
+      "board_interval_median_ms": 50,
+      "board_interval_max_ms": 51,
+      "observed_s": 6.563,
+      "red_bouts": [
+        {
+          "onset_s": 0.61,
+          "onset_dispatch_bracket_s": [
+            0.563,
+            0.61
+          ],
+          "last_lit_s": 1.672,
+          "observed_duration_s": 1.051,
+          "offset_s": 1.719,
+          "right_censored": false,
+          "settled_dark_after": true,
+          "optical_envelope_bracket_s": [
+            1.051,
+            1.151
+          ],
+          "median_red_above_dark": 337.0,
+          "median_clear_above_dark": 360.5
+        }
+      ],
+      "plateau_above_dark": null,
+      "plateau_window": "0.5 to 1.5 seconds after CLI completion",
+      "timing_reference": "Host dispatch for latency; board ticks for light duration. Envelope includes attack, repeated frames, hold and decay."
+    },
+    {
+      "id": "68494ef351e6",
+      "cue": "red-quick",
+      "sham": false,
+      "valid": true,
+      "dark": {
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0,
+        "clear": 3.0
+      },
+      "peak_clear": 732,
+      "max_counts": {
+        "red": 682,
+        "green": 49,
+        "blue": 95,
+        "clear": 732
+      },
+      "full_scale": 4095,
+      "board_interval_median_ms": 50,
+      "board_interval_max_ms": 51,
+      "observed_s": 6.859,
+      "red_bouts": [
+        {
+          "onset_s": 0.609,
+          "onset_dispatch_bracket_s": [
+            0.562,
+            0.609
+          ],
+          "last_lit_s": 6.859,
+          "observed_duration_s": 6.252,
+          "offset_s": null,
+          "right_censored": true,
+          "settled_dark_after": false,
+          "optical_envelope_bracket_s": null,
+          "median_red_above_dark": 670.5,
+          "median_clear_above_dark": 717.0
+        }
+      ],
+      "plateau_above_dark": {
+        "red": 672.0,
+        "green": 47.0,
+        "blue": 93.0,
+        "clear": 718.0
+      },
+      "plateau_window": "0.5 to 1.5 seconds after CLI completion",
+      "timing_reference": "Host dispatch for latency; board ticks for light duration. Envelope includes attack, repeated frames, hold and decay."
+    },
+    {
+      "id": "0320d6e0672e",
+      "cue": "red-hold-short",
+      "sham": true,
+      "valid": true,
+      "dark": {
+        "red": 1,
+        "green": 1,
+        "blue": 1,
+        "clear": 3
+      },
+      "peak_clear": 3,
+      "max_counts": {
+        "red": 1,
+        "green": 1,
+        "blue": 1,
+        "clear": 3
+      },
+      "full_scale": 4095,
+      "board_interval_median_ms": 50.0,
+      "board_interval_max_ms": 51,
+      "observed_s": 6.0,
+      "red_bouts": [],
+      "plateau_above_dark": null,
+      "plateau_window": "0.5 to 1.5 seconds after CLI completion",
+      "timing_reference": "Host dispatch for latency; board ticks for light duration. Envelope includes attack, repeated frames, hold and decay."
+    },
+    {
+      "id": "969b0aeb9dff",
+      "cue": "red-hold-long",
+      "sham": false,
+      "valid": true,
+      "dark": {
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0,
+        "clear": 3.0
+      },
+      "peak_clear": 371,
+      "max_counts": {
+        "red": 345,
+        "green": 25,
+        "blue": 48,
+        "clear": 371
+      },
+      "full_scale": 4095,
+      "board_interval_median_ms": 50.0,
+      "board_interval_max_ms": 51,
+      "observed_s": 6.625,
+      "red_bouts": [
+        {
+          "onset_s": 0.672,
+          "onset_dispatch_bracket_s": [
+            0.625,
+            0.672
+          ],
+          "last_lit_s": 1.672,
+          "observed_duration_s": 1.0,
+          "offset_s": 1.719,
+          "right_censored": false,
+          "settled_dark_after": true,
+          "optical_envelope_bracket_s": [
+            1.0,
+            1.1
+          ],
+          "median_red_above_dark": 338.0,
+          "median_clear_above_dark": 361.0
+        }
+      ],
+      "plateau_above_dark": null,
+      "plateau_window": "0.5 to 1.5 seconds after CLI completion",
+      "timing_reference": "Host dispatch for latency; board ticks for light duration. Envelope includes attack, repeated frames, hold and decay."
+    },
+    {
+      "id": "93e4399c13b2",
+      "cue": "red-quick",
+      "sham": false,
+      "valid": true,
+      "dark": {
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0,
+        "clear": 3.0
+      },
+      "peak_clear": 732,
+      "max_counts": {
+        "red": 683,
+        "green": 49,
+        "blue": 95,
+        "clear": 732
+      },
+      "full_scale": 4095,
+      "board_interval_median_ms": 50.0,
+      "board_interval_max_ms": 51,
+      "observed_s": 6.922,
+      "red_bouts": [
+        {
+          "onset_s": 0.625,
+          "onset_dispatch_bracket_s": [
+            0.578,
+            0.625
+          ],
+          "last_lit_s": 6.922,
+          "observed_duration_s": 6.303,
+          "offset_s": null,
+          "right_censored": true,
+          "settled_dark_after": false,
+          "optical_envelope_bracket_s": null,
+          "median_red_above_dark": 668.0,
+          "median_clear_above_dark": 714.0
+        }
+      ],
+      "plateau_above_dark": {
+        "red": 669.5,
+        "green": 47.0,
+        "blue": 93.0,
+        "clear": 716.0
+      },
+      "plateau_window": "0.5 to 1.5 seconds after CLI completion",
+      "timing_reference": "Host dispatch for latency; board ticks for light duration. Envelope includes attack, repeated frames, hold and decay."
+    },
+    {
+      "id": "9a3988e1b985",
+      "cue": "dim-red",
+      "sham": true,
+      "valid": true,
+      "dark": {
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0,
+        "clear": 3.0
+      },
+      "peak_clear": 3,
+      "max_counts": {
+        "red": 1,
+        "green": 1,
+        "blue": 1,
+        "clear": 3
+      },
+      "full_scale": 4095,
+      "board_interval_median_ms": 50.0,
+      "board_interval_max_ms": 51,
+      "observed_s": 6.234,
+      "red_bouts": [],
+      "plateau_above_dark": null,
+      "plateau_window": "0.5 to 1.5 seconds after CLI completion",
+      "timing_reference": "Host dispatch for latency; board ticks for light duration. Envelope includes attack, repeated frames, hold and decay."
+    },
+    {
+      "id": "8086f0291850",
+      "cue": "red-hold-short",
+      "sham": false,
+      "valid": true,
+      "dark": {
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0,
+        "clear": 3.0
+      },
+      "peak_clear": 370,
+      "max_counts": {
+        "red": 344,
+        "green": 25,
+        "blue": 48,
+        "clear": 370
+      },
+      "full_scale": 4095,
+      "board_interval_median_ms": 50.0,
+      "board_interval_max_ms": 51,
+      "observed_s": 6.547,
+      "red_bouts": [
+        {
+          "onset_s": 0.641,
+          "onset_dispatch_bracket_s": [
+            0.578,
+            0.641
+          ],
+          "last_lit_s": 1.781,
+          "observed_duration_s": 1.151,
+          "offset_s": 1.828,
+          "right_censored": false,
+          "settled_dark_after": true,
+          "optical_envelope_bracket_s": [
+            1.151,
+            1.251
+          ],
+          "median_red_above_dark": 339.0,
+          "median_clear_above_dark": 363.0
+        }
+      ],
+      "plateau_above_dark": null,
+      "plateau_window": "0.5 to 1.5 seconds after CLI completion",
+      "timing_reference": "Host dispatch for latency; board ticks for light duration. Envelope includes attack, repeated frames, hold and decay."
+    }
+  ],
+  "plateau_red_counts": {
+    "dim-red": [
+      75.0,
+      75.5
+    ],
+    "red-quick": [
+      672.0,
+      669.5
+    ]
+  },
+  "dim_to_full_red_median_ratio": 0.11218784942228849,
+  "optical_envelope_brackets_s": {
+    "red-hold-long": [
+      [
+        1.051,
+        1.151
+      ],
+      [
+        1.0,
+        1.1
+      ]
+    ],
+    "red-hold-short": [
+      [
+        1.151,
+        1.251
+      ]
+    ]
+  },
+  "sham_with_sustained_red": 0,
+  "limitations": "Brightness is sensor counts in the fixed geometry. Brackets time observed envelopes; the firmware hold timer and actual RF end were not independently measured."
+}

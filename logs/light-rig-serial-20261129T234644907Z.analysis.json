@@ -1,0 +1,54 @@
+{
+  "log_path": "logs/light-rig-serial-20261129T234644907Z.log",
+  "startup_success": true,
+  "integration": [
+    "# actual_integration_ms=11.12"
+  ],
+  "sensor_error": false,
+  "csv_header_line": 17,
+  "valid_rows_after_header": 468,
+  "invalid_complete_rows_after_header": [],
+  "incomplete_final_line": true,
+  "state_medians": [
+    {
+      "state": "DARK",
+      "count": 117,
+      "red": 1.0,
+      "green": 1.0,
+      "blue": 0.0,
+      "clear": 3.0
+    },
+    {
+      "state": "RED",
+      "count": 117,
+      "red": 1.0,
+      "green": 1.0,
+      "blue": 0.0,
+      "clear": 3.0
+    },
+    {
+      "state": "GREEN",
+      "count": 78,
+      "red": 1.0,
+      "green": 1.0,
+      "blue": 1.0,
+      "clear": 3.0
+    },
+    {
+      "state": "BLUE",
+      "count": 78,
+      "red": 1.0,
+      "green": 1.0,
+      "blue": 1.0,
+      "clear": 3.0
+    },
+    {
+      "state": "WHITE",
+      "count": 78,
+      "red": 2.0,
+      "green": 1.0,
+      "blue": 1.0,
+      "clear": 4.0
+    }
+  ]
+}

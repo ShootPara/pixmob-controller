@@ -1,0 +1,1100 @@
+[
+  {
+    "url": "http://img.youtube.com/vi/9Km77gBqyCY/0.jpg",
+    "linked_by": [
+      "yeokm1/reverse-engineering-ndp2016-wristband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "http://jg.sn.sg/ndp-pixmob-1/",
+    "linked_by": [
+      "yeokm1/ndp2019-wristband-teardown"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "http://pixmob.com/",
+    "linked_by": [
+      "yeokm1/ndp2019-wristband-teardown",
+      "yeokm1/reverse-engineering-ndp2016-wristband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "http://www.abov.co.kr/data/manual/UM_MC81F4204_V1.41_EN.pdf",
+    "linked_by": [
+      "yeokm1/reverse-engineering-ndp2016-wristband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "http://www.abov.co.kr/en/index.php?Depth1=3&Depth2=1&Depth3=1&Depth4=2",
+    "linked_by": [
+      "yeokm1/ndp2019-wristband-teardown"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "http://www.abov.co.kr/en/index.php?Depth1=3&Depth2=1&Depth3=1&Depth4=2&Item=MC81F4104",
+    "linked_by": [
+      "yeokm1/ndp2019-wristband-teardown"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "http://www.atmel.com/Images/Atmel-8815-SEEPROM-AT24CS01-02-Datasheet.pdf",
+    "linked_by": [
+      "yeokm1/reverse-engineering-ndp2016-wristband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "http://www.slideshare.net/yeokm1/partial-reverse-engineering-the-ndp-2016-led-wristband",
+    "linked_by": [
+      "yeokm1/reverse-engineering-ndp2016-wristband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "http://www.youtube.com/watch?v=9Km77gBqyCY",
+    "linked_by": [
+      "yeokm1/reverse-engineering-ndp2016-wristband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://arduinomodules.info/ky-005-infrared-transmitter-sensor-module/",
+    "linked_by": [
+      "s-v-x/pixmob_wristband_music"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://arduinomodules.info/ky-037-high-sensitivity-sound-detection-module/",
+    "linked_by": [
+      "s-v-x/pixmob_wristband_music"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getDisplayMedia",
+    "linked_by": [
+      "ximloke/pixmob-studio"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia",
+    "linked_by": [
+      "ximloke/pixmob-studio"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Serial_API",
+    "linked_by": [
+      "ximloke/pixmob-studio"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://discord.com/invite/UYqTjC7xp3",
+    "linked_by": [
+      "wouterdedroog/pixxy"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://discord.gg/UYqTjC7xp3",
+    "linked_by": [
+      "cja1/PixMob-Arduino-IR-Transmitter",
+      "cra0/Pixmob-IR-Reversing",
+      "danielweidman/pixmob-ir-reverse-engineering",
+      "jamesw343/PixMob_IR"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://discord.gg/UYqTjC7xp3***",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://docs.espressif.com/projects/arduino-esp32/en/latest/api/index.html",
+    "linked_by": [
+      "ximloke/pixmob-studio"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://es.aliexpress.com/item/1005005972312714.html?gatewayAdapt=glo2esp",
+    "linked_by": [
+      "xv0rtex/bb-pixmob-home"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://es.aliexpress.com/item/1005006787974005.html?gatewayAdapt=glo2esp",
+    "linked_by": [
+      "xv0rtex/bb-pixmob-home"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://esphome.io",
+    "linked_by": [
+      "xv0rtex/bb-pixmob-home"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://fccid.io/2ADS4WASH",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com//wouterdedroog/pixxy/tree/pico",
+    "linked_by": [
+      "wouterdedroog/pixxy"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/ESP32Async/AsyncTCP",
+    "linked_by": [
+      "SkyThes/PixMob-bracelet-ESP32-C6-Controller"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/ESP32Async/ESPAsyncWebServer",
+    "linked_by": [
+      "SkyThes/PixMob-bracelet-ESP32-C6-Controller"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/HFO4/pixmob-web-controller",
+    "linked_by": [
+      "pzl233/pixmob"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/HFO4/pixmob-web-controller/assets/16058869/913b98c9-5fd3-457f-89d3-e22b4f2168b8",
+    "linked_by": [
+      "HFO4/pixmob-web-controller"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/IvanR3D",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/IvanR3D/pixmob-ir-reverse-engineering",
+    "linked_by": [
+      "PlastiBots/PixmobLEDWristBandControl"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/JSMSolns",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/LiminalEcho",
+    "linked_by": [
+      "LiminalEcho/pixmob-camarita-bad-bunny"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/MajedAbouhatab",
+    "linked_by": [
+      "SkyThes/PixMob-bracelet-ESP32-C6-Controller"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+    "linked_by": [
+      "SkyThes/PixMob-bracelet-ESP32-C6-Controller"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero/tree/main",
+    "linked_by": [
+      "gijsn/esp32_pixmob_tx"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/MustBeArt/PIXMOB-reversing",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/NTLS09",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/Serge-45",
+    "linked_by": [
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/StefanKrupop/XyloShield",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/alexmoen955",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/cjbarnes18/ttymidi/tree/master/src",
+    "linked_by": [
+      "xfapeh/PixMob-MIDI"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/cra0",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering",
+      "jamesw343/PixMob_IR"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/cra0/Pixmob-IR-Reversing",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/crankyoldgit/IRremoteESP8266/wiki#ir-sending",
+    "linked_by": [
+      "PlastiBots/PixmobLEDWristBandControl"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman",
+    "linked_by": [
+      "cja1/PixMob-Arduino-IR-Transmitter",
+      "jamesw343/PixMob_IR",
+      "sean1983/Pi_Py_Ir",
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman/flipper-pixmob-ir-codes",
+    "linked_by": [
+      "RikyUnreal/pixmob-homeassistant-broadlink",
+      "danielweidman/pixmob-ir-reverse-engineering",
+      "denizkoekden/pixmob2mqtt",
+      "drneox/pixmob-music-rhythm",
+      "jackdevonshire/PixMob-Coldplay",
+      "jdeeduk/ESP32-Pixmob-IR-Audiosync",
+      "s-v-x/pixmob_wristband_music",
+      "weeknds/pixmob-wave2-flipper-zero",
+      "xfapeh/PixMob-MIDI"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman/flipper-pixmob-ir-codes/issues/1",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering",
+      "jackdevonshire/PixMob-Coldplay"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering",
+    "linked_by": [
+      "Atomik31/Pixmob-live",
+      "HFO4/pixmob-web-controller",
+      "KalleLan/PixmobOhjaus",
+      "LiminalEcho/pixmob-camarita-bad-bunny",
+      "My5t3r10us/rf-light-pixmob-waveband",
+      "PlastiBots/PixmobLEDWristBandControl",
+      "RikyUnreal/pixmob-homeassistant-broadlink",
+      "bharvey88/esphome-pixmob",
+      "cra0/Pixmob-IR-Reversing",
+      "danielweidman/flipper-pixmob-ir-codes",
+      "denizkoekden/pixmob2mqtt",
+      "jamesw343/PixMob_IR",
+      "sueppchen/PixMob_waveband",
+      "weeknds/pixmob-wave2-flipper-zero",
+      "xfapeh/PixMob-MIDI",
+      "xv0rtex/bb-pixmob-home"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering#instructions",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/",
+    "linked_by": [
+      "cja1/PixMob-Arduino-IR-Transmitter",
+      "jackdevonshire/PixMob-Coldplay",
+      "jamesw343/PixMob_IR",
+      "wouterdedroog/pixxy"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/main/www/js/effects_definitions.js",
+    "linked_by": [
+      "PlastiBots/PixmobLEDWristBandControl"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/10",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/16",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/2",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/5",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/8",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/47",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/drneox/pixmob-music-rhythm",
+    "linked_by": [
+      "s-v-x/pixmob_wristband_music"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/flipperdevices/flipperzero-firmware/blob/dev/documentation/file_formats/SubGhzFileFormats.md",
+    "linked_by": [
+      "weeknds/pixmob-wave2-flipper-zero"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/hckrdan",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/ibrunops",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/jamesw343",
+    "linked_by": [
+      "cja1/PixMob-Arduino-IR-Transmitter",
+      "cra0/Pixmob-IR-Reversing",
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/jamesw343/Ghidra_NY8A054E",
+    "linked_by": [
+      "jamesw343/PixMob_IR"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/jamesw343/PixMob_IR",
+    "linked_by": [
+      "RikyUnreal/pixmob-homeassistant-broadlink",
+      "cja1/PixMob-Arduino-IR-Transmitter",
+      "danielweidman/pixmob-ir-reverse-engineering",
+      "xv0rtex/bb-pixmob-home"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/jamesw343/PixMob_IR/",
+    "linked_by": [
+      "wouterdedroog/pixxy"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/jgromes/RadioLib",
+    "linked_by": [
+      "gijsn/esp32_pixmob_tx"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/lasry1",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/micropython/micropython-lib",
+    "linked_by": [
+      "arboledaLeon/esp32-oled-control-remoto-vumetro-pixmob"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/nb-programmer",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/peterhinch/micropython_ir",
+    "linked_by": [
+      "arboledaLeon/esp32-oled-control-remoto-vumetro-pixmob"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/samyk",
+    "linked_by": [
+      "cra0/Pixmob-IR-Reversing"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sean1983",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering",
+      "jamesw343/PixMob_IR"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/seu-nome-de-usuario/pixmob-pulseira.git",
+    "linked_by": [
+      "lucasbustamante/Pixmob"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/skelliam",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sueppchen/PixMob_waveband",
+    "linked_by": [
+      "Atomik31/Pixmob-live",
+      "KalleLan/PixmobOhjaus",
+      "bharvey88/esphome-pixmob",
+      "gijsn/esp32_pixmob_tx",
+      "weeknds/pixmob-wave2-flipper-zero"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sueppchen/PixMob_waveband/assets/58486836/6f24268f-cfc5-4daa-93ae-c9d2c14f122d",
+    "linked_by": [
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sueppchen/PixMob_waveband/releases/tag/pre",
+    "linked_by": [
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sueppchen/PixMob_waveband/tree/main",
+    "linked_by": [
+      "cra0/Pixmob-IR-Reversing"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/6b8b-line-code",
+    "linked_by": [
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/EEprom",
+    "linked_by": [
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/LED",
+    "linked_by": [
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/MCU",
+    "linked_by": [
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/RF",
+    "linked_by": [
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/checksum",
+    "linked_by": [
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/connection",
+    "linked_by": [
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/transmission",
+    "linked_by": [
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/user-attachments/assets/05917c06-f088-4328-94c7-646eb10def9d",
+    "linked_by": [
+      "waterwolf1337/pixmob_controller"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/user-attachments/assets/09833d44-2c98-42af-97e0-446be543f324",
+    "linked_by": [
+      "xfapeh/PixMob-MIDI"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/user-attachments/assets/09f75542-4324-4a5a-9e1c-3ee802097d8f",
+    "linked_by": [
+      "waterwolf1337/pixmob_controller"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/user-attachments/assets/5d5c26ff-a1c7-4388-b61e-5e618a7c330e",
+    "linked_by": [
+      "s-v-x/pixmob_wristband_music"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/user-attachments/assets/6965f6d1-291c-4fae-aff2-c56a81fe60cd",
+    "linked_by": [
+      "xfapeh/PixMob-MIDI"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/user-attachments/assets/70f406dd-7b46-48b4-909a-858e61c1b152",
+    "linked_by": [
+      "waterwolf1337/pixmob_controller"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/user-attachments/assets/b028e0e0-2baf-41ba-899d-388ce65e7c49",
+    "linked_by": [
+      "xfapeh/PixMob-MIDI"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/vasqued2/ha-teamtracker",
+    "linked_by": [
+      "bharvey88/esphome-pixmob"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero",
+    "linked_by": [
+      "KalleLan/PixmobOhjaus"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/actions/workflows/validate.yml",
+    "linked_by": [
+      "weeknds/pixmob-wave2-flipper-zero"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/actions/workflows/validate.yml/badge.svg",
+    "linked_by": [
+      "weeknds/pixmob-wave2-flipper-zero"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/releases/latest",
+    "linked_by": [
+      "weeknds/pixmob-wave2-flipper-zero"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/releases/latest/download/PixMob_Wave2_G0.zip",
+    "linked_by": [
+      "weeknds/pixmob-wave2-flipper-zero"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/wled/WLED-Docs",
+    "linked_by": [
+      "SquallLHeart/PixMob_Receiver"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/wouterdedroog",
+    "linked_by": [
+      "sean1983/Pi_Py_Ir"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/wouterdedroog/pixxy/tree/main",
+    "linked_by": [
+      "wouterdedroog/pixxy"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/wouterdedroog/pixxy/tree/src",
+    "linked_by": [
+      "wouterdedroog/pixxy"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/yeokm1/ndp2019-wristband-teardown",
+    "linked_by": [
+      "cra0/Pixmob-IR-Reversing"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/yeokm1/reverse-engineering-ndp2016-wristband",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering",
+      "yeokm1/ndp2019-wristband-teardown"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/you/wled-usermod-my_sensor.git#v1.0.0",
+    "linked_by": [
+      "SquallLHeart/PixMob_Receiver"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://github.com/zacharesmer",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering",
+      "sean1983/Pi_Py_Ir"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://hardware.buspirate.com/",
+    "linked_by": [
+      "cra0/Pixmob-IR-Reversing"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10863607",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://imagemagick.org/",
+    "linked_by": [
+      "arboledaLeon/esp32-oled-control-remoto-vumetro-pixmob"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://img.shields.io/badge/License-MIT-yellow.svg",
+    "linked_by": [
+      "Guus245/pixmob-rf-controller"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://img.shields.io/badge/RF-868.415%20MHz-39ff88",
+    "linked_by": [
+      "weeknds/pixmob-wave2-flipper-zero"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://img.shields.io/badge/license-MIT-16a866",
+    "linked_by": [
+      "weeknds/pixmob-wave2-flipper-zero"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://img.shields.io/badge/python-3.10+-blue.svg",
+    "linked_by": [
+      "Guus245/pixmob-rf-controller"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://img.shields.io/github/v/release/weeknds/pixmob-wave2-flipper-zero?display_name=tag&label=release&color=16a866",
+    "linked_by": [
+      "weeknds/pixmob-wave2-flipper-zero"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://ivanr3d.com/tools/led-wristband/",
+    "linked_by": [
+      "PlastiBots/PixmobLEDWristBandControl",
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://ivanr3d.com/tools/led-wristband/js/effects_definitions.js",
+    "linked_by": [
+      "PlastiBots/PixmobLEDWristBandControl"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://jg.sn.sg/ndp-pixmob-1/",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://kno.wled.ge/advanced/community-usermods/",
+    "linked_by": [
+      "SquallLHeart/PixMob_Receiver"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://kno.wled.ge/advanced/custom-features/",
+    "linked_by": [
+      "SquallLHeart/PixMob_Receiver"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://marketplace.visualstudio.com/items?itemName=pycom.Pymakr",
+    "linked_by": [
+      "arboledaLeon/esp32-oled-control-remoto-vumetro-pixmob"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://my.home-assistant.io/badges/blueprint_import.svg",
+    "linked_by": [
+      "bharvey88/esphome-pixmob"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fbharvey88%2Fesphome-pixmob%2Fblob%2Fmain%2Fblueprints%2Fteamtracker_light_show.yaml",
+    "linked_by": [
+      "bharvey88/esphome-pixmob"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://pizmob-control.pages.dev/",
+    "linked_by": [
+      "ximloke/pixmob-studio"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://s.click.aliexpress.com/e/_oBs5e7k",
+    "linked_by": [
+      "PlastiBots/PixmobLEDWristBandControl"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://s.click.aliexpress.com/e/_oCMauCW",
+    "linked_by": [
+      "PlastiBots/PixmobLEDWristBandControl"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://s.click.aliexpress.com/e/_oCuU3T0",
+    "linked_by": [
+      "PlastiBots/PixmobLEDWristBandControl"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://s.click.aliexpress.com/e/_oDDDovo",
+    "linked_by": [
+      "PlastiBots/PixmobLEDWristBandControl"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://twitter.com/jg_lim",
+    "linked_by": [
+      "yeokm1/ndp2019-wristband-teardown"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://up.momentum-fw.dev/firmware/directory.json",
+    "linked_by": [
+      "Atomik31/Pixmob-live"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://user-images.githubusercontent.com/1235287/204122329-c0079990-3263-4185-87a6-407cd7c081b8.mp4",
+    "linked_by": [
+      "drneox/pixmob-music-rhythm"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://user-images.githubusercontent.com/44669548/182740123-8e16b0af-327b-44b2-a6bb-12d9a502a1fd.mp4",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://user-images.githubusercontent.com/44669548/182740762-0dfe8110-97fe-4c29-bb5d-7f023f072f9b.mp4",
+    "linked_by": [
+      "danielweidman/flipper-pixmob-ir-codes"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://weeknds.github.io/pixmob-wave2-flipper-zero/",
+    "linked_by": [
+      "weeknds/pixmob-wave2-flipper-zero"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://weeknds.github.io/pixmob-wave2-flipper-zero/ir-or-rf.html",
+    "linked_by": [
+      "weeknds/pixmob-wave2-flipper-zero"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://wiki.apolloautomation.com/products/ESPHome-Starter-Kit/modules/apollo-breakout-module/",
+    "linked_by": [
+      "bharvey88/esphome-pixmob"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://wissenhinterdenkulissen.de/armband/",
+    "linked_by": [
+      "wouterdedroog/pixxy"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.amazon.com/Digital-Receiver-Transmitter-Arduino-Compatible/dp/B01E20VQD8/",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.broadlink.com/rm4pro/",
+    "linked_by": [
+      "jackdevonshire/PixMob-Coldplay"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.facebook.com/events/245575175803923/",
+    "linked_by": [
+      "yeokm1/reverse-engineering-ndp2016-wristband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.github.com/drneox",
+    "linked_by": [
+      "drneox/pixmob-music-rhythm"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.hackster.io/abouhatab/reusing-pixmob-waveband-without-flipper-zero-040f3a",
+    "linked_by": [
+      "sueppchen/PixMob_waveband"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.instructables.com/Taylor-Swift-PixMob-Wristband-Synced-Costume/",
+    "linked_by": [
+      "ttothebrown/pixmob-led-sync"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.pixmob.com/products/detail/waveband",
+    "linked_by": [
+      "bharvey88/esphome-pixmob"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.python.org/downloads/",
+    "linked_by": [
+      "Guus245/pixmob-rf-controller"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.sweetscape.com/010editor/",
+    "linked_by": [
+      "cra0/Pixmob-IR-Reversing"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.tindie.com/products/tehrabbitt/rabbit-labstm-cc1101-900mhz-module/",
+    "linked_by": [
+      "bharvey88/esphome-pixmob"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=N1cR-x\\_0YAw",
+    "linked_by": [
+      "danielweidman/pixmob-ir-reverse-engineering"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=_QfQP7jl0Ek",
+    "linked_by": [
+      "MustBeArt/PIXMOB-reversing"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=xtadfFcEgX8",
+    "linked_by": [
+      "xfapeh/PixMob-MIDI"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  },
+  {
+    "url": "https://ximloke.github.io/pixmob-studio/",
+    "linked_by": [
+      "ximloke/pixmob-studio"
+    ],
+    "status": "discovered_link_not_automatically_reviewed"
+  }
+]

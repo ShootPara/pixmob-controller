@@ -1,0 +1,6 @@
+{
+  "Name": "USB Serial Device (COM4)",
+  "PNPDeviceID": "USB\\VID_2341&PID_0042\\Mega 2560",
+  "Status": "OK",
+  "ConfigManagerErrorCode": 0
+}

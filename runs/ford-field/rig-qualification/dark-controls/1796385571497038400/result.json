@@ -1,0 +1,14 @@
+{
+  "valid": true,
+  "peak_clear": 3,
+  "longest_run": {
+    "red": 0,
+    "green": 0,
+    "blue": 0,
+    "white": 0
+  },
+  "colors": [],
+  "pre_count": 40,
+  "post_count": 126,
+  "control": "Physical optical stream with radio idle; no Flipper activity"
+}

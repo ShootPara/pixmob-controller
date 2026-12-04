@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+/sources/CMT2210LH-v0.7.pdf
+/sources/repository-readmes/
+/sources/repository-readmes-current/
+/data/repository-readme-current.json
+/sources/ir-firmware-evidence/*
+!/sources/ir-firmware-evidence/manifest.json
+/sources/rf-evidence/*
+!/sources/rf-evidence/manifest.json
+!/sources/rf-evidence/verify_rf.py
+!/sources/rf-evidence/validation.txt
+!/sources/rf-evidence/issue-evidence.json
+!/sources/rf-evidence/pixmob-wave2-flipper-zero/
+/sources/rf-evidence/pixmob-wave2-flipper-zero/*
+!/sources/rf-evidence/pixmob-wave2-flipper-zero/LICENSE

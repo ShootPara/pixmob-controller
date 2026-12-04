@@ -1,0 +1,123 @@
+{
+  "unit": "FF01",
+  "experiment": "rgb-chase",
+  "created_utc": "2026-12-04T13:45:54.547418+00:00",
+  "seed": 319358023748006372384230914636495291750,
+  "reset_to_dark": {
+    "file": "output/ford-field/direct-colors/off-quick-915000000.sub",
+    "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+  },
+  "cohort": "as-found, time since battery insertion unknown",
+  "pre_s": 2,
+  "post_s": 2.25,
+  "trials": [
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "rgb-chase-200ms",
+      "duration_s": 1.6499,
+      "file": "output/ford-field/rgb-chase/rgb-chase-200ms-915000000.sub",
+      "sha256": "37a70b1812e8f644c94f1cc308a65a1ed66f600312d9d1814176ab65eb42c4c2",
+      "id": "a891cc7a0a6e"
+    },
+    {
+      "sham": false,
+      "requested_hz": 915000000,
+      "cue": "rgb-chase-200ms",
+      "duration_s": 1.6499,
+      "file": "output/ford-field/rgb-chase/rgb-chase-200ms-915000000.sub",
+      "sha256": "37a70b1812e8f644c94f1cc308a65a1ed66f600312d9d1814176ab65eb42c4c2",
+      "id": "cf233c0aaf6d"
+    },
+    {
+      "sham": true,
+      "requested_hz": 915000000,
+      "cue": "rgb-chase-200ms",
+      "duration_s": 1.6499,
+      "file": "output/ford-field/rgb-chase/rgb-chase-200ms-915000000.sub",
+      "sha256": "37a70b1812e8f644c94f1cc308a65a1ed66f600312d9d1814176ab65eb42c4c2",
+      "id": "4e9e1cc6da24"
+    }
+  ],
+  "geometry": "owner's foil-lid shoebox; Flipper outside; relative distances unmeasured",
+  "switch_arms": [
+    {
+      "sha256": "37a70b1812e8f644c94f1cc308a65a1ed66f600312d9d1814176ab65eb42c4c2",
+      "duration_s": 1.6499,
+      "frequency_hz": 915000000,
+      "size": 2670,
+      "name": "rgb-chase-200ms",
+      "path": "output/ford-field/rgb-chase/rgb-chase-200ms-915000000.sub",
+      "duration_us": 1649900,
+      "spacing_us": 200000,
+      "frame_starts_us": [
+        0,
+        200000,
+        400000,
+        600000,
+        800000,
+        1000000,
+        1200000,
+        1400000,
+        1600000
+      ],
+      "frames": 9,
+      "colors": [
+        "red",
+        "green",
+        "blue",
+        "red",
+        "green",
+        "blue",
+        "red",
+        "green",
+        "blue"
+      ],
+      "body_hex": [
+        "11 00 3f 00 00 07 00",
+        "11 3f 00 00 00 07 00",
+        "11 00 00 3f 00 07 00",
+        "11 00 3f 00 00 07 00",
+        "11 3f 00 00 00 07 00",
+        "11 00 00 3f 00 07 00",
+        "11 00 3f 00 00 07 00",
+        "11 3f 00 00 00 07 00",
+        "11 00 00 3f 00 07 00"
+      ],
+      "encoded_symbols_hex": [
+        "51 4d 84 a6 84 84 24 84 4c",
+        "8a 4d a6 84 84 84 24 84 4c",
+        "51 4d 84 84 a6 84 24 84 24",
+        "51 4d 84 a6 84 84 24 84 4c",
+        "8a 4d a6 84 84 84 24 84 4c",
+        "51 4d 84 84 a6 84 24 84 24",
+        "51 4d 84 a6 84 84 24 84 4c",
+        "8a 4d a6 84 84 84 24 84 4c",
+        "51 4d 84 84 a6 84 24 84 24"
+      ],
+      "cell_us": 510,
+      "final_guard_us": 4000,
+      "max_abs_pulse_us": 155120,
+      "source_fixtures": {
+        "red": {
+          "path": "output/ford-field/vectors/red-quick-915000000.sub",
+          "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316",
+          "body_hex": "11 00 3f 00 00 07 00",
+          "symbols_hex": "51 4d 84 a6 84 84 24 84 4c"
+        },
+        "green": {
+          "path": "output/ford-field/direct-colors/green-quick-915000000.sub",
+          "sha256": "a2e0ff0140bf7f3490cbbee9c22abf09d81cbe197c24eb48a066ce3ca1be0249",
+          "body_hex": "11 3f 00 00 00 07 00",
+          "symbols_hex": "8a 4d a6 84 84 84 24 84 4c"
+        },
+        "blue": {
+          "path": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+          "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0",
+          "body_hex": "11 00 00 3f 00 07 00",
+          "symbols_hex": "51 4d 84 84 a6 84 24 84 24"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+**********************
+PowerShell transcript start
+Start time: 20261130161754
+Configuration Name: 
+$ErrorActionPreference='Stop'
+$cli='arduino-cli'
+$sketch='firmware/PixMob_Radio_Check'
+$build='build/PixMob_Radio_Check'
+New-Item -ItemType Directory -Path $build -Force | Out-Null
+$logPath='logs/radio-check-build-' + [DateTime]::UtcNow.ToString('yyyyMMddTHHmmssZ') + '.log'
+Start-Transcript -LiteralPath $logPath | Out-Null
+try {
+& $cli compile --fqbn arduino:avr:mega:cpu=atmega2560 --output-dir $build $sketch
+if ($LASTEXITCODE -ne 0) { throw "Compilation failed with exit $LASTEXITCODE" }
+Write-Output "BUILD_LOG=$logPath"
+Get-FileHash -LiteralPath (Join-Path $sketch 'PixMob_Radio_Check.ino') -Algorithm SHA256
+} finally { Stop-Transcript | Out-Null }
+**********************
+
+BUILD_LOG=logs/radio-check-build-20261130T211754Z.log
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          4985B375E91205B542F559A8699C4AAE49B98BD5D356373415F6E77012C0F011       firmware/Pix…
+**********************
+PowerShell transcript end
+End time: 20261130161757
+**********************

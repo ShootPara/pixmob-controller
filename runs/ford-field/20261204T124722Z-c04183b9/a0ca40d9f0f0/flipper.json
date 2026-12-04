@@ -1,0 +1,182 @@
+[
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "tx",
+    "data": "subghz tx_from_file /ext/subghz/pixmob_bench/c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540.sub 1 0\r"
+  },
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "rx",
+    "data": "s"
+  },
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "rx",
+    "data": "ubghz tx"
+  },
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "rx",
+    "data": "_"
+  },
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "rx",
+    "data": "from_file"
+  },
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "rx",
+    "data": " "
+  },
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "rx",
+    "data": "/ext/subgh"
+  },
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "rx",
+    "data": "z"
+  },
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "rx",
+    "data": "/pixmob_be"
+  },
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "rx",
+    "data": "n"
+  },
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "rx",
+    "data": "ch/c8aff3e"
+  },
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "rx",
+    "data": "4"
+  },
+  {
+    "monotonic_ns": 864472078000000,
+    "direction": "rx",
+    "data": "f4cb99b0fd"
+  },
+  {
+    "monotonic_ns": 864472093000000,
+    "direction": "rx",
+    "data": "3"
+  },
+  {
+    "monotonic_ns": 864472093000000,
+    "direction": "rx",
+    "data": "d5b095a9bc"
+  },
+  {
+    "monotonic_ns": 864472093000000,
+    "direction": "rx",
+    "data": "c"
+  },
+  {
+    "monotonic_ns": 864472093000000,
+    "direction": "rx",
+    "data": "b200e254e4"
+  },
+  {
+    "monotonic_ns": 864472093000000,
+    "direction": "rx",
+    "data": "9"
+  },
+  {
+    "monotonic_ns": 864472093000000,
+    "direction": "rx",
+    "data": "eb26b6b811"
+  },
+  {
+    "monotonic_ns": 864472093000000,
+    "direction": "rx",
+    "data": "3"
+  },
+  {
+    "monotonic_ns": 864472093000000,
+    "direction": "rx",
+    "data": "6cdca36b35"
+  },
+  {
+    "monotonic_ns": 864472093000000,
+    "direction": "rx",
+    "data": "4"
+  },
+  {
+    "monotonic_ns": 864472093000000,
+    "direction": "rx",
+    "data": "0.sub 1 0"
+  },
+  {
+    "monotonic_ns": 864472093000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 864472093000000,
+    "direction": "rx",
+    "data": "\n"
+  },
+  {
+    "monotonic_ns": 864472281000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 864472281000000,
+    "direction": "rx",
+    "data": "oad_keystore keeloq_mfcodes \u001b[0;32mOK\u001b[0m\r\n"
+  },
+  {
+    "monotonic_ns": 864472296000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 864472296000000,
+    "direction": "rx",
+    "data": "oad_keystore keeloq_mfcodes_user \u001b[0;33mAbsent\u001b[0m\r\n"
+  },
+  {
+    "monotonic_ns": 864472421000000,
+    "direction": "rx",
+    "data": "L"
+  },
+  {
+    "monotonic_ns": 864472421000000,
+    "direction": "rx",
+    "data": "istening at \u001b[0;33m/ext/subghz/pixmob_bench/c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540.sub\u001b[0m. Frequency=915000000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n"
+  },
+  {
+    "monotonic_ns": 864472625000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 864472968000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 864473296000000,
+    "direction": "rx",
+    "data": "."
+  },
+  {
+    "monotonic_ns": 864473640000000,
+    "direction": "rx",
+    "data": "\r"
+  },
+  {
+    "monotonic_ns": 864473640000000,
+    "direction": "rx",
+    "data": "\n>: "
+  }
+]

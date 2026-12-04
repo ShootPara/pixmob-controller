@@ -1,0 +1,32 @@
+[
+  {
+    "archive_path": "danielweidman-flipper-pixmob-ir-codes/PixMob_main.ir",
+    "source_url": "https://raw.githubusercontent.com/danielweidman/flipper-pixmob-ir-codes/4086afdf61d793f15bd8230ccfcde7159bb01e82/PixMob_main.ir",
+    "sha256": "628c7e92227636873fff476777fe077abebc9aadde044786cf0826821c5ec8a9",
+    "bytes": 19228
+  },
+  {
+    "archive_path": "jamesw343-PixMob_IR/LICENSE",
+    "source_url": "https://raw.githubusercontent.com/jamesw343/PixMob_IR/2002f8b8c6689fbdb27ba6cc3601c0c6c1bbf7f7/LICENSE",
+    "sha256": "7649bad26e952fb42134f5b14511ad9fdc53841cf4b501726f845857ac669606",
+    "bytes": 1072
+  },
+  {
+    "archive_path": "jamesw343-PixMob_IR/pixmob_ir_protocol.py",
+    "source_url": "https://raw.githubusercontent.com/jamesw343/PixMob_IR/2002f8b8c6689fbdb27ba6cc3601c0c6c1bbf7f7/pixmob_ir_protocol.py",
+    "sha256": "dacc02c1e6d011e2da888f32e8ca49d3d84fa1f4033583beeb84a38b375089e6",
+    "bytes": 21946
+  },
+  {
+    "archive_path": "jamesw343-PixMob_IR/docs/ir_protocol.md",
+    "source_url": "https://raw.githubusercontent.com/jamesw343/PixMob_IR/2002f8b8c6689fbdb27ba6cc3601c0c6c1bbf7f7/docs/ir_protocol.md",
+    "sha256": "929ca77f18f56633cca376c2f03d6665a0badc0d30111606554c569670ee5ba3",
+    "bytes": 28120
+  },
+  {
+    "archive_path": "jamesw343-PixMob_IR/docs/operation.md",
+    "source_url": "https://raw.githubusercontent.com/jamesw343/PixMob_IR/2002f8b8c6689fbdb27ba6cc3601c0c6c1bbf7f7/docs/operation.md",
+    "sha256": "e22faf0d8bbfb72bdcdd49838fb040f92cf402c00917038b9893309b788370b3",
+    "bytes": 9915
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "device_id": "USB\\VID_0483&PID_5740\\Flipper Zero",
+  "interface": "USB\\VID_0483&PID_5740&MI_00",
+  "windows_elevated": false,
+  "pnputil_restart": "Failed to restart device: Access is denied.",
+  "received": "Stock CLI welcome prompt with 1.3.4 (ad2a8004)",
+  "outbound": "First read-only command write times out with pyserial; earlier .NET write timed out as well",
+  "physical_retest": "pending"
+}

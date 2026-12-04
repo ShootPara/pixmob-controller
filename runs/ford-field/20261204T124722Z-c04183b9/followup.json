@@ -1,0 +1,5 @@
+{
+  "trigger": "Prior two Detroit blue playbacks produced one expected color and one dark response; estimate repeatability with one additional fixed block.",
+  "prior_session": "20261204T124634Z-c3696e92",
+  "scope": "Five active and five sham trials. Keep all prior valid results in the pooled estimate and retain the original screening result separately. No change to the cue, calibration or detector."
+}

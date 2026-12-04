@@ -1,0 +1,549 @@
+[
+  {
+    "number": 67,
+    "title": "camera bad bunny",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/67",
+    "state": "open",
+    "updated_at": "2026-10-13T15:32:29Z",
+    "body_sha256": "bbdbf32566ac06474919f48ac8099e73d4208443338f9e83e7575062714ca956"
+  },
+  {
+    "number": 66,
+    "title": "Add Flipper Zero Sub-GHz support for the RF PixMob bracelets",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/66",
+    "state": "open",
+    "updated_at": "2026-09-19T17:11:25Z",
+    "body_sha256": "056d9b0ad7b545fb45e95cb8f9879c82ce8917773d1c9303c2503ae0004f780f"
+  },
+  {
+    "number": 65,
+    "title": "Uninitialized Bad Bunny DTMF 2026 PixMob Camera Badge available for testing",
+    "comments": 2,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/65",
+    "state": "open",
+    "updated_at": "2026-07-19T12:03:20Z",
+    "body_sha256": "19191160569c22d876e6067b27132ea77e728830c676699d0644961e06d11002"
+  },
+  {
+    "number": 64,
+    "title": "The Weeknd \"after hours till dawn\" 2026 - RF Pixmob - CEMENT V1.1r3",
+    "comments": 1,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/64",
+    "state": "open",
+    "updated_at": "2026-10-04T19:47:45Z",
+    "body_sha256": "d59942723e87bc74845d636d6cc620560873ccff90d5814c19f61cd7c196785e"
+  },
+  {
+    "number": 63,
+    "title": "שלט לרובוט",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/63",
+    "state": "open",
+    "updated_at": "2026-03-04T20:21:36Z",
+    "body_sha256": "59ffb3e64d2db27c5a976a43a7ae748e4f0157918b0ffec84e5e5c217bfc4ecf"
+  },
+  {
+    "number": 62,
+    "title": "Fix palm uploads",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/62",
+    "state": "closed",
+    "updated_at": "2026-02-06T04:19:58Z",
+    "body_sha256": "3faf97c1cb587f729e57d658a6ca055e768a9ceb228b184ccd6a34f0c6e2d825"
+  },
+  {
+    "number": 61,
+    "title": "Upload images of new Pixmob IR board revision (Palm v2.6r1)",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/61",
+    "state": "closed",
+    "updated_at": "2026-02-06T03:35:09Z",
+    "body_sha256": "76930795048aa1e2c0cc1425175f82ed1075c10ece94946c172ea8cd1c99fbd8"
+  },
+  {
+    "number": 60,
+    "title": "Cowboy carter Tour",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/60",
+    "state": "open",
+    "updated_at": "2025-10-07T20:10:24Z",
+    "body_sha256": "7c05488ed30ea973a3cf345f8a715ffec573c3291cd6112a86cafa096183083e"
+  },
+  {
+    "number": 59,
+    "title": "PIXMOB TOURMALINE V0.5.0 (RF) [Shakira Americas]",
+    "comments": 3,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/59",
+    "state": "open",
+    "updated_at": "2026-11-08T21:43:14Z",
+    "body_sha256": "58f75c8be820d25e1fdd81208dcba95ddddb18b1e37adfe28f0212f505ae66d9"
+  },
+  {
+    "number": 58,
+    "title": "Old effects decoded and new web interface",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/58",
+    "state": "open",
+    "updated_at": "2025-08-16T13:25:24Z",
+    "body_sha256": "06ae24fecbcc03025f30f7e1a9adbda6e7b15b3b0ca16131f7bcd2c189e416e8"
+  },
+  {
+    "number": 57,
+    "title": "Stand-alone controller. Can I help ?",
+    "comments": 2,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/57",
+    "state": "open",
+    "updated_at": "2025-07-19T14:26:58Z",
+    "body_sha256": "93855c05b7116b5765ee624851cd3ef59da73286f13e716fe8d319d2a868e006"
+  },
+  {
+    "number": 56,
+    "title": "PixMob X4 Gen3.1[Diamond]  (KAROL G Tour 2024)",
+    "comments": 2,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/56",
+    "state": "open",
+    "updated_at": "2025-09-18T20:11:53Z",
+    "body_sha256": "4c7224b76d2b89dd45c034fd5c6137e56156325b75eda0c0a7e26d7f2fe06aa7"
+  },
+  {
+    "number": 55,
+    "title": "PixMob MIDI Control",
+    "comments": 2,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/55",
+    "state": "open",
+    "updated_at": "2025-01-18T19:51:24Z",
+    "body_sha256": "51b65a01d8f1e5a751a8e555dd1e4233ed0dd54968fc99d595cff3c4e9cd5494"
+  },
+  {
+    "number": 54,
+    "title": "Add pico_sender (serial example for Raspberry Pi Pico)",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/54",
+    "state": "open",
+    "updated_at": "2024-08-22T18:50:55Z",
+    "body_sha256": "40b438a883bd61b59c59939d1f0e596ca9a4425c3113caf753e46c42ee2452de"
+  },
+  {
+    "number": 53,
+    "title": "Updated Hardware Table",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/53",
+    "state": "open",
+    "updated_at": "2024-09-18T14:22:18Z",
+    "body_sha256": "d306854143c7a0cb2094541d8f9ee2b48358b0654f66170c121ecc35c352a97c"
+  },
+  {
+    "number": 52,
+    "title": "Can the LEDs stay on?",
+    "comments": 4,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/52",
+    "state": "open",
+    "updated_at": "2024-09-02T17:22:52Z",
+    "body_sha256": "d56da7ba9290444e27c0274a8c74a3aad76824db99fe6782505f1c07e1b02f8c"
+  },
+  {
+    "number": 51,
+    "title": "Is there a way to implement the frequency using my phone's integrated IR emitter?",
+    "comments": 2,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/51",
+    "state": "closed",
+    "updated_at": "2024-06-22T19:48:50Z",
+    "body_sha256": "46cd9da0997a8620cabc3b87d013f261e38361627c6052e1eca70f41985f7c80"
+  },
+  {
+    "number": 50,
+    "title": "Constantly blinking irplus remote instead of clicking each button. like on the concert. all different colors",
+    "comments": 1,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/50",
+    "state": "open",
+    "updated_at": "2024-06-23T20:20:34Z",
+    "body_sha256": "0be35da6883f53c4629b6f6a2fffa2d1abb3959652c9fe50d3b97100ad87b4fc"
+  },
+  {
+    "number": 49,
+    "title": "Add table of hardware with pictures and other info",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/49",
+    "state": "closed",
+    "updated_at": "2024-04-30T23:31:32Z"
+  },
+  {
+    "number": 48,
+    "title": "Simple webpage to test effects",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/48",
+    "state": "closed",
+    "updated_at": "2024-04-16T20:59:10Z",
+    "body_sha256": "406dd1e6f33e452032547dea176c4df2c01cbf6cf8134602c705f7bcaa35e1e3"
+  },
+  {
+    "number": 47,
+    "title": "Added repl demo script",
+    "comments": 2,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/47",
+    "state": "closed",
+    "updated_at": "2024-04-16T20:57:47Z",
+    "body_sha256": "b337ebf1fca25f14015fd454e194edb43daa1a370f31a575892348f4230a6cb8"
+  },
+  {
+    "number": 46,
+    "title": "Flashing for certain colors when \"hold_with_repeated_send\": True",
+    "comments": 1,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/46",
+    "state": "closed",
+    "updated_at": "2024-03-04T10:25:32Z",
+    "body_sha256": "33d7e6b947763937adadbe4525fbf6aba866afc716ed242c922d4cbed4844a0b"
+  },
+  {
+    "number": 45,
+    "title": "another contribution to the pixmob waveband(rf)",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/45",
+    "state": "open",
+    "updated_at": "2024-01-28T17:27:18Z",
+    "body_sha256": "4d50c9ebca5ef0da4859e20b4a53a113794b5b96d237250ed1ae5ccba6d07478"
+  },
+  {
+    "number": 44,
+    "title": "Detroit Lions 915MHz Captures",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/44",
+    "state": "closed",
+    "updated_at": "2024-02-21T22:09:46Z",
+    "body_sha256": "1b75f80bdc9e0bb02a1120fbae83fd2ec875fc340e740723d5c153d03757bb2e"
+  },
+  {
+    "number": 43,
+    "title": "Contribution to pixmob-ir-reverse-engineering /rf",
+    "comments": 4,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/43",
+    "state": "open",
+    "updated_at": "2024-06-03T13:28:29Z",
+    "body_sha256": "83339f0d9e3107b532a02719818e5064a3746cb283561f7cf980ddd3f3ef0622"
+  },
+  {
+    "number": 42,
+    "title": "Coldplay (Spheres Concert) - October 1st 2023",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/42",
+    "state": "open",
+    "updated_at": "2023-10-03T19:39:10Z",
+    "body_sha256": "67e975d1cf0dd73a88d4526e3510d38b591829d918ecf3ebcc5edbb8e373c6b3"
+  },
+  {
+    "number": 41,
+    "title": "Keep leds on after command finishes",
+    "comments": 3,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/41",
+    "state": "open",
+    "updated_at": "2024-08-07T00:03:07Z",
+    "body_sha256": "f348cd55b5d3c828b482be59a0036d78d30fe5c5b5057fccc2f30c8fec2891bf"
+  },
+  {
+    "number": 40,
+    "title": "The Weeknd \"After Hours\" Wristband - Milan 2023",
+    "comments": 1,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/40",
+    "state": "open",
+    "updated_at": "2023-07-30T16:58:44Z",
+    "body_sha256": "b25084d56828a952fc140d2e2f7a2252e4adea9c4eb87d2a44deffc70ae904b6"
+  },
+  {
+    "number": 39,
+    "title": "Music Of The Spheres Coldplay Wristband",
+    "comments": 11,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/39",
+    "state": "open",
+    "updated_at": "2025-08-25T08:51:36Z",
+    "body_sha256": "f95169fb316d4c61d17a141e2a0828c10c94a6cd7b829bfdda01241cc45eba0c"
+  },
+  {
+    "number": 38,
+    "title": "RPi IR sending",
+    "comments": 5,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/38",
+    "state": "closed",
+    "updated_at": "2024-03-04T02:07:24Z",
+    "body_sha256": "1489ae661fd8d037bc949be2a4b3d2a693c806da8185295b974e7bc01ad8c780"
+  },
+  {
+    "number": 37,
+    "title": "loop effect continuously",
+    "comments": 5,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/37",
+    "state": "open",
+    "updated_at": "2024-08-07T00:02:22Z",
+    "body_sha256": "0587b3e71bb1188c722402e7323ba64ccfffdca0b73b577c3846a04b3aca1969"
+  },
+  {
+    "number": 36,
+    "title": "issue with running files",
+    "comments": 7,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/36",
+    "state": "closed",
+    "updated_at": "2023-06-17T17:05:36Z",
+    "body_sha256": "63c14d1809be0cb8ac08ef05622e84ea89fe0afa5cb9c8059d72840e8ce48f5e"
+  },
+  {
+    "number": 35,
+    "title": "Submit my RAW Flipper Captures ",
+    "comments": 1,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/35",
+    "state": "closed",
+    "updated_at": "2023-06-06T23:43:14Z"
+  },
+  {
+    "number": 34,
+    "title": "Add 868 MHz versions of Flipper RF commands",
+    "comments": 6,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/34",
+    "state": "closed",
+    "updated_at": "2023-06-08T12:05:18Z",
+    "body_sha256": "b65d48006d91c5e28cb896e878265fbf53425f28bc4197cd1a6f4c97068f063b"
+  },
+  {
+    "number": 27,
+    "title": "Updated, README's,  and Modified RF Command Files for EU/UK",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/27",
+    "state": "closed",
+    "updated_at": "2023-05-10T13:52:35Z",
+    "body_sha256": "b24a1a034e44853d2f3760a746d3c043d6d608043afe654ca6f52f05367e0d68"
+  },
+  {
+    "number": 26,
+    "title": "Add nrz-i conversion functions",
+    "comments": 1,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/26",
+    "state": "closed",
+    "updated_at": "2023-04-27T01:44:13Z",
+    "body_sha256": "e746afc119d5ee6735049a6b9c5b0a5d68927801d1ddc6b5992642245fc88a9c"
+  },
+  {
+    "number": 25,
+    "title": "Fix empty list bug and refactor arduino sending code",
+    "comments": 1,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/25",
+    "state": "closed",
+    "updated_at": "2023-04-23T13:57:17Z",
+    "body_sha256": "6d525403d24c8db31c9bd7487190a838823d6411b99de3f267782e115737d92a"
+  },
+  {
+    "number": 24,
+    "title": "Pixmob Bracelet Wave Radio Frequency Hack.",
+    "comments": 11,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/24",
+    "state": "open",
+    "updated_at": "2023-07-15T12:04:41Z",
+    "body_sha256": "34baa17dcf3a1a5c0ef90faf5b7b7905811d953c14e08ed8e38049c10c9222e4"
+  },
+  {
+    "number": 23,
+    "title": "Flipper IR file data ingestion 🍝🍴😮",
+    "comments": 2,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/23",
+    "state": "closed",
+    "updated_at": "2023-04-16T18:55:33Z",
+    "body_sha256": "9f46976921bb4233f381dd45006c52c0ba872bc097e7b7f38d65b43d72b5e291"
+  },
+  {
+    "number": 22,
+    "title": "Add some tests and refactor conversion functions",
+    "comments": 0,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/22",
+    "state": "closed",
+    "updated_at": "2023-04-09T01:07:29Z",
+    "body_sha256": "63055bbf5f173102abb886f81600ec8303c79d7b209ab9204113583d188379ee"
+  },
+  {
+    "number": 21,
+    "title": "Tail Codes are working now.",
+    "comments": 1,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/21",
+    "state": "closed",
+    "updated_at": "2023-04-04T23:43:50Z",
+    "body_sha256": "c616189e0ba5f43213d7c0986d4f6cad42faf4e643a8e5b054e4a40348d11858"
+  },
+  {
+    "number": 20,
+    "title": "Refactor some stuff, part 1",
+    "comments": 1,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/20",
+    "state": "closed",
+    "updated_at": "2023-03-29T02:04:24Z",
+    "body_sha256": "e9f04fa9717bff695eb520edb9a3af16243ec665fb52be0189a50eb2141f1f09"
+  },
+  {
+    "number": 19,
+    "title": "Added EEPROM Dump",
+    "comments": 1,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/19",
+    "state": "closed",
+    "updated_at": "2023-03-26T00:12:04Z",
+    "body_sha256": "0e515a76309fcdf9e792b3db1851e4644c5635c1d44442e75025e6e94d30ff6b"
+  },
+  {
+    "number": 18,
+    "title": "Initialize SKIP_FIRST_N_CODES",
+    "comments": 2,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/18",
+    "state": "closed",
+    "updated_at": "2023-03-26T00:26:01Z",
+    "body_sha256": "31ef94204d8d9923484d279c6db5a459e6615d39034e59fd860545b77581aeaf"
+  },
+  {
+    "number": 17,
+    "title": "Duplicate Lines",
+    "comments": 1,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/17",
+    "state": "closed",
+    "updated_at": "2023-03-25T16:25:28Z",
+    "body_sha256": "1ff8fc4d2bb350a7d95259fabab869df89c47078628b127ecff6d729bc267174"
+  },
+  {
+    "number": 16,
+    "title": "Something Interesting... EEPROM",
+    "comments": 4,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/16",
+    "state": "closed",
+    "updated_at": "2023-08-19T11:15:33Z",
+    "body_sha256": "0aa8c1901108d7641cd71b9c8a56061d40b811fa58b17cd38268c91ed2f99e45"
+  },
+  {
+    "number": 15,
+    "title": "Raw Codes For Manual \"sendRaw\" Arduino Sender",
+    "comments": 3,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/15",
+    "state": "closed",
+    "updated_at": "2023-02-21T23:00:10Z",
+    "body_sha256": "783c7a66248c9e95c93db582bb89192b80cc07992521cb29d80b999b412b0d47"
+  },
+  {
+    "number": 14,
+    "title": "PixMob events thread (post here if you got a wristband somewhere!)",
+    "comments": 20,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/14",
+    "state": "open",
+    "updated_at": "2025-12-10T22:04:47Z",
+    "body_sha256": "76389153012f6ab5d0acfeaa3b30d3d3401d685b64c61ba9fccaa7a40da88acd"
+  },
+  {
+    "number": 13,
+    "title": "Pixmob irplus remote example",
+    "comments": 16,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/13",
+    "state": "open",
+    "updated_at": "2025-11-13T17:22:24Z",
+    "body_sha256": "766c6ee11eeba5942a8488f4f85c3f227e4752d19260b381bddab33208ac8498"
+  },
+  {
+    "number": 12,
+    "title": "Create Imagine_Dragons_May_29_2022_Scoppy_Recorded_by_DanD folder",
+    "comments": 2,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/12",
+    "state": "closed",
+    "updated_at": "2022-12-15T20:24:23Z",
+    "body_sha256": "3e976bcc31cf25a6951947c9cd51e34e5ca9d4ed1ff7fc9562eb7f328b11a201"
+  },
+  {
+    "number": 11,
+    "title": "Imagine Dragons Signal Recordings",
+    "comments": 9,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/11",
+    "state": "open",
+    "updated_at": "2022-12-15T21:09:16Z",
+    "body_sha256": "b7e22c15679bf0d0daf6486306892412f075f62b6e0e35c01c725c70aca33b73"
+  },
+  {
+    "number": 10,
+    "title": "Using IR blaster from an Android phone",
+    "comments": 22,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/10",
+    "state": "closed",
+    "updated_at": "2024-08-07T00:00:02Z",
+    "body_sha256": "2dc7d77836d85a9a8e6635141c4448bc4fec3722dea5c552320dc9b9550325cf"
+  },
+  {
+    "number": 9,
+    "title": "how to pre-set a constant loop?",
+    "comments": 2,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/9",
+    "state": "open",
+    "updated_at": "2022-12-14T18:39:29Z",
+    "body_sha256": "58b5d1a82980ee6a34fb0c3329c89c9dca64eddc1769d864466f4115fa54d123"
+  },
+  {
+    "number": 8,
+    "title": "Colour Mixing and Encoding",
+    "comments": 30,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/8",
+    "state": "open",
+    "updated_at": "2024-02-22T04:51:23Z",
+    "body_sha256": "5aff1b97282dd8f7fdd483257ab1c3a8ec41d0f62b9e096e2a7cd5271132f299"
+  },
+  {
+    "number": 7,
+    "title": "comandos a enviar en phyton",
+    "comments": 1,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/7",
+    "state": "open",
+    "updated_at": "2022-11-11T08:39:45Z",
+    "body_sha256": "be53ec11c392d1b211b08b223909b3cf85e4506cb4c55f7aa24845a951e68c04"
+  },
+  {
+    "number": 6,
+    "title": "Compile Errors",
+    "comments": 24,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/6",
+    "state": "closed",
+    "updated_at": "2022-12-16T19:25:00Z",
+    "body_sha256": "1629b384cae80ad0c52109444cdd2a5b951ab64d5acde972ffa05c22aa10daea"
+  },
+  {
+    "number": 5,
+    "title": "Message protocol",
+    "comments": 14,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/5",
+    "state": "closed",
+    "updated_at": "2022-11-06T12:30:09Z",
+    "body_sha256": "6abdc8d0586be035b5015564f8305d0f2dcea2350a851c6bb848cf4bcc8b4e4c"
+  },
+  {
+    "number": 4,
+    "title": "Bad Bunny Pixmob Bracelet",
+    "comments": 2,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/4",
+    "state": "closed",
+    "updated_at": "2022-12-16T19:25:47Z",
+    "body_sha256": "a8297db5ef6488847c8f2d52e85347cb322b068ccebd1dafe695e8c88b3d4cf2"
+  },
+  {
+    "number": 3,
+    "title": "Circuit ",
+    "comments": 8,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/3",
+    "state": "open",
+    "updated_at": "2025-03-23T09:17:44Z",
+    "body_sha256": "f0a3b172dbcd50c60b7939bb1b581bd4c409d6ef670782d2f0c73ed4fde7b0bb"
+  },
+  {
+    "number": 2,
+    "title": "Make bracelets hold colour for 60 seconds",
+    "comments": 19,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/2",
+    "state": "closed",
+    "updated_at": "2022-12-16T19:25:26Z",
+    "body_sha256": "2798ecb6395e169f29e979988849785278cc39dd25a1ae72414bce731083f110"
+  },
+  {
+    "number": 1,
+    "title": "Pixmob wristband from Imagine Dragons' Mercury Concert - Toronto - 2022",
+    "comments": 9,
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/1",
+    "state": "closed",
+    "updated_at": "2022-12-16T23:33:03Z",
+    "body_sha256": "a128a19102d728bb6e99edc3f0175af568ede897eeb7c14468001bc10b9e53d4"
+  }
+]

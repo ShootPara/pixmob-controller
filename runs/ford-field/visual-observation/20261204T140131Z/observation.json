@@ -1,0 +1,18 @@
+{
+  "utc_recorded": "2026-12-04T14:03:29.659777+00:00",
+  "specimen_id": "FF02",
+  "method": "operator visual observation outside the shoebox",
+  "cue_order": [
+    "red",
+    "blue",
+    "off"
+  ],
+  "fixture": "group-zero quick red, quick blue, OFF",
+  "observation": "All four visibly changed together",
+  "inference_limit": "Applies to the three commands observed; other drive patterns and electrical routing remain unmeasured.",
+  "receipts": {
+    "red": "red.json",
+    "blue": "blue.json",
+    "off": "off.json"
+  }
+}

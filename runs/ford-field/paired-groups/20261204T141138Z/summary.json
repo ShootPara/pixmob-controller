@@ -1,0 +1,19 @@
+{
+  "session": "runs/ford-field/paired-groups/20261204T141138Z",
+  "trials": 37,
+  "responding_groups": {
+    "red": [
+      0,
+      1
+    ],
+    "blue": [
+      0,
+      1
+    ]
+  },
+  "attribution": {
+    "red": "FF01",
+    "blue": "FF02"
+  },
+  "final_dark": true
+}

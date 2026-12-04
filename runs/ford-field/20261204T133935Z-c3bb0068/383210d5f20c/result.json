@@ -1,0 +1,51 @@
+{
+  "id": "383210d5f20c",
+  "cue": "alternate-400ms",
+  "sham": true,
+  "hz": 915000000,
+  "duration_s": 2.8499,
+  "fixture_sha256": "6499670cb3bf1449013f331fb74c1bc871fad08c88d8c55f83d937fa4c8ed738",
+  "expected": [
+    "red",
+    "blue",
+    "red",
+    "blue",
+    "red",
+    "blue",
+    "red",
+    "blue"
+  ],
+  "spacing_us": 400000,
+  "valid": true,
+  "hit": false,
+  "colors": [],
+  "peak_clear": 3,
+  "ordered_sequence": false,
+  "multi_sample_sequence": false,
+  "evidence": {
+    "timing": {
+      "path": "383210d5f20c/timing.json",
+      "sha256": "ba832758147b9b85bbab22a1966ff1c39a92c4143b6d4b49cd25b4cbacce000d"
+    },
+    "optical": {
+      "path": "383210d5f20c/optical.csv",
+      "sha256": "14694866df16baf6776feb43ae613b5fd39ae118a1ab9370402bb0ee39ec4eef"
+    },
+    "off_playback": {
+      "path": "383210d5f20c/off-playback.json",
+      "sha256": "1ccbe5ec6e7425de9b91c6dd64991afe86f10d3dc01a6d1dc816f96ce82535e3"
+    }
+  },
+  "longest_run": {
+    "red": 0,
+    "green": 0,
+    "blue": 0,
+    "white": 0
+  },
+  "dark": true,
+  "board_interval_median_ms": 50.0,
+  "board_interval_max_ms": 51,
+  "pre_count": 40,
+  "post_count": 103,
+  "dispatch_ns": 867577687000000
+}

@@ -1,0 +1,57 @@
+**********************
+PowerShell transcript start
+Start time: 20261129184616
+Configuration Name: 
+$ErrorActionPreference='Stop'
+$source=Get-Content -LiteralPath 'original supplied sketch' -Raw
+$match=[regex]::Match($source, '(?s)```cpp\r?\n(.*?)```')
+if (-not $match.Success) { throw 'Sketch fence not found' }
+$sketchDir='firmware/PixMob_Light_Rig'
+$buildDir='build/PixMob_Light_Rig'
+New-Item -ItemType Directory -Path $sketchDir,$buildDir -Force | Out-Null
+$sketchPath=Join-Path $sketchDir 'PixMob_Light_Rig.ino'
+if (Test-Path -LiteralPath $sketchPath) { throw 'Unexpected existing sketch; preserve before replacement' }
+[IO.File]::WriteAllText($sketchPath,$match.Groups[1].Value,[Text.UTF8Encoding]::new($false))
+$written=[IO.File]::ReadAllText($sketchPath)
+if ($written -cne $match.Groups[1].Value) { throw 'Sketch mismatch' }
+$cliPath='arduino-cli'
+$compileLog='logs/arduino-compile-' + (Get-Date -Format 'yyyyMMdd-HHmmss') + '.log'
+Start-Transcript -LiteralPath $compileLog | Out-Null
+try {
+& $cliPath compile --fqbn arduino:avr:mega:cpu=atmega2560 --output-dir $buildDir $sketchDir
+if ($LASTEXITCODE -ne 0) { throw "Compilation failed: $LASTEXITCODE" }
+Write-Output "COMPILE_LOG=$compileLog"
+Get-FileHash -LiteralPath $sketchPath -Algorithm SHA256
+Get-ChildItem -LiteralPath $buildDir | Select-Object Name,Length
+} finally { Stop-Transcript | Out-Null }
+**********************
+
+COMPILE_LOG=logs/arduino-compile-20261129-184616.log
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          03A76E21DD24D96861F1FC90AC6E2A55D176D70CB05C33D6C9E1B1BB696748C5       firmware/Pix…
+
+Name   : PixMob_Light_Rig.ino.eep
+Length : 13
+
+
+Name   : PixMob_Light_Rig.ino.elf
+Length : 77268
+
+
+Name   : PixMob_Light_Rig.ino.hex
+Length : 26331
+
+
+Name   : PixMob_Light_Rig.ino.with_bootloader.bin
+Length : 261406
+
+
+Name   : PixMob_Light_Rig.ino.with_bootloader.hex
+Length : 46264
+
+**********************
+PowerShell transcript end
+End time: 20261129184619
+**********************

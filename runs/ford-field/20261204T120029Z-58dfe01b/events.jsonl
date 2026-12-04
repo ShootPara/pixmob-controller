@@ -1,0 +1,18 @@
+{"utc": "2026-12-04T12:09:13.634352+00:00", "host_ns": 862122093000000, "event": "armed", "trial": "b8ad6a5a686d"}
+{"utc": "2026-12-04T12:09:15.654809+00:00", "host_ns": 862124125000000, "event": "dispatch", "trial": "b8ad6a5a686d"}
+{"utc": "2026-12-04T12:09:22.569057+00:00", "host_ns": 862131031000000, "event": "committed", "trial": "b8ad6a5a686d"}
+{"utc": "2026-12-04T12:09:22.590346+00:00", "host_ns": 862131046000000, "event": "armed", "trial": "c1f66c389ef6"}
+{"utc": "2026-12-04T12:09:24.600886+00:00", "host_ns": 862133062000000, "event": "interrupted", "trial": "c1f66c389ef6"}
+{"utc": "2026-12-04T12:09:24.601883+00:00", "host_ns": 862133062000000, "event": "session_error", "trial": null, "error": "RuntimeError", "detail": "Missing dark baseline; restore observed starting state"}
+{"utc": "2026-12-04T12:09:49.764088+00:00", "host_ns": 862158234000000, "event": "armed", "trial": "20c18cde54b2"}
+{"utc": "2026-12-04T12:09:51.780874+00:00", "host_ns": 862160250000000, "event": "interrupted", "trial": "20c18cde54b2"}
+{"utc": "2026-12-04T12:09:51.781875+00:00", "host_ns": 862160250000000, "event": "session_error", "trial": null, "error": "RuntimeError", "detail": "Missing dark baseline; restore observed starting state"}
+{"utc": "2026-12-04T12:10:11.469797+00:00", "host_ns": 862179937000000, "event": "armed", "trial": "3cb569f0263c"}
+{"utc": "2026-12-04T12:10:13.993716+00:00", "host_ns": 862182453000000, "event": "sham", "trial": "3cb569f0263c"}
+{"utc": "2026-12-04T12:10:20.282665+00:00", "host_ns": 862188750000000, "event": "committed", "trial": "3cb569f0263c"}
+{"utc": "2026-12-04T12:10:20.302778+00:00", "host_ns": 862188765000000, "event": "armed", "trial": "2e279efb6453"}
+{"utc": "2026-12-04T12:10:22.812621+00:00", "host_ns": 862191281000000, "event": "dispatch", "trial": "2e279efb6453"}
+{"utc": "2026-12-04T12:10:29.736356+00:00", "host_ns": 862198203000000, "event": "committed", "trial": "2e279efb6453"}
+{"utc": "2026-12-04T12:10:29.761992+00:00", "host_ns": 862198218000000, "event": "armed", "trial": "60c1d10f9714"}
+{"utc": "2026-12-04T12:10:32.280023+00:00", "host_ns": 862200750000000, "event": "dispatch", "trial": "60c1d10f9714"}
+{"utc": "2026-12-04T12:10:39.195242+00:00", "host_ns": 862207656000000, "event": "committed", "trial": "60c1d10f9714"}

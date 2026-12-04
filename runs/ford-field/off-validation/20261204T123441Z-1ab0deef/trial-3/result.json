@@ -1,0 +1,19 @@
+{
+  "index": 3,
+  "action": "sham",
+  "pre": {
+    "red": 40,
+    "dark": 0,
+    "count": 40,
+    "steady_red": true,
+    "steady_dark": false
+  },
+  "post": {
+    "red": 40,
+    "dark": 0,
+    "count": 40,
+    "steady_red": true,
+    "steady_dark": false
+  },
+  "correct": true
+}

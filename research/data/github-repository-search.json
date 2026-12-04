@@ -1,0 +1,663 @@
+{
+  "total_count": 63,
+  "incomplete_results": false,
+  "items": [
+    {
+      "full_name": "danielweidman/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering",
+      "description": "Hacking the PixMob infrared (and now also RF!) protocol to enable control of PixMob wristbands at home.",
+      "default_branch": "main",
+      "pushed_at": "2026-02-06T04:19:57Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "danielweidman/flipper-pixmob-ir-codes",
+      "html_url": "https://github.com/danielweidman/flipper-pixmob-ir-codes",
+      "description": "Control your PixMob wristbands at home with a Flipper Zero",
+      "default_branch": "main",
+      "pushed_at": "2026-06-14T15:01:58Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "jamesw343/PixMob_IR",
+      "html_url": "https://github.com/jamesw343/PixMob_IR",
+      "description": "PixMob IR Reverse Engineering",
+      "default_branch": "master",
+      "pushed_at": "2025-01-22T07:32:29Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "HFO4/pixmob-web-controller",
+      "html_url": "https://github.com/HFO4/pixmob-web-controller",
+      "description": "Controller your Pixmob IR band using Web UI and IR Blaster on your phone.",
+      "default_branch": "master",
+      "pushed_at": "2024-03-24T14:42:00Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "yeokm1/ndp2019-wristband-teardown",
+      "html_url": "https://github.com/yeokm1/ndp2019-wristband-teardown",
+      "description": "Tear-down effort of the Pixmob wristband used in NDP2019.",
+      "default_branch": "master",
+      "pushed_at": "2019-08-05T13:36:14Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "MustBeArt/PIXMOB-reversing",
+      "html_url": "https://github.com/MustBeArt/PIXMOB-reversing",
+      "description": "Work to reverse engineer PIXMOB BLE LED bracelets",
+      "default_branch": "master",
+      "pushed_at": "2018-03-05T13:25:43Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "yeokm1/reverse-engineering-ndp2016-wristband",
+      "html_url": "https://github.com/yeokm1/reverse-engineering-ndp2016-wristband",
+      "description": "Schematics of the reverse engineered Pixmob wristband used in NDP2016. Sample IR brute-force code is available but has not been fully tested in practice.",
+      "default_branch": "master",
+      "pushed_at": "2016-09-01T02:42:37Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "drneox/pixmob-music-rhythm",
+      "html_url": "https://github.com/drneox/pixmob-music-rhythm",
+      "description": "project for sync your PixMob wristbands with the music",
+      "default_branch": "main",
+      "pushed_at": "2022-12-13T22:22:16Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "sueppchen/PixMob_waveband",
+      "html_url": "https://github.com/sueppchen/PixMob_waveband",
+      "description": "reverse engineering pixmob RF enabled waveband",
+      "default_branch": "main",
+      "pushed_at": "2024-06-10T21:17:21Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "weeknds/pixmob-wave2-flipper-zero",
+      "html_url": "https://github.com/weeknds/pixmob-wave2-flipper-zero",
+      "description": "Control PixMob Wave2 / Waveband 2 RF LED wristbands with a Flipper Zero — ready-to-use 868.415 MHz Sub-GHz files, 20 colors and a persistent OFF, no external radio module.",
+      "default_branch": "main",
+      "pushed_at": "2026-08-10T01:33:11Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "cra0/Pixmob-IR-Reversing",
+      "html_url": "https://github.com/cra0/Pixmob-IR-Reversing",
+      "description": "Research into Pixmob's IR LED concert bracelets",
+      "default_branch": "master",
+      "pushed_at": "2025-01-31T12:00:29Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+      "html_url": "https://github.com/MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+      "description": "\"If I have seen further, it is by standing on the shoulders of Giants.\" - Sir Isaac Newton",
+      "default_branch": "main",
+      "pushed_at": "2024-06-03T02:56:44Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "wouterdedroog/pixxy",
+      "html_url": "https://github.com/wouterdedroog/pixxy",
+      "description": "Pixxy is a RP-Pico&MicroPython based remote control for PixMob bracelets.",
+      "default_branch": "main",
+      "pushed_at": "2024-10-06T19:02:25Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "cja1/PixMob-Arduino-IR-Transmitter",
+      "html_url": "https://github.com/cja1/PixMob-Arduino-IR-Transmitter",
+      "description": "PixMob Arduino IR Transmitter",
+      "default_branch": "main",
+      "pushed_at": "2024-09-22T08:23:24Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "lucasbustamante/Pixmob",
+      "html_url": "https://github.com/lucasbustamante/Pixmob",
+      "description": "Controlador arduino do PIXMOB (coldplay)",
+      "default_branch": "main",
+      "pushed_at": "2023-12-12T03:59:37Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "bharvey88/esphome-pixmob",
+      "html_url": "https://github.com/bharvey88/esphome-pixmob",
+      "description": "Control PixMob RF wristbands from ESPHome as a Home Assistant RGB light",
+      "default_branch": "main",
+      "pushed_at": "2026-09-01T23:20:37Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other",
+        "url": null
+      }
+    },
+    {
+      "full_name": "hardikmer/pixmob-bracelet-controller",
+      "html_url": "https://github.com/hardikmer/pixmob-bracelet-controller",
+      "description": "Collection of IR codes for controlling PixMob bracelets or PixMob band or concert band. This repository includes a variety of pre-tested color effects and patterns, optimized for easy integration with IR remote control apps like irplus. Perfect for lighting enthusiasts, event organizers, and developers working with PixMob devices.",
+      "default_branch": "main",
+      "pushed_at": "2025-01-27T16:08:31Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "NicolasBonnin/pixmob-ir-reverse-engineering",
+      "html_url": "https://github.com/NicolasBonnin/pixmob-ir-reverse-engineering",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2022-12-20T03:47:11Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "s-v-x/pixmob_wristband_music",
+      "html_url": "https://github.com/s-v-x/pixmob_wristband_music",
+      "description": "Project designed to control and customize PixMob wristbands, popular at concerts of Coldplay, Taylor Swift (Eras Tour), and Karol G with Arduino and ELEGOO components. This code allows you to modify the lighting patterns, colors, and timing of the wristbands, creating a personalized visual experience.",
+      "default_branch": "main",
+      "pushed_at": "2025-06-11T12:45:18Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "kev1nl1u/PixMobCTRL",
+      "html_url": "https://github.com/kev1nl1u/PixMobCTRL",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2025-11-12T08:23:36Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "mateussc12/PixMob_tetris_song",
+      "html_url": "https://github.com/mateussc12/PixMob_tetris_song",
+      "description": "C Code controls a PixMob bracelet with tetris music",
+      "default_branch": "main",
+      "pushed_at": "2023-04-01T17:10:20Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "jdeeduk/ESP32-Pixmob-IR-Audiosync",
+      "html_url": "https://github.com/jdeeduk/ESP32-Pixmob-IR-Audiosync",
+      "description": "ESP32 Pixmob LED IR controller with Bluetooth compatablilty ",
+      "default_branch": "main",
+      "pushed_at": "2025-09-27T10:59:08Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      }
+    },
+    {
+      "full_name": "billsomen/coding_test.pixmob",
+      "html_url": "https://github.com/billsomen/coding_test.pixmob",
+      "description": null,
+      "default_branch": "master",
+      "pushed_at": "2020-08-20T19:44:12Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "nitinakash1989/pixmob",
+      "html_url": "https://github.com/nitinakash1989/pixmob",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2022-02-16T22:54:32Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "dougpix/pixmobile",
+      "html_url": "https://github.com/dougpix/pixmobile",
+      "description": null,
+      "default_branch": "master",
+      "pushed_at": "2016-05-02T19:44:07Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "arpitpardesi/PixMobController",
+      "html_url": "https://github.com/arpitpardesi/PixMobController",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2025-06-15T18:31:49Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "MeghanaSrinivas98/pixmob-devops",
+      "html_url": "https://github.com/MeghanaSrinivas98/pixmob-devops",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2022-03-11T18:51:42Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "homerkay1/pixmob_for_phone",
+      "html_url": "https://github.com/homerkay1/pixmob_for_phone",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2024-02-14T05:00:10Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "Guus245/pixmob-rf-controller",
+      "html_url": "https://github.com/Guus245/pixmob-rf-controller",
+      "description": "Control PixMob Waveband 4 gen2 (868 MHz) wristbands via HackRF or ESP32+CC1101 — with full RF protocol documentation and brute-force discovery tools",
+      "default_branch": "main",
+      "pushed_at": "2026-05-27T20:04:54Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "xfapeh/PixMob-MIDI",
+      "html_url": "https://github.com/xfapeh/PixMob-MIDI",
+      "description": "Controlling PixMob wristbands with MIDI via Arduino",
+      "default_branch": "main",
+      "pushed_at": "2024-08-24T16:12:21Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "GPL-3.0",
+        "name": "GNU General Public License v3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      }
+    },
+    {
+      "full_name": "jvtsp/Arduino_Nodemcu_pixmob",
+      "html_url": "https://github.com/jvtsp/Arduino_Nodemcu_pixmob",
+      "description": null,
+      "default_branch": "master",
+      "pushed_at": "2022-12-05T23:46:30Z",
+      "fork": false,
+      "archived": true
+    },
+    {
+      "full_name": "sean1983/Pi_Py_Ir",
+      "html_url": "https://github.com/sean1983/Pi_Py_Ir",
+      "description": "Pi Py IR - Pixmob Raspberry Pi IR Transmitter",
+      "default_branch": "main",
+      "pushed_at": "2024-09-19T22:07:06Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero",
+      "html_url": "https://github.com/MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero",
+      "description": "Reverse engineering is so easy a Swiftie can do it",
+      "default_branch": "main",
+      "pushed_at": "2024-06-03T03:28:52Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "settwi/infrared-kernel-blaster",
+      "html_url": "https://github.com/settwi/infrared-kernel-blaster",
+      "description": "Linux kernel module to blast out arbitrary data over a 38 kHz infrared signal on a Raspberry Pi (BCM2835 only...for now). Supposed to be for pixmob bracelets. ",
+      "default_branch": "main",
+      "pushed_at": "2023-07-07T05:11:35Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "zaiboo786/pixmob-ui",
+      "html_url": "https://github.com/zaiboo786/pixmob-ui",
+      "description": "pixmob-ui",
+      "default_branch": "main",
+      "pushed_at": "2025-07-01T08:20:02Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "KalleLan/PixmobOhjaus",
+      "html_url": "https://github.com/KalleLan/PixmobOhjaus",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2026-10-02T09:55:01Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "jfigge/pixuno",
+      "html_url": "https://github.com/jfigge/pixuno",
+      "description": "Pixmob replacement board",
+      "default_branch": "main",
+      "pushed_at": "2024-09-10T01:02:16Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "jugozubo/pixmobV2",
+      "html_url": "https://github.com/jugozubo/pixmobV2",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2026-04-30T15:53:59Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "pzl233/pixmob",
+      "html_url": "https://github.com/pzl233/pixmob",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2026-05-16T05:32:00Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "denizkoekden/pixmob2mqtt",
+      "html_url": "https://github.com/denizkoekden/pixmob2mqtt",
+      "description": "Takes common .ir-Files and sends them to Pixmob-IR-Bracelets via Tasmota IR Devices",
+      "default_branch": "main",
+      "pushed_at": "2026-02-10T11:21:20Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "PlastiBots/PixmobLEDWristBandControl",
+      "html_url": "https://github.com/PlastiBots/PixmobLEDWristBandControl",
+      "description": "Modified to allow control of Pixmob LED wristbands using a M5StickC Plus or similar ESP32",
+      "default_branch": "main",
+      "pushed_at": "2025-07-23T10:17:55Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "Leery2495/PixMob",
+      "html_url": "https://github.com/Leery2495/PixMob",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2024-10-26T16:08:51Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "Atomik31/Pixmob-live",
+      "html_url": "https://github.com/Atomik31/Pixmob-live",
+      "description": "Contrôle en temps réel de bracelets PixMob Wave2 (868 MHz) via une interface web, à partir d'un Flipper Zero couplé à une XIAO ESP32-S3.",
+      "default_branch": "main",
+      "pushed_at": "2026-07-25T19:12:52Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "lescai/pixmob-playground",
+      "html_url": "https://github.com/lescai/pixmob-playground",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2026-11-24T22:52:46Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "waterwolf1337/pixmob_controller",
+      "html_url": "https://github.com/waterwolf1337/pixmob_controller",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2024-10-14T18:20:17Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "pieza/pixmob-controller",
+      "html_url": "https://github.com/pieza/pixmob-controller",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2025-12-28T03:30:07Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "LiminalEcho/pixmob-camarita-bad-bunny",
+      "html_url": "https://github.com/LiminalEcho/pixmob-camarita-bad-bunny",
+      "description": "Control your PixMob DTMF camera/badge from the Bad Bunny concert using an Android phone with IR blaster. irplus file included.",
+      "default_branch": "main",
+      "pushed_at": "2026-06-21T20:18:41Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "NOASSERTION",
+        "name": "Other",
+        "url": null
+      }
+    },
+    {
+      "full_name": "ximloke/pixmob-studio",
+      "html_url": "https://github.com/ximloke/pixmob-studio",
+      "description": "Lighting console and ESP32 firmware for PixMob wristbands (IR + RF)",
+      "default_branch": "main",
+      "pushed_at": "2026-11-26T03:00:46Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "chungtyler/pixmob-ir-mod",
+      "html_url": "https://github.com/chungtyler/pixmob-ir-mod",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2025-07-26T02:19:28Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "jamesgabriel8917/Projeto_pixmob",
+      "html_url": "https://github.com/jamesgabriel8917/Projeto_pixmob",
+      "description": null,
+      "default_branch": "master",
+      "pushed_at": "2023-03-30T01:26:43Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "ttothebrown/pixmob-led-sync",
+      "html_url": "https://github.com/ttothebrown/pixmob-led-sync",
+      "description": "Arduino code to program an ESP32 to mimic the colors of a pixmob wristband",
+      "default_branch": "main",
+      "pushed_at": "2024-10-29T18:27:08Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "jackdevonshire/PixMob-Coldplay",
+      "html_url": "https://github.com/jackdevonshire/PixMob-Coldplay",
+      "description": "Easily control your PIXMOB Coldplay concert bracelets with a Broadlink RM4 Pro. Create your own light shows and sequences",
+      "default_branch": "master",
+      "pushed_at": "2025-09-10T16:19:54Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "xv0rtex/bb-pixmob-home",
+      "html_url": "https://github.com/xv0rtex/bb-pixmob-home",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2026-10-10T19:27:26Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "RikyUnreal/pixmob-homeassistant-broadlink",
+      "html_url": "https://github.com/RikyUnreal/pixmob-homeassistant-broadlink",
+      "description": "Control PixMob X2 (IR) LED wristbands from Home Assistant with a Broadlink IR blaster. Made with Claude.",
+      "default_branch": "main",
+      "pushed_at": "2026-11-24T01:58:55Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "SquallLHeart/PixMob_Receiver",
+      "html_url": "https://github.com/SquallLHeart/PixMob_Receiver",
+      "description": "Test to make a WLED able to react to Pixmob IR signals used in event spaces",
+      "default_branch": "main",
+      "pushed_at": "2026-10-07T20:56:01Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "goldeye1972/Tiny-PixMob-IR",
+      "html_url": "https://github.com/goldeye1972/Tiny-PixMob-IR",
+      "description": "megatinycore用のPixMob_IRライブラリ",
+      "default_branch": "main",
+      "pushed_at": "2025-05-30T04:47:39Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "flaaaashly/pixmob-android-controller",
+      "html_url": "https://github.com/flaaaashly/pixmob-android-controller",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2026-11-09T12:26:31Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    },
+    {
+      "full_name": "gijsn/esp32_pixmob_tx",
+      "html_url": "https://github.com/gijsn/esp32_pixmob_tx",
+      "description": null,
+      "default_branch": "master",
+      "pushed_at": "2024-12-01T14:58:37Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "flane12/Resusitate-Bad-Bunny-DtMF-pixmob",
+      "html_url": "https://github.com/flane12/Resusitate-Bad-Bunny-DtMF-pixmob",
+      "description": "PixMob wristband from Bad Bunny’s DTmf World Tour 2026 (model B‑1‑RGB‑100‑AA‑0‑2).",
+      "default_branch": "main",
+      "pushed_at": "2026-03-24T00:50:27Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "My5t3r10us/rf-light-pixmob-waveband",
+      "html_url": "https://github.com/My5t3r10us/rf-light-pixmob-waveband",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2026-07-21T21:44:01Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "Stochy/PixMob-Custom-Wristband-Files",
+      "html_url": "https://github.com/Stochy/PixMob-Custom-Wristband-Files",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2025-09-13T02:36:16Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "arboledaLeon/esp32-oled-control-remoto-vumetro-pixmob",
+      "html_url": "https://github.com/arboledaLeon/esp32-oled-control-remoto-vumetro-pixmob",
+      "description": "ESP32 con pantalla OLED multimodo (reloj, scroll, iconos, PBM, vumetro) controlada por IR, mas manilla Pixmob (MicroPython)",
+      "default_branch": "master",
+      "pushed_at": "2026-07-28T09:59:42Z",
+      "fork": false,
+      "archived": false
+    },
+    {
+      "full_name": "SkyThes/PixMob-bracelet-ESP32-C6-Controller",
+      "html_url": "https://github.com/SkyThes/PixMob-bracelet-ESP32-C6-Controller",
+      "description": null,
+      "default_branch": "main",
+      "pushed_at": "2026-06-01T07:33:06Z",
+      "fork": false,
+      "archived": false,
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License",
+        "url": "https://api.github.com/licenses/mit"
+      }
+    }
+  ]
+}

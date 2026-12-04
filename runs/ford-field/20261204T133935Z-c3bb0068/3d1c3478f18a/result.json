@@ -1,0 +1,299 @@
+{
+  "id": "3d1c3478f18a",
+  "cue": "alternate-400ms",
+  "sham": false,
+  "hz": 915000000,
+  "duration_s": 2.8499,
+  "fixture_sha256": "6499670cb3bf1449013f331fb74c1bc871fad08c88d8c55f83d937fa4c8ed738",
+  "expected": [
+    "red",
+    "blue",
+    "red",
+    "blue",
+    "red",
+    "blue",
+    "red",
+    "blue"
+  ],
+  "spacing_us": 400000,
+  "valid": true,
+  "hit": true,
+  "colors": [
+    "blue",
+    "red"
+  ],
+  "peak_clear": 305,
+  "ordered_sequence": true,
+  "multi_sample_sequence": true,
+  "evidence": {
+    "timing": {
+      "path": "3d1c3478f18a/timing.json",
+      "sha256": "5de299037ab89c6636acedb49086e6643fcef42a26fa5c19604fdcec976c4cfc"
+    },
+    "optical": {
+      "path": "3d1c3478f18a/optical.csv",
+      "sha256": "e161e2c7c09d8202fa2a9d77b131bae5ec6ba31f22fe0b93b6d6787605344eb4"
+    },
+    "playback": {
+      "path": "3d1c3478f18a/playback.json",
+      "sha256": "8e601364d2b17bfc3d2b6467e8384c6c3e3e6bb498221d5eb9ef0e5d543d8616"
+    },
+    "off_playback": {
+      "path": "3d1c3478f18a/off-playback.json",
+      "sha256": "bf0b9f93bf6f6dc4fc041524c8bbbd0bf0e15d86587fa6d25b1f9f6a0a8ab875"
+    }
+  },
+  "longest_run": {
+    "red": 8,
+    "green": 0,
+    "blue": 49,
+    "white": 0
+  },
+  "dark": false,
+  "board_interval_median_ms": 50.0,
+  "board_interval_max_ms": 51,
+  "pre_count": 40,
+  "post_count": 117,
+  "dispatch_ns": 867587250000000,
+  "observed_runs": [
+    {
+      "color": "red",
+      "samples": 8,
+      "first_seq": 562,
+      "last_seq": 569,
+      "first_tick_ms": 28163,
+      "last_tick_ms": 28513
+    },
+    {
+      "color": "blue",
+      "samples": 8,
+      "first_seq": 570,
+      "last_seq": 577,
+      "first_tick_ms": 28563,
+      "last_tick_ms": 28913
+    },
+    {
+      "color": "red",
+      "samples": 8,
+      "first_seq": 578,
+      "last_seq": 585,
+      "first_tick_ms": 28963,
+      "last_tick_ms": 29314
+    },
+    {
+      "color": "blue",
+      "samples": 8,
+      "first_seq": 586,
+      "last_seq": 593,
+      "first_tick_ms": 29364,
+      "last_tick_ms": 29714
+    },
+    {
+      "color": "red",
+      "samples": 8,
+      "first_seq": 594,
+      "last_seq": 601,
+      "first_tick_ms": 29764,
+      "last_tick_ms": 30114
+    },
+    {
+      "color": "blue",
+      "samples": 8,
+      "first_seq": 602,
+      "last_seq": 609,
+      "first_tick_ms": 30164,
+      "last_tick_ms": 30514
+    },
+    {
+      "color": "red",
+      "samples": 8,
+      "first_seq": 610,
+      "last_seq": 617,
+      "first_tick_ms": 30564,
+      "last_tick_ms": 30914
+    },
+    {
+      "color": "blue",
+      "samples": 49,
+      "first_seq": 618,
+      "last_seq": 666,
+      "first_tick_ms": 30964,
+      "last_tick_ms": 33366
+    }
+  ],
+  "steps": [
+    {
+      "index": 1,
+      "expected_color": "red",
+      "nominal_frame_start_us": 0,
+      "qualified": true,
+      "confident_samples": 8,
+      "observed_color": "red",
+      "onset_bracket_board_ms": [
+        28113,
+        28163
+      ],
+      "expected_from_onset_ms": 0.0,
+      "timing_matches_onset": true,
+      "transition_gap": [],
+      "transition_gap_eligible": true,
+      "within_playback_window": true
+    },
+    {
+      "index": 2,
+      "expected_color": "blue",
+      "nominal_frame_start_us": 400000,
+      "qualified": true,
+      "confident_samples": 8,
+      "observed_color": "blue",
+      "onset_bracket_board_ms": [
+        28513,
+        28563
+      ],
+      "expected_from_onset_ms": 400.0,
+      "timing_matches_onset": true,
+      "transition_gap": [],
+      "transition_gap_eligible": true,
+      "within_playback_window": true,
+      "interval_since_previous_onset_ms": [
+        350,
+        450
+      ]
+    },
+    {
+      "index": 3,
+      "expected_color": "red",
+      "nominal_frame_start_us": 800000,
+      "qualified": true,
+      "confident_samples": 8,
+      "observed_color": "red",
+      "onset_bracket_board_ms": [
+        28913,
+        28963
+      ],
+      "expected_from_onset_ms": 800.0,
+      "timing_matches_onset": true,
+      "transition_gap": [],
+      "transition_gap_eligible": true,
+      "within_playback_window": true,
+      "interval_since_previous_onset_ms": [
+        350,
+        450
+      ]
+    },
+    {
+      "index": 4,
+      "expected_color": "blue",
+      "nominal_frame_start_us": 1200000,
+      "qualified": true,
+      "confident_samples": 8,
+      "observed_color": "blue",
+      "onset_bracket_board_ms": [
+        29314,
+        29364
+      ],
+      "expected_from_onset_ms": 1200.0,
+      "timing_matches_onset": true,
+      "transition_gap": [],
+      "transition_gap_eligible": true,
+      "within_playback_window": true,
+      "interval_since_previous_onset_ms": [
+        351,
+        451
+      ]
+    },
+    {
+      "index": 5,
+      "expected_color": "red",
+      "nominal_frame_start_us": 1600000,
+      "qualified": true,
+      "confident_samples": 8,
+      "observed_color": "red",
+      "onset_bracket_board_ms": [
+        29714,
+        29764
+      ],
+      "expected_from_onset_ms": 1600.0,
+      "timing_matches_onset": true,
+      "transition_gap": [],
+      "transition_gap_eligible": true,
+      "within_playback_window": true,
+      "interval_since_previous_onset_ms": [
+        350,
+        450
+      ]
+    },
+    {
+      "index": 6,
+      "expected_color": "blue",
+      "nominal_frame_start_us": 2000000,
+      "qualified": true,
+      "confident_samples": 8,
+      "observed_color": "blue",
+      "onset_bracket_board_ms": [
+        30114,
+        30164
+      ],
+      "expected_from_onset_ms": 2000.0,
+      "timing_matches_onset": true,
+      "transition_gap": [],
+      "transition_gap_eligible": true,
+      "within_playback_window": true,
+      "interval_since_previous_onset_ms": [
+        350,
+        450
+      ]
+    },
+    {
+      "index": 7,
+      "expected_color": "red",
+      "nominal_frame_start_us": 2400000,
+      "qualified": true,
+      "confident_samples": 8,
+      "observed_color": "red",
+      "onset_bracket_board_ms": [
+        30514,
+        30564
+      ],
+      "expected_from_onset_ms": 2400.0,
+      "timing_matches_onset": true,
+      "transition_gap": [],
+      "transition_gap_eligible": true,
+      "within_playback_window": true,
+      "interval_since_previous_onset_ms": [
+        350,
+        450
+      ]
+    },
+    {
+      "index": 8,
+      "expected_color": "blue",
+      "nominal_frame_start_us": 2800000,
+      "qualified": true,
+      "confident_samples": 49,
+      "observed_color": "blue",
+      "onset_bracket_board_ms": [
+        30914,
+        30964
+      ],
+      "expected_from_onset_ms": 2800.0,
+      "timing_matches_onset": true,
+      "transition_gap": [],
+      "transition_gap_eligible": true,
+      "within_playback_window": true,
+      "interval_since_previous_onset_ms": [
+        350,
+        450
+      ]
+    }
+  ],
+  "qualified_steps": 8,
+  "multi_sample_steps": 8,
+  "qualified_transitions": 7,
+  "observed_spacing_median_ms": 400,
+  "common_onset_interval_board_ms": [
+    28113,
+    28163
+  ],
+  "ends_blue": true
+}

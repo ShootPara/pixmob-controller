@@ -1,0 +1,57 @@
+{
+  "log_path": "logs/light-rig-serial-20261130T212917248Z.log",
+  "startup_success": true,
+  "gain_banner": [
+    "# PixMob optical bench test; fixed gain 64x"
+  ],
+  "integration": [
+    "# actual_integration_ms=11.12"
+  ],
+  "sensor_error": false,
+  "csv_header_line": 9,
+  "valid_rows_after_header": 468,
+  "invalid_complete_rows_after_header": [],
+  "incomplete_final_line": true,
+  "state_medians": [
+    {
+      "state": "DARK",
+      "count": 117,
+      "red": 1.0,
+      "green": 1.0,
+      "blue": 1.0,
+      "clear": 3.0
+    },
+    {
+      "state": "RED",
+      "count": 117,
+      "red": 21.0,
+      "green": 2.0,
+      "blue": 3.0,
+      "clear": 23.0
+    },
+    {
+      "state": "GREEN",
+      "count": 78,
+      "red": 13.0,
+      "green": 85.0,
+      "blue": 35.0,
+      "clear": 105.0
+    },
+    {
+      "state": "BLUE",
+      "count": 78,
+      "red": 3.0,
+      "green": 26.0,
+      "blue": 83.0,
+      "clear": 102.0
+    },
+    {
+      "state": "WHITE",
+      "count": 78,
+      "red": 157.0,
+      "green": 217.0,
+      "blue": 240.0,
+      "clear": 523.0
+    }
+  ]
+}

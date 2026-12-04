@@ -1,0 +1,20 @@
+{
+  "valid": true,
+  "peak_clear": 371,
+  "longest_run": {
+    "red": 21,
+    "green": 0,
+    "blue": 0,
+    "white": 0
+  },
+  "colors": [
+    "red"
+  ],
+  "pre_count": 40,
+  "post_count": 120,
+  "id": "969b0aeb9dff",
+  "sham": false,
+  "hz": 915000000,
+  "expected": "red",
+  "hit": true
+}

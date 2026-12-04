@@ -1,0 +1,60 @@
+[
+  {
+    "valid": true,
+    "peak_clear": 3,
+    "longest_run": {
+      "red": 0,
+      "green": 0,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [],
+    "pre_count": 40,
+    "post_count": 125,
+    "id": "f10e6a2f1510",
+    "sham": true,
+    "hz": 915000000,
+    "expected": "green",
+    "hit": false
+  },
+  {
+    "valid": true,
+    "peak_clear": 198,
+    "longest_run": {
+      "red": 0,
+      "green": 113,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [
+      "green"
+    ],
+    "pre_count": 40,
+    "post_count": 126,
+    "id": "189c90a87050",
+    "sham": false,
+    "hz": 915000000,
+    "expected": "green",
+    "hit": true
+  },
+  {
+    "valid": true,
+    "peak_clear": 197,
+    "longest_run": {
+      "red": 0,
+      "green": 113,
+      "blue": 0,
+      "white": 0
+    },
+    "colors": [
+      "green"
+    ],
+    "pre_count": 41,
+    "post_count": 125,
+    "id": "62044b2e6636",
+    "sham": false,
+    "hz": 915000000,
+    "expected": "green",
+    "hit": true
+  }
+]

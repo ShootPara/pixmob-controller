@@ -1,0 +1,14 @@
+{
+  "stage": "blind",
+  "name": "sham",
+  "dispatch_ns": 864937765000000,
+  "corrected": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "n": 30,
+  "clear_max": 3,
+  "clear_min": 3,
+  "passed": true
+}

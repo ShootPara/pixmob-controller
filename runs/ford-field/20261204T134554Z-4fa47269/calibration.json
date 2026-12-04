@@ -1,0 +1,452 @@
+{
+  "passed": true,
+  "info": "INFO,PIXMOB_RIG_V1,gain=64,integration_ms=11.12,interval_ms=50,sensor_ok=1",
+  "centroids": {
+    "DARK": {
+      "red": 1,
+      "green": 1,
+      "blue": 1,
+      "clear": 3
+    },
+    "RED": {
+      "red": 22,
+      "green": 3,
+      "blue": 4,
+      "clear": 25
+    },
+    "GREEN": {
+      "red": 13,
+      "green": 92,
+      "blue": 37,
+      "clear": 104
+    },
+    "BLUE": {
+      "red": 4,
+      "green": 28,
+      "blue": 87,
+      "clear": 104
+    },
+    "WHITE": {
+      "red": 178.0,
+      "green": 254.0,
+      "blue": 277.0,
+      "clear": 575.0
+    }
+  },
+  "dark_threshold": 9,
+  "dark_mad": 0,
+  "blind_checks": [
+    {
+      "label": "DARK",
+      "median_prediction": "DARK",
+      "correct_fraction": 1.0
+    },
+    {
+      "label": "GREEN",
+      "median_prediction": "GREEN",
+      "correct_fraction": 1.0
+    },
+    {
+      "label": "RED",
+      "median_prediction": "RED",
+      "correct_fraction": 1.0
+    },
+    {
+      "label": "WHITE",
+      "median_prediction": "WHITE",
+      "correct_fraction": 1.0
+    },
+    {
+      "label": "BLUE",
+      "median_prediction": "BLUE",
+      "correct_fraction": 1.0
+    }
+  ],
+  "clipping": false,
+  "phases": [
+    {
+      "label": "DARK",
+      "held_out": false,
+      "first_seq": 27,
+      "last_seq": 625,
+      "median": {
+        "red": 1,
+        "green": 1,
+        "blue": 1,
+        "clear": 3
+      }
+    },
+    {
+      "label": "RED",
+      "held_out": false,
+      "first_seq": 627,
+      "last_seq": 665,
+      "median": {
+        "red": 23,
+        "green": 3,
+        "blue": 3,
+        "clear": 25
+      }
+    },
+    {
+      "label": "GREEN",
+      "held_out": false,
+      "first_seq": 671,
+      "last_seq": 709,
+      "median": {
+        "red": 13,
+        "green": 92,
+        "blue": 37,
+        "clear": 104
+      }
+    },
+    {
+      "label": "BLUE",
+      "held_out": false,
+      "first_seq": 714,
+      "last_seq": 752,
+      "median": {
+        "red": 4,
+        "green": 28,
+        "blue": 87,
+        "clear": 104
+      }
+    },
+    {
+      "label": "BLUE",
+      "held_out": false,
+      "first_seq": 757,
+      "last_seq": 795,
+      "median": {
+        "red": 4,
+        "green": 28,
+        "blue": 87,
+        "clear": 104
+      }
+    },
+    {
+      "label": "GREEN",
+      "held_out": false,
+      "first_seq": 800,
+      "last_seq": 838,
+      "median": {
+        "red": 13,
+        "green": 92,
+        "blue": 37,
+        "clear": 104
+      }
+    },
+    {
+      "label": "BLUE",
+      "held_out": false,
+      "first_seq": 843,
+      "last_seq": 881,
+      "median": {
+        "red": 4,
+        "green": 28,
+        "blue": 87,
+        "clear": 104
+      }
+    },
+    {
+      "label": "GREEN",
+      "held_out": false,
+      "first_seq": 886,
+      "last_seq": 924,
+      "median": {
+        "red": 13,
+        "green": 92,
+        "blue": 37,
+        "clear": 104
+      }
+    },
+    {
+      "label": "WHITE",
+      "held_out": false,
+      "first_seq": 930,
+      "last_seq": 967,
+      "median": {
+        "red": 178.0,
+        "green": 255.0,
+        "blue": 277.0,
+        "clear": 575.0
+      }
+    },
+    {
+      "label": "WHITE",
+      "held_out": false,
+      "first_seq": 973,
+      "last_seq": 1011,
+      "median": {
+        "red": 178,
+        "green": 254,
+        "blue": 277,
+        "clear": 575
+      }
+    },
+    {
+      "label": "RED",
+      "held_out": false,
+      "first_seq": 1016,
+      "last_seq": 1054,
+      "median": {
+        "red": 23,
+        "green": 3,
+        "blue": 4,
+        "clear": 25
+      }
+    },
+    {
+      "label": "RED",
+      "held_out": false,
+      "first_seq": 1059,
+      "last_seq": 1097,
+      "median": {
+        "red": 22,
+        "green": 3,
+        "blue": 3,
+        "clear": 25
+      }
+    },
+    {
+      "label": "WHITE",
+      "held_out": false,
+      "first_seq": 1102,
+      "last_seq": 1140,
+      "median": {
+        "red": 178,
+        "green": 254,
+        "blue": 276,
+        "clear": 575
+      }
+    },
+    {
+      "label": "DARK",
+      "held_out": false,
+      "first_seq": 1144,
+      "last_seq": 1743,
+      "median": {
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0,
+        "clear": 3.0
+      }
+    },
+    {
+      "label": "DARK",
+      "held_out": true,
+      "first_seq": 1744,
+      "last_seq": 1783,
+      "median": {
+        "red": 1.0,
+        "green": 1.0,
+        "blue": 1.0,
+        "clear": 3.0
+      }
+    },
+    {
+      "label": "GREEN",
+      "held_out": true,
+      "first_seq": 1785,
+      "last_seq": 1823,
+      "median": {
+        "red": 13,
+        "green": 92,
+        "blue": 37,
+        "clear": 104
+      }
+    },
+    {
+      "label": "RED",
+      "held_out": true,
+      "first_seq": 1828,
+      "last_seq": 1866,
+      "median": {
+        "red": 22,
+        "green": 3,
+        "blue": 4,
+        "clear": 25
+      }
+    },
+    {
+      "label": "WHITE",
+      "held_out": true,
+      "first_seq": 1871,
+      "last_seq": 1909,
+      "median": {
+        "red": 178,
+        "green": 254,
+        "blue": 276,
+        "clear": 575
+      }
+    },
+    {
+      "label": "BLUE",
+      "held_out": true,
+      "first_seq": 1914,
+      "last_seq": 1952,
+      "median": {
+        "red": 4,
+        "green": 28,
+        "blue": 87,
+        "clear": 104
+      }
+    }
+  ],
+  "samples": 1956,
+  "median_interval_ms": 50,
+  "max_interval_ms": 51,
+  "marks": [
+    {
+      "id": "p0",
+      "seq": 27,
+      "board_ms": 1361,
+      "tx_ns": 865615140000000,
+      "rx_ns": 865615140000000
+    },
+    {
+      "id": "p1",
+      "seq": 626,
+      "board_ms": 31357,
+      "tx_ns": 865645140000000,
+      "rx_ns": 865645140000000
+    },
+    {
+      "id": "p2",
+      "seq": 669,
+      "board_ms": 33515,
+      "tx_ns": 865647296000000,
+      "rx_ns": 865647312000000
+    },
+    {
+      "id": "p3",
+      "seq": 713,
+      "board_ms": 35677,
+      "tx_ns": 865649468000000,
+      "rx_ns": 865649468000000
+    },
+    {
+      "id": "p4",
+      "seq": 756,
+      "board_ms": 37834,
+      "tx_ns": 865651625000000,
+      "rx_ns": 865651625000000
+    },
+    {
+      "id": "p5",
+      "seq": 799,
+      "board_ms": 39991,
+      "tx_ns": 865653781000000,
+      "rx_ns": 865653781000000
+    },
+    {
+      "id": "p6",
+      "seq": 842,
+      "board_ms": 42149,
+      "tx_ns": 865655937000000,
+      "rx_ns": 865655937000000
+    },
+    {
+      "id": "p7",
+      "seq": 885,
+      "board_ms": 44307,
+      "tx_ns": 865658093000000,
+      "rx_ns": 865658109000000
+    },
+    {
+      "id": "p8",
+      "seq": 928,
+      "board_ms": 46469,
+      "tx_ns": 865660265000000,
+      "rx_ns": 865660265000000
+    },
+    {
+      "id": "p9",
+      "seq": 972,
+      "board_ms": 48630,
+      "tx_ns": 865662421000000,
+      "rx_ns": 865662421000000
+    },
+    {
+      "id": "p10",
+      "seq": 1015,
+      "board_ms": 50788,
+      "tx_ns": 865664578000000,
+      "rx_ns": 865664578000000
+    },
+    {
+      "id": "p11",
+      "seq": 1058,
+      "board_ms": 52944,
+      "tx_ns": 865666734000000,
+      "rx_ns": 865666750000000
+    },
+    {
+      "id": "p12",
+      "seq": 1101,
+      "board_ms": 55102,
+      "tx_ns": 865668890000000,
+      "rx_ns": 865668906000000
+    },
+    {
+      "id": "p13",
+      "seq": 1144,
+      "board_ms": 57260,
+      "tx_ns": 865671062000000,
+      "rx_ns": 865671062000000
+    },
+    {
+      "id": "p14",
+      "seq": 1744,
+      "board_ms": 87251,
+      "tx_ns": 865701062000000,
+      "rx_ns": 865701062000000
+    },
+    {
+      "id": "p15",
+      "seq": 1784,
+      "board_ms": 89254,
+      "tx_ns": 865703062000000,
+      "rx_ns": 865703078000000
+    },
+    {
+      "id": "p16",
+      "seq": 1827,
+      "board_ms": 91415,
+      "tx_ns": 865705218000000,
+      "rx_ns": 865705234000000
+    },
+    {
+      "id": "p17",
+      "seq": 1870,
+      "board_ms": 93572,
+      "tx_ns": 865707390000000,
+      "rx_ns": 865707390000000
+    },
+    {
+      "id": "p18",
+      "seq": 1913,
+      "board_ms": 95730,
+      "tx_ns": 865709546000000,
+      "rx_ns": 865709546000000
+    },
+    {
+      "id": "end",
+      "seq": 1956,
+      "board_ms": 97887,
+      "tx_ns": 865711703000000,
+      "rx_ns": 865711703000000
+    }
+  ],
+  "clock_fit": {
+    "board_origin_ms": 1361,
+    "slope_ns_per_ms": 1000438.0483387567,
+    "intercept_ns": 865615135091849.9,
+    "max_roundtrip_ns": 16000000
+  },
+  "limitations": [
+    "Fixture-only LED calibration",
+    "Lid position not independently observed",
+    "Unpowered-wristband Flipper blank requires physical confirmation"
+  ]
+}

@@ -1,0 +1,97 @@
+#include <Wire.h>
+#include <Adafruit_APDS9960.h>
+
+Adafruit_APDS9960 sensor;
+
+// Each LED requires its own 330-ohm series resistor.
+const uint8_t LED_PINS[4] = {4, 5, 6, 7};
+const char *const STATE_NAMES[5] = {
+  "DARK", "RED", "GREEN", "BLUE", "WHITE"
+};
+
+const uint32_t STATE_MS = 2000;
+const uint32_t SAMPLE_MS = 50;
+const uint32_t SETTLE_MS = 50;
+
+uint8_t state = 0;
+uint32_t stateStarted = 0;
+uint32_t lastSample = 0;
+
+void applyState() {
+  for (uint8_t i = 0; i < 4; ++i) {
+    digitalWrite(LED_PINS[i], LOW);
+  }
+
+  if (state > 0) {
+    digitalWrite(LED_PINS[state - 1], HIGH);
+  }
+}
+
+void setup() {
+  for (uint8_t i = 0; i < 4; ++i) {
+    digitalWrite(LED_PINS[i], LOW);
+    pinMode(LED_PINS[i], OUTPUT);
+  }
+
+  Serial.begin(115200);
+
+  // Fixed 1x gain. The sensor/library rounds the requested 10 ms.
+  if (!sensor.begin(10, APDS9960_AGAIN_1X)) {
+    Serial.println(
+      F("ERROR: APDS9960 not found. Check VIN, GND, SDA20, SCL21.")
+    );
+
+    while (true) {
+      delay(1000);
+    }
+  }
+
+  sensor.enableGesture(false);
+  sensor.enableProximity(false);
+  sensor.enableColor(true);
+
+  Serial.println(F("# PixMob optical bench test; fixed gain 1x"));
+  Serial.print(F("# actual_integration_ms="));
+  Serial.println(sensor.getADCIntegrationTime(), 2);
+  Serial.println(F("milliseconds,state,red,green,blue,clear"));
+
+  applyState();
+  stateStarted = millis();
+  lastSample = stateStarted;
+}
+
+void loop() {
+  const uint32_t now = millis();
+
+  if (now - stateStarted >= STATE_MS) {
+    state = (state + 1) % 5;
+    applyState();
+    stateStarted = now;
+  }
+
+  // Skip readings immediately after changing the LEDs.
+  if (now - stateStarted < SETTLE_MS ||
+      now - lastSample < SAMPLE_MS) {
+    return;
+  }
+
+  if (!sensor.colorDataReady()) {
+    return;
+  }
+
+  uint16_t red, green, blue, clear;
+  sensor.getColorData(&red, &green, &blue, &clear);
+  lastSample = now;
+
+  Serial.print(now);
+  Serial.print(',');
+  Serial.print(STATE_NAMES[state]);
+  Serial.print(',');
+  Serial.print(red);
+  Serial.print(',');
+  Serial.print(green);
+  Serial.print(',');
+  Serial.print(blue);
+  Serial.print(',');
+  Serial.println(clear);
+}

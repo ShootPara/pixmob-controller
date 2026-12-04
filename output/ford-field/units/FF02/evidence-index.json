@@ -1,0 +1,2906 @@
+{
+  "unit": "FF02",
+  "paths_relative_to_project": true,
+  "artifacts": [
+    {
+      "path": "bench/__main__.py",
+      "sha256": "14274bee5bee885e6a836100969ddd5664bc6be4a18c45165e84957387ab0b9a"
+    },
+    {
+      "path": "bench/characterize.py",
+      "sha256": "f91275f22b55da18bf9445f79f1df94344a4a62bb394b6b51ab43ccce97b4b5d"
+    },
+    {
+      "path": "bench/colors.py",
+      "sha256": "b2e23603ccf15cc00c3b5d30098d901196f30e016fcd8e59ef72718fe3906e19"
+    },
+    {
+      "path": "bench/corpus.py",
+      "sha256": "1472152ec3ffd621b191b62db2b6fd3a611eaca85a07c65375985f21d2ae0da6"
+    },
+    {
+      "path": "bench/direct_groups.py",
+      "sha256": "27a983beb11cc722578bbdae7038b4bdd43a37296a3de35464ecfdf15c7756ed"
+    },
+    {
+      "path": "bench/effects.py",
+      "sha256": "59a936ec04328f53153198de612af8c2467cc65cbbfd5a789ab36c575aff6f5e"
+    },
+    {
+      "path": "bench/experiment.py",
+      "sha256": "2ac359b0a59933af2f0d7caa00d121ab5e5bf71211aeaccc127e278cc7ec17b5"
+    },
+    {
+      "path": "bench/flipper.py",
+      "sha256": "7d112a88791f8b76c58307304650a30ab2644d760e3d9270b69f16131e0916a3"
+    },
+    {
+      "path": "bench/idle_hold.py",
+      "sha256": "30d9b528fd77f8ebbb8a50567c959577f72f324d7d279089d2718ef8e24d46a7"
+    },
+    {
+      "path": "bench/live.py",
+      "sha256": "ee53ace7c74a4b99d5dab22a427bd77645641f612c664f1f7b22b74b12111771"
+    },
+    {
+      "path": "bench/off.py",
+      "sha256": "0be2a86de36fab61e1081b029835611baf560ca715ed186710e5a01a0aa5c5de"
+    },
+    {
+      "path": "bench/paired_groups.py",
+      "sha256": "e4cd90c34f172971c372c54097dcc16e1a046ba93a265e6567d1cdd88926ff2c"
+    },
+    {
+      "path": "bench/palette.py",
+      "sha256": "1efc84fb78fecf9915642fb7a7e68d68737b3a2f21a726b7df6f17d07ad1aaa6"
+    },
+    {
+      "path": "bench/panel.py",
+      "sha256": "96a464455d04727fe13aa54ee7707c8a54605d4990e06ce9173268f5152a0a95"
+    },
+    {
+      "path": "bench/panel_controller.py",
+      "sha256": "677f83e99f5e6ddbb5dd7a5bb091a2e0ed905772c3e6d33eabc7cdd0721b1e51"
+    },
+    {
+      "path": "bench/panel_cues.py",
+      "sha256": "f1c94b07bfcbef399b45811ad948dc04a54fdf709c017178d7ceea6283fbe95f"
+    },
+    {
+      "path": "bench/persistence.py",
+      "sha256": "394fdf7f7127a392e702a27aa6cf06eefac83bc5245bd9c3a2c10050bf9f1955"
+    },
+    {
+      "path": "bench/phases.py",
+      "sha256": "b294a3e6dc365c36b4652d5663832009dbfa3ccfb63c67e5eebe3d6a7ecd131b"
+    },
+    {
+      "path": "bench/plot_fonts.py",
+      "sha256": "b7e6f579e1ae065c4b845c0736f08a6492554af6dd0385e226c90e2d70cc0e4f"
+    },
+    {
+      "path": "bench/plot_sweep.py",
+      "sha256": "7c5b593fc93391dd12945edb3d13a0f84b926feee28198d43bffdeb990c28841"
+    },
+    {
+      "path": "bench/plot_switch.py",
+      "sha256": "fdd6abf570c3dc9b0cd9ac7590db5ecd171a23ae8a1ea8b9a1c7a0633ead3989"
+    },
+    {
+      "path": "bench/plot_timing.py",
+      "sha256": "4991fccf8eedbb1571a511016b582c1b2e199bfcb9440c6f3a0a4cb8a6ef589b"
+    },
+    {
+      "path": "bench/README.md",
+      "sha256": "8a4666689f5e94a2782421ac79f3cd5b93bf8050b1551b95e5f72c5d0a05941d"
+    },
+    {
+      "path": "bench/report.py",
+      "sha256": "eda505f20253c1ce7935993f1a2dddd56d2a9734382970c55bfd325bdeb82f0b"
+    },
+    {
+      "path": "bench/rig.py",
+      "sha256": "74e76e14330aee4003b21f7fee2c5d77da28a0de5152f7d36da37b1ed7b14139"
+    },
+    {
+      "path": "bench/sweep.py",
+      "sha256": "1401ef258db765c180e5bdbc6f6df7ee7a05ce21a31ffd37e54c56b4bb940303"
+    },
+    {
+      "path": "bench/sweep_analysis.py",
+      "sha256": "b8f23c56012a78f6fc54d6520388719a019f4bdd6fcabda9a29734c6f81cd292"
+    },
+    {
+      "path": "bench/switch_analysis.py",
+      "sha256": "8775429bd19c68de1284365440bf7bbef6de64f01463a11e27987a0a753ba532"
+    },
+    {
+      "path": "bench/switch_fixtures.py",
+      "sha256": "3cc771abeef3ba7f61cd7df29b9b6c9f2fafb4b07147f0e1a018cd897584e6bb"
+    },
+    {
+      "path": "bench/test_device_ports.py",
+      "sha256": "80491e9c89403e203c32981f583078fb1f89beaff0fe21ac28be9579f99ed554"
+    },
+    {
+      "path": "bench/test_experiment.py",
+      "sha256": "e238fea4c93fdd7ce178c11520efee46c53cca5102ca08565ac896f31ddb0133"
+    },
+    {
+      "path": "bench/test_idle_hold.py",
+      "sha256": "eaac3e97d6e8857e8cfeb781dd2ed868e05c59934afa1d211d9fb16a35f87c51"
+    },
+    {
+      "path": "bench/test_palette_install.py",
+      "sha256": "154815f595ce5b99b62b1caafda521b4f0eebac0b75888ad53654bcbe371c957"
+    },
+    {
+      "path": "bench/test_palette_light.py",
+      "sha256": "1ab1881d4ab3be0176bd2dd4a1c8c5abd38f38f1f235452ecc91dd8295f5a7fc"
+    },
+    {
+      "path": "bench/test_panel.py",
+      "sha256": "e9c7d5b263e377498913c5e8c5aba10217c26d538b0b0ea46b27956705d9d3b3"
+    },
+    {
+      "path": "bench/test_phases.py",
+      "sha256": "8b5ec04b93a1a5f2aa317edf278d56a477d7446f4f41b669331cfb0b67ff92a0"
+    },
+    {
+      "path": "bench/test_sweep.py",
+      "sha256": "b01c7362f2e1c2919471dc9849c6c7acb79d267012318151416ba76eb53904ea"
+    },
+    {
+      "path": "bench/test_sweep_analysis.py",
+      "sha256": "2b3646cc6452cb57563250befe5f8ebf3c773550d7ce2043bc98c366a8aa951f"
+    },
+    {
+      "path": "bench/test_switch_analysis.py",
+      "sha256": "ce7bdfcf6a5696669e9149a71401397a59bc0f639eb8841f13306ab603a03adc"
+    },
+    {
+      "path": "bench/test_switch_fixtures.py",
+      "sha256": "1cc5240b52ea41c90c388c6d8e8f166c2db6f81231048e00a135bb0149d30309"
+    },
+    {
+      "path": "bench/test_timing.py",
+      "sha256": "9b5b2a58b0e0caa755d0bcb6f3237f734cf178c7672fd0b5fda925db69eadee3"
+    },
+    {
+      "path": "FORD_FIELD_RESEARCH_TOOL_PLAN.md",
+      "sha256": "96eda5f593ea577a61a13f6bae6de0338fd1618b2472c182114665ba9de9fe37"
+    },
+    {
+      "path": "output/ford-field/direct-colors/blue-quick-915000000.sub",
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0"
+    },
+    {
+      "path": "output/ford-field/direct-colors/off-quick-915000000.sub",
+      "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g00.sub",
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g01.sub",
+      "sha256": "c4057ca0a37195b6f1463e3d359f4103b248f154dbf8a2fb10caa0741585e338"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g02.sub",
+      "sha256": "b3f074963bcb86fa3a514a32747af894cdd151964bdc549da12c8c3a477ef23d"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g03.sub",
+      "sha256": "0be01e4f0f268852adfba60b3ff62e4e7775254f82bc89072489338a6a238dc0"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g04.sub",
+      "sha256": "a1e48baeb54d9b64023ce592d2a32bd1b08e483c71f9df2c34c51888e634e7db"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g05.sub",
+      "sha256": "8a71684c4f3001bb04d91ea1658f23b803f4a7458c1fad7aaee7a9051a3397fe"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g06.sub",
+      "sha256": "2d39af8b758a9c602687977b779b152820a2dc7a33c8357c2e89ff06c726f6c2"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g07.sub",
+      "sha256": "e0fc08a85eeca5a403791e63d3f52ae46f16a8ddad8b96d17bf9595093f7c2bd"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g08.sub",
+      "sha256": "c9895c4508852661b3c5a68efb87afa066e95cb9469eae55d077d18f3e66eaea"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g09.sub",
+      "sha256": "450030a2e37931a70f9b79b8126550910f49ca64569c29207a0cb749e6669f74"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g10.sub",
+      "sha256": "111d47c9ff7cbcd4a3d1c14813c0dd5f0ed2f2e9b84d9f4bccca94cdf49efcff"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g11.sub",
+      "sha256": "5936d2c7f4689b7e44e5666080dd0539ac4d93c1186d57814b71e6b5087f8f6a"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g12.sub",
+      "sha256": "70d066a941c16af54b95385d5a4c2c8b356ac953e890b6f8c830fac4e3fc85cf"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g13.sub",
+      "sha256": "0c705a2d5d854ccf5ffaa2dd2642120861764e9fbd2c8b10ec847ee824573a61"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g14.sub",
+      "sha256": "c705c16e0847cd55f9b5a4b9e10cd9ac7fee5c2444ac00e1c23637715be76150"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g15.sub",
+      "sha256": "37a5f03c4a5e1394e0b6d633fa876d26df894556fc18110d733d7aa73189ff73"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g16.sub",
+      "sha256": "5e9a6cbe0b37ba842a955945a1c4a234f1a6b15fdfd778d013e2468d68b20f1f"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g17.sub",
+      "sha256": "84768d1e7a45b45bf066eb500c6101a2d005d526fd42f86307f7ca7514c04df4"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g18.sub",
+      "sha256": "88479454c04d5875edbca46979429083af468723c76e35033dfddd16b402dd94"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g19.sub",
+      "sha256": "000b8d71494414dd883c3d0a6c90b376ad39f88fa2ddcfaea3207f43bb01ca6c"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g20.sub",
+      "sha256": "d09639fbdc7c9aca8601cf0df548d57b26e985f75c9e3e0cbadf0e3ddaf29d9f"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g21.sub",
+      "sha256": "0df1484e8bfecc571837dcc46996fce47f1a6718ad6d3645e7487522a065f92e"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g22.sub",
+      "sha256": "79637430c4bffbec9255e4e58df007a87d53ba14fcf80610ecd58642eb678b6f"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g23.sub",
+      "sha256": "2f6b98f71db61b17d4dfe6c479b5312888a0e3f76aec449a55a1942e269bf703"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g24.sub",
+      "sha256": "e7f6a2bf4e4712e184bb7ab2096921a3b796a07cb8a2362e28c486f78b117571"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g25.sub",
+      "sha256": "f26392772aa3cc7b63fffc8686aba877e536d550ec41f562941db011aa553594"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g26.sub",
+      "sha256": "35a232a0d2c1a366576191fc55cb33f8f316e97a70ac00c373e29c41f7bf9ca5"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g27.sub",
+      "sha256": "1eefcb2ce4a2740501d3a6bbd584c54f329e7ce2b773ef249b273290f6457dd0"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g28.sub",
+      "sha256": "7f155ed443eade8b03a4bfc4033f83cddee401c901563e5ea420847a07f9bfa5"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g29.sub",
+      "sha256": "903bb79d0688f1ee599a84a42ce16e193837f01cfcc653ddfa9c08829e4fe49e"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g30.sub",
+      "sha256": "ac9b4c8d30b59c51370f48696293b8677ebd6adbd9c795ed3cf2ea7cdb634463"
+    },
+    {
+      "path": "output/ford-field/direct-groups/blue-g31.sub",
+      "sha256": "1bf7cd637f15751ab325330adfbc7660442227cff918a8f4f45c9c75fa35bb8f"
+    },
+    {
+      "path": "output/ford-field/direct-groups/manifest.json",
+      "sha256": "b6576ee1d2e9f3b8d07b759c2f8cdb1b6575d3e3dc7bfe715466715688759889"
+    },
+    {
+      "path": "output/ford-field/effects/dim-red-915000000.sub",
+      "sha256": "a9e9ef91fa7aa3b0dad4d7758d1962affb3cc2a83a105de4158e6bf55db59912"
+    },
+    {
+      "path": "output/ford-field/effects/red-hold-long-915000000.sub",
+      "sha256": "a8dbd8d4c0f3f6b2fadc1bac13c3a431e3bb007dfcacfaed50c61fc7a8a0610b"
+    },
+    {
+      "path": "output/ford-field/effects/red-hold-short-915000000.sub",
+      "sha256": "f145f710ad5439221122cc46a5a6f533e315e13dc61f67f19fc6dd4caa6c1caa"
+    },
+    {
+      "path": "output/ford-field/palette/blue.sub",
+      "sha256": "9fb2881a15e2f3525392236ae5f9c1d5c6ddfb84d7589a12d5dc0ae00d704dd0"
+    },
+    {
+      "path": "output/ford-field/palette/green.sub",
+      "sha256": "a2e0ff0140bf7f3490cbbee9c22abf09d81cbe197c24eb48a066ce3ca1be0249"
+    },
+    {
+      "path": "output/ford-field/palette/manifest.json",
+      "sha256": "8637a0a2622b0c9d1f33f28d74c004cfb54b89a1f1ac9f5832d5907f252263f6"
+    },
+    {
+      "path": "output/ford-field/palette/off.sub",
+      "sha256": "d7bb6b9dc555d15d0e573ffb2a4f99271654bbe72bf71787c085069fabc41823"
+    },
+    {
+      "path": "output/ford-field/palette/purple.sub",
+      "sha256": "60e7790360c8f133faaf4e7de27171ff179d06f95b932f5d9a0b5a0ecd56882c"
+    },
+    {
+      "path": "output/ford-field/palette/red.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316"
+    },
+    {
+      "path": "output/ford-field/palette/yellow.sub",
+      "sha256": "42ab4036fdaaa6493ea59478682620aca3d32d607fb98f0185c7b70b4c614ab8"
+    },
+    {
+      "path": "output/ford-field/rgb-chase/manifest.json",
+      "sha256": "190b981a18abd21bbbde52498679eca431b73696e634aed1bd6d58ac2e8a0992"
+    },
+    {
+      "path": "output/ford-field/rgb-chase/rgb-chase-200ms-915000000.sub",
+      "sha256": "37a70b1812e8f644c94f1cc308a65a1ed66f600312d9d1814176ab65eb42c4c2"
+    },
+    {
+      "path": "output/ford-field/timing/manifest.json",
+      "sha256": "68d3c4701fc7c7bbd971ff6faf67c3c00f72a83231f17ba76a24735b615a22cd"
+    },
+    {
+      "path": "output/ford-field/timing/red-fade-in-915000000.sub",
+      "sha256": "79a6c6d0e32571a91b7ca195fca3ca9715a20a065575e8d53a3ee6de4362844f"
+    },
+    {
+      "path": "output/ford-field/timing/red-fade-out-915000000.sub",
+      "sha256": "cd500f12141aa17a7d9d67a0e0533f8912c4e8bf711ae1a611cdec53cdd4d784"
+    },
+    {
+      "path": "output/ford-field/units/FF02/timing-20261204T131025Z-011a73ed.png",
+      "sha256": "ae623483f6d5be5d8b26d064a26935ae41365c97b3b521656b3e85da26a2d196"
+    },
+    {
+      "path": "output/ford-field/vectors/detroit-blue-915000000.sub",
+      "sha256": "c8aff3e4f4cb99b0fd3d5b095a9bccb200e254e49eb26b6b81136cdca36b3540"
+    },
+    {
+      "path": "output/ford-field/vectors/detroit-white-915000000.sub",
+      "sha256": "9839fc93f077d08ad4094f255f6e2af25dab746db3dab7d83567ffa46950a1f8"
+    },
+    {
+      "path": "output/ford-field/vectors/manifest.json",
+      "sha256": "82d770dd6c186d91ba9ca9d7bbbb605767f941306e8b30fa93822cf2eb8894b1"
+    },
+    {
+      "path": "output/ford-field/vectors/red-quick-915000000.sub",
+      "sha256": "b6919ed14e4f5e5000c943d8df9c798b25cb52577ca9a464ee40b53701b52316"
+    },
+    {
+      "path": "output/ford-field/vectors/red-quick-915327000.sub",
+      "sha256": "43d7ee35a71fd4084af48e9b75967478505a888a63fb1ec83e196fbf17c46985"
+    },
+    {
+      "path": "output/ford-field/vectors/red-wake-915000000.sub",
+      "sha256": "3f21d4ae9d7d5f15d2bde1d94283cd6f334ad6f24e9ddf08352345379504bb15"
+    },
+    {
+      "path": "output/ford-field/vectors/red-wake-915327000.sub",
+      "sha256": "df52917b2d023054d068497849f8646c96ffe82238020ca4fcf794dbb6325efd"
+    },
+    {
+      "path": "README.md",
+      "sha256": "0fa99a8ae1a8f7ceaea85d61d4c0b691f661c21c6700fb53ce7677ac3901a733"
+    },
+    {
+      "path": "research/agents/RF_PROTOCOL.md",
+      "sha256": "1e252ce26f3a738a5376691f45de777098979d4ed1e65f1fa040081df39ce2f4"
+    },
+    {
+      "path": "research/sources/rf-evidence/manifest.json",
+      "sha256": "39d0c419b4bd57f6f585b935b189c943d29325b77318c38e6396d6acc0755a67"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21.ManyWhiteEffectsShortAndLong.sub",
+      "sha256": "eb705cb8266e8248d5ccc2b9b277f745d752e00cc015db020b20672dadfb7438"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueandWhite.sub",
+      "sha256": "199dece25f75171581094d1ebd2c507bcb60267d956f0165c33fba5c563f4925"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueFades.sub",
+      "sha256": "588f9773ff2b62cf579fbbdb7bfd2be402b97a3f028af15856ab44ace92a5ae1"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueFades2.sub",
+      "sha256": "a9a6d47b386932dd5aa213cd66a943cf198d5b9010c221222ecf39d8143df050"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BluePulses.sub",
+      "sha256": "fb25825373b9cdbb0a53f970fc53da38341082752d2bf6899049ecbb5e79c870"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_BlueWhiteSomeCoolEffectsButWithLongPausesOfNothing.sub",
+      "sha256": "225a40052f3f61a00e6d16f22be8e82e00e5eeeea1e41ec956c9923c5c620f71"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_LionsTouchdown.sub",
+      "sha256": "be62812da4a8c18dadd709bd2797322dd608391d42658b5a06391e0963a53c4f"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_MostlyNothingSomeBlueBlinksAtEnd.sub",
+      "sha256": "0bc4da05fad56e21e684891ca8cdddd7cb610fbfd161989fdd6c9962d3900eac"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_RandomBlueFades.sub",
+      "sha256": "7a537cd60b04af179cdd2e14f2a4e8d5bca3e3fc2e523384be02b5cc8e8fc908"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_SynchronzedWhiteBlinksDifferentDurations.sub",
+      "sha256": "6fb1fd08e2d42ede3335dfab0830ff59e81360af6ecb00304aa24bada63f067b"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects.sub",
+      "sha256": "8c95eecc78f05911ab6b6419d5b57baf5616463034e820fd62b2c54dc5f804fb"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects2.sub",
+      "sha256": "3db0488caecbc47427229e659c069dd12991deed257bdf0ec525072b5599087c"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects3.sub",
+      "sha256": "8e19dc7c82e436cba3e519b4d2693643f28b660e25075f183ffeb880b5b767f7"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects4.sub",
+      "sha256": "fee87db532424d6919941aa3eb7d26155815bbae54bec799cb5f72f1e1254ed0"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects5.sub",
+      "sha256": "11d10866a837b0e2ff65f682305005be86dfcb965ef88d7da661bcdf9e06af20"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteEffects6.sub",
+      "sha256": "9e373f362741f0fb3485d8b1362c4ae298915e0acff48f0b9ba3c21817270b99"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteGlitter.sub",
+      "sha256": "9539518265d9b767c50aa7c6e555e10fa0a41fab71e15fa9dab5481f0de8f40a"
+    },
+    {
+      "path": "research/sources/rf-evidence/pixmob-ir-reverse-engineering/rf/raw_wild_rf_captures/detroit_lions_2024_playoffs_game_2_915MHz/LionsPlayoff2024Jan21_WhiteSyncAndRandomBlinks.sub",
+      "sha256": "5085c85b8827ed18b6ac0465bb6340b07ffafea1c35ddffea21e32dd015a5578"
+    },
+    {
+      "path": "research/sources/rf-evidence/PixMob_waveband/Pixmob_cement/pixmob_cement.cpp",
+      "sha256": "a3f4a1bfa128071d020ed2d943f273f297f49fd1887a490f5a283a9cf3562b76"
+    },
+    {
+      "path": "research/sources/rf-evidence/tourmaline_868.zip",
+      "sha256": "42c192f92f08946a400fbc0127bd4e418896c48ab4f369fc985e2f47bc909213"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/133b32d009d1/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/133b32d009d1/off-playback.json",
+      "sha256": "2f6b713009114cbb8b1edd3242c1228787f7ce667c0468514b32be1894a0ecfa"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/133b32d009d1/optical.csv",
+      "sha256": "17ccf609fbe0e2d1d53d77583e5fbe8ff265fb54ed8064aa693624a9a492d654"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/133b32d009d1/result.json",
+      "sha256": "5c62ddc66c3c4f49553d5c6356714eb988c03e0830aeba3e9b3d28f98c38dd44"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/133b32d009d1/timing.json",
+      "sha256": "4c9b33623e2af02efe4a82698612e49ad3d346b744797490971a2ff63ff0f7b2"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/2b4abb5a9dec/flipper.json",
+      "sha256": "b4d588ac64a31c17507611b3f6d18344bba02532e215b6c4a3d2ecaf5f0ea018"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/2b4abb5a9dec/off-playback.json",
+      "sha256": "dbddbbc58442c585b106df332f260c4372fa3566d98acb9ceea39429a2698928"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/2b4abb5a9dec/optical.csv",
+      "sha256": "4fe63fe46f4cb624a6c158655a267fc6b70798b719e887819ee3eb66c298b5c0"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/2b4abb5a9dec/playback.json",
+      "sha256": "1ca5acab4b9119e3f8ef720c9443bda7b4b82c1851a0dd680029258931fbb330"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/2b4abb5a9dec/result.json",
+      "sha256": "b0748efcc41f57fdad8f93a694bef33e165cdfb2ae1f860b07dd3ec903819438"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/2b4abb5a9dec/timing.json",
+      "sha256": "0e38c3bb2e43d54fdb14ba57cb2a852f2fa54b9191ae9ba01b5e56a0d68da60e"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/analysis.json",
+      "sha256": "174e306fec82439e7687994e4c146f57ac03321afede928db9568b97124122c3"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/b1405b382a25/flipper.json",
+      "sha256": "81302e748896262df446a067fd22de01dfc5e5d903138742444ea70719b6dcdc"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/b1405b382a25/off-playback.json",
+      "sha256": "b428b032c5765856033902557309dd84db9a6f414f4751a6e3615ca55f15fe00"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/b1405b382a25/optical.csv",
+      "sha256": "9d83bbddc8e17bbf4211a639baff94eece6069e254753de426c359ffc5b39d75"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/b1405b382a25/playback.json",
+      "sha256": "cee9c7bcf62756018e213dcfa045aaa5815927f095f4121c85bad690bc317c10"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/b1405b382a25/result.json",
+      "sha256": "acd70b3cb47bcdfc1b1d0c201f43318f95ea9b5e5ce95814b4f2776b91c2df01"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/b1405b382a25/timing.json",
+      "sha256": "ca6f451bfe4492a28f9d7febba4bf56d1f929a69aaefbb478f50619d2bc46972"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/calibration.json",
+      "sha256": "82b336ce07cb4a7afb7d8fd42e3a7d2dc11b89541b7d6b7df26d18e0f2fd35ec"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/classifier.json",
+      "sha256": "7f44676217be180f9263c12c677ec0c5b4e89886ee508d5801fa9fd7ea57245f"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/doctor.json",
+      "sha256": "fc7c350916116b4846235435187a3ebf62bbf55e977eca871d42a395dc8fc780"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/events.jsonl",
+      "sha256": "ab75d6df5f08b6f9eb492e7cb329530140fb583d8922a849cfbe003b8a9ee185"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/flipper-1796386783689315200.json",
+      "sha256": "db814c5aba13bb328e378e37c69e38642a337bfbd172366eabf02609fff92d52"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/markers-1796386783689315200.json",
+      "sha256": "46e5ecc48023311129fd43cce9bdb1cc99b07907b5c96aa9141ef3fcb53b3c07"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/mega-1796386747613340400.jsonl",
+      "sha256": "cae6999e8dcca5e86473731b5c790c6b1503892b65e27a1e27cb41945ea9b75f"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/plan.json",
+      "sha256": "83571c1b7ef96e5480158aa7d20e7c44ca6c6daf9f0df12b2e6f76086ed74de0"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/plan.sha256",
+      "sha256": "d9b80cca8432e2c390c4bfdc3fe8205b0016dca968521a00842fb1611fac404f"
+    },
+    {
+      "path": "runs/ford-field/20261204T121424Z-daefbf75/setup.json",
+      "sha256": "20b69305622b31593ea66c7c6d148c34fd568d9bf8c19aa5077925ff728385e5"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/4a2489c6fc07/flipper.json",
+      "sha256": "a9b857e2e192e82623fc428d412773f61de91512ca72a3c80f2d4d0aaf78b4f5"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/4a2489c6fc07/off-playback.json",
+      "sha256": "f279e15d6b989ac637aca53f3ad675a3755183e3f92cfa67ce97da02002f8366"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/4a2489c6fc07/optical.csv",
+      "sha256": "0a537f6496864de9743f80673c3f4afb6f454a54b1e137c45a4736de87bcf494"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/4a2489c6fc07/playback.json",
+      "sha256": "ccd292e154f5571c452da72999147e3df35c1eb64bc71f737dae20e8414584fd"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/4a2489c6fc07/result.json",
+      "sha256": "26c5295fc8a954fb215263b0ebb3e3a1dc2b5d6bbb6aa80ddbb0ac6e56eca53e"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/4a2489c6fc07/timing.json",
+      "sha256": "31bb7678de1a0ef753c9afa36954814193545eec6081003078cfcb4ad61f4c09"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/4f96d472abfe/flipper.json",
+      "sha256": "c6d52ffc7e5d7fefd465c8a3bc0133d307513789ff73b6b08c2cce050f479cf0"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/4f96d472abfe/off-playback.json",
+      "sha256": "4ade7bc29d8656fca6e38a2ed0f05eaa6611b6357fab58f3922bbf1104f4e674"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/4f96d472abfe/optical.csv",
+      "sha256": "f2746042a4ef2ac3e3a497d44c476070c2ba3670b1a8b784f3c02ef46ef8b313"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/4f96d472abfe/playback.json",
+      "sha256": "af94db2eb1ab32a188aeab717ce5cefe7d0cf8fac2513bd8c63bccff139cb8bd"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/4f96d472abfe/result.json",
+      "sha256": "d10a0f55313c76842fdb298102d61a6e4bba5cf4b9f42d0d4c6a77f0f7d3169a"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/4f96d472abfe/timing.json",
+      "sha256": "39bda1d59ca7636ecdb36961efee8d326af4084dcccdf10e5e18b6f3a8c3f85e"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/55b790a65cd0/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/55b790a65cd0/off-playback.json",
+      "sha256": "c1e5426449461fb0c6e3eb78f2f06d29c0c24c75eb960050ef8f12b20a200be4"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/55b790a65cd0/optical.csv",
+      "sha256": "79acb436329e40309d3ecae8600021f983318ccfd7aabe15e25ebacbd39c93d9"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/55b790a65cd0/result.json",
+      "sha256": "ded630a1fc4284888c42e59775a1d264fc9caaa068caf4cc92797c2361accf21"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/55b790a65cd0/timing.json",
+      "sha256": "697ff7f91aad0631218711e5b26540feb493a618ceb53f38d69d402c8e6b501f"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/analysis.json",
+      "sha256": "2d216b0ac1021751db4bb70bc46e04172fc4ccfa269c931aed32385fff57b5bc"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/calibration.json",
+      "sha256": "82b336ce07cb4a7afb7d8fd42e3a7d2dc11b89541b7d6b7df26d18e0f2fd35ec"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/classifier.json",
+      "sha256": "7f44676217be180f9263c12c677ec0c5b4e89886ee508d5801fa9fd7ea57245f"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/doctor.json",
+      "sha256": "fc7c350916116b4846235435187a3ebf62bbf55e977eca871d42a395dc8fc780"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/events.jsonl",
+      "sha256": "877ed7da78eac7c4a0499390e6c821d2bde32f7f3153ed4f758ab63d693d155a"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/flipper-1796386857793346100.json",
+      "sha256": "07df8a08f4241a585a7ee6b7588a529e2b4bbf590cbed509b5ea5a8a58fa3245"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/markers-1796386857793346100.json",
+      "sha256": "7be0614ac8e9f21448c4215068b7550efef58de897770adf63f62f0e76bef2ca"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/mega-1796386821717590400.jsonl",
+      "sha256": "d51796f100b4aa8e2b02520fc9a2df528d73329b080aab63a7892e6f1e882253"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/plan.json",
+      "sha256": "f28bb2323af37a17c75434b81dced38035dd6415dc5e75a761a50f720a35b9f1"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/plan.sha256",
+      "sha256": "30b9b6b3feaf77911fc182845081897c8f9591c059f7a48a0bb52e3e2e9318cf"
+    },
+    {
+      "path": "runs/ford-field/20261204T122021Z-4df77608/setup.json",
+      "sha256": "1b428c8b737e565eddeded413ca8bb7bef4e67801d742a56b11a6b90004aa21a"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/7450fc7a07d1/flipper.json",
+      "sha256": "6cbc5f928fb4be533c202d896e93cdc5da5c69905bfe73ad672f299c151aaca8"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/7450fc7a07d1/off-playback.json",
+      "sha256": "6d003ea05e050ff6defe4508322c632b1b7ecbd13f677787ff2ba41c4b0c5964"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/7450fc7a07d1/optical.csv",
+      "sha256": "0d14735b529095cfd971d33065537164205164050c58d61b6ec5720e92206e87"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/7450fc7a07d1/playback.json",
+      "sha256": "59fb2c48871601c6754fedf58e398950483e29fcfd54f54060ea19da2891784f"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/7450fc7a07d1/result.json",
+      "sha256": "16ace840bf5a99eb2b184e3ba75ed2abd1882b6c088cc83a73612c485d165343"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/7450fc7a07d1/timing.json",
+      "sha256": "fa8f8a06ed42e04e880a5bc3f7b41e8ef990c993496235c88d95ad1a38afe37f"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/8e0ab8ada4c1/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/8e0ab8ada4c1/off-playback.json",
+      "sha256": "7f1f7f77b9bb062ba3d82746f374052400b4f796b6f7123fe2f5a951bb14b0ce"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/8e0ab8ada4c1/optical.csv",
+      "sha256": "2fc2773ac91fe22c9817a2bc34ab6bb31b8f422d548ea4fbc86a3b0824c0c2c1"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/8e0ab8ada4c1/result.json",
+      "sha256": "006c12eec1058151abbf20de171ff499eac70bf7fd3978095af706de6ac8fc48"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/8e0ab8ada4c1/timing.json",
+      "sha256": "e18120f9dc2c428543d5ce48f606f2ad3071f75cc61ea65a12fadd37f9a2dd00"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/analysis.json",
+      "sha256": "08a052aac820373ddddd29f475e1c7cbb06279163d09239ea7cc1e9589333081"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/calibration.json",
+      "sha256": "82b336ce07cb4a7afb7d8fd42e3a7d2dc11b89541b7d6b7df26d18e0f2fd35ec"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/classifier.json",
+      "sha256": "7f44676217be180f9263c12c677ec0c5b4e89886ee508d5801fa9fd7ea57245f"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/doctor.json",
+      "sha256": "fc7c350916116b4846235435187a3ebf62bbf55e977eca871d42a395dc8fc780"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/ec59d12f6199/flipper.json",
+      "sha256": "450b331dc7d00fc0ca5827008386bd403d726d8f1f81ce42aacbcff49ac5300d"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/ec59d12f6199/off-playback.json",
+      "sha256": "cc214c4b082713f25cac5d8873171b25821ed6be794c47887dba89f87a871310"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/ec59d12f6199/optical.csv",
+      "sha256": "af31614b7f828aa039db6c464e94b765f0d69258a783c13d331cbcdce3900e78"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/ec59d12f6199/playback.json",
+      "sha256": "f7589c29e5b6ae0494ca50332f0cb64d8174e5235fa55cf3a279af5dd88f7ab0"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/ec59d12f6199/result.json",
+      "sha256": "d9aaadaf865c76447b22fd5f7b1e7d6f2f0f13500be85a44859677a97b6f9e7a"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/ec59d12f6199/timing.json",
+      "sha256": "9f9d3dddabe5e64e7a1d70de4401449709e67af8989e3e420df11e036f96aa22"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/events.jsonl",
+      "sha256": "03f869ba777f3ceb7dc2a064606f2be6ec621fa049b972a8aca757aa85c9492e"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/flipper-1796386928298286600.json",
+      "sha256": "8b0eaf6d03e1394eaab3f732385efc93988dff65e8e5112aa3d1c5d3cee62980"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/markers-1796386928297287000.json",
+      "sha256": "15c71943ef359ec4be74c7dfac6de602fa41b56f0d2d781e30b527afe4513768"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/mega-1796386893086064600.jsonl",
+      "sha256": "cbb7b379d446ff7eefa202ac60f69a6cee66afa61dfd75d4516becf3344ae4f7"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/plan.json",
+      "sha256": "ad54cc8d9f891c546e0f16e6b0c64334e67b60596d9f4ec42015c8429492acbf"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/plan.sha256",
+      "sha256": "1e0a281c52304b366e81f819ae0339ab8c99ed3553effbf59ddc66b57c0853e6"
+    },
+    {
+      "path": "runs/ford-field/20261204T122133Z-dc0fd404/setup.json",
+      "sha256": "1b428c8b737e565eddeded413ca8bb7bef4e67801d742a56b11a6b90004aa21a"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/08a261496cb1/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/08a261496cb1/off-playback.json",
+      "sha256": "9ece171f0ee3cf231f1017f0bb98d5e106be7579069721082dd78cdc12cd5e12"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/08a261496cb1/optical.csv",
+      "sha256": "d684250dca7823aaf395d9416995ede75cb84c11626fdb24ba549f4d161822b7"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/08a261496cb1/result.json",
+      "sha256": "aa65e4457a463abe3a0b807ec58e32abf59bdd225f4a1622cfc9d6ae52a8f8f3"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/08a261496cb1/timing.json",
+      "sha256": "797363bf57e30c912a56069ee38a84edd3a18223783c14828603e73088c7e41a"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/0dff7b93c472/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/0dff7b93c472/off-playback.json",
+      "sha256": "9fa4d9088f7ea4207ce0999ba7d805997df9e3380077e27d6dea2c167b7d39fb"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/0dff7b93c472/optical.csv",
+      "sha256": "727905699ff15894247743f65006b4428e9d968e7cf36d212ea3a164f3e84826"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/0dff7b93c472/result.json",
+      "sha256": "e1ea621e92ce15f430772ab804e11a6fa686bb34027ba85fa85a49b4da3ac761"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/0dff7b93c472/timing.json",
+      "sha256": "1be071388bdd293fa19fb4b2bbd3aa92628a0999300249868924b6004b4c44a3"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/51259b021e1a/flipper.json",
+      "sha256": "b16d55b7f1db7980bdaa556da60892969dcb42ab73215eb9129d47580d855562"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/51259b021e1a/off-playback.json",
+      "sha256": "2e728add8bf983be3ac9dca12643a8bfadbd09ca19c4782acc440b3a6ea79e86"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/51259b021e1a/optical.csv",
+      "sha256": "3542ba5aba2702feb18a3714fa04ed4b04740c1f9f15cec3902f8419ab824c3d"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/51259b021e1a/playback.json",
+      "sha256": "14f8e71f11d24608ea3cc99f674a5c7bf76f73d01257a66afc1b40d424f0d099"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/51259b021e1a/result.json",
+      "sha256": "c7c2ee1468dc5815ead918c65a7c75945c67c8dd68ba274b76441d99b4bfc2f4"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/51259b021e1a/timing.json",
+      "sha256": "444fb9d973a163cd221505ec0e709b0196eaad8cb562c86ae19fbe3698e93f34"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/5f2d164f3576/flipper.json",
+      "sha256": "4922d18f428954acb7bd56902ba4b1a44e874e40e4c49d391f4c98ce86f376cc"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/5f2d164f3576/off-playback.json",
+      "sha256": "6b75d38e8801354ecb359785475126a5622fcba98556557bea9701a120cc024d"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/5f2d164f3576/optical.csv",
+      "sha256": "f6e66a021d72c42403ba6b0c775f15c561576ce8558086f7fbb04e8f122b4d4d"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/5f2d164f3576/playback.json",
+      "sha256": "3cb322f45571d99ef14ba42b370aec7748c71f9a5e0a68465f64d42c586d5cc8"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/5f2d164f3576/result.json",
+      "sha256": "b9c0e93ddaba6a9b836b7634cd11d39a965c353a6cae43e5aa473f24471a91e1"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/5f2d164f3576/timing.json",
+      "sha256": "db795962eead5cb91f0d670bccabb9d88c7dbce2d59f49071b5b8dbc674f7f34"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/flipper.json",
+      "sha256": "696ff26eb4eaf40e36ff6c200ee29832ed387c019a66fe672df28301bd300b89"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/off-playback.json",
+      "sha256": "a433d35d1c53b9cd8c34862418ac23f2a4300c9dc242a8be1704b53c32d95cbd"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/optical.csv",
+      "sha256": "f3202fc5f2bd158008e73af1c219ea02cbfc322af743c765a12a2c22ce7ec14d"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/playback.json",
+      "sha256": "459714b76fada83c91fd713ee72d1147efe2cc9e1440d49cd07f83ff3522f167"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/result.json",
+      "sha256": "a4c675e813aba57fec98deaa99b3fdbe2f8d635fc284f9cc4dfc2a95382af763"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/95bbbba3f9e7/timing.json",
+      "sha256": "ed084a44e82eaee3a9789014687fda45b11254ba623d911aa840da3afb1ef9f2"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/ac0a412b5b27/flipper.json",
+      "sha256": "be02b7a9f70830be2cc17297a5118e1f77c59402ffe0496b1934fdad125df439"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/ac0a412b5b27/off-playback.json",
+      "sha256": "cc6ae1d0976cc0f9487702fca36d313ee1afb1a71adcdae45b5ff10eba7db7af"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/ac0a412b5b27/optical.csv",
+      "sha256": "3e78de6044c665394207fd0d9f42dbe04147b1daf1fc313771f7cebe0cba2ce0"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/ac0a412b5b27/playback.json",
+      "sha256": "505ecfab5e005663a78cd8c5edfa0049bd9b32bc47e39aa5bad93b9f3ae340e0"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/ac0a412b5b27/result.json",
+      "sha256": "edb225efc440f774a192cdd6841e33b53c66077921f24227af77face5e3eab5a"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/ac0a412b5b27/timing.json",
+      "sha256": "b54e5fbaa99d8ecffbe6e5a03046298e2e76478c73ddf2bf1bad38678149e254"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/analysis.json",
+      "sha256": "d05c36c16a6c23b81a08773b29837dea4460ce459393fd9dc60b6af3111eb5d6"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/b1a91c80e857/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/b1a91c80e857/off-playback.json",
+      "sha256": "6e026f76fd6730e46dda34bc7378bfae027c405cb8a20d4032ec7cfc678efacb"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/b1a91c80e857/optical.csv",
+      "sha256": "7313be59e78f57501a5e0d1da2a00f2d09cbc0bdb0bfdb7b18a1a9489c433df1"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/b1a91c80e857/result.json",
+      "sha256": "68bbcc69fc5b5d047989f9d8e9cd9070ad0dfe54a19502963a6a84e0f2c15478"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/b1a91c80e857/timing.json",
+      "sha256": "435254523b7cd8513357193cee35f2b27cec791239e31d67ef930f118e73bba8"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/bbeda3b07cd0/flipper.json",
+      "sha256": "95c086714029429ab7732597145d81fae21bee00ec092b0c008948f5dc84f51a"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/bbeda3b07cd0/off-playback.json",
+      "sha256": "d0cf1f31502ef38f8624b8d429abca47bfadf2f2c6c7dfe65f4f64c94056e261"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/bbeda3b07cd0/optical.csv",
+      "sha256": "e4940ff44bdd72d65289affba88b9fb702c44411daa111b34f11ab96bb94c481"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/bbeda3b07cd0/playback.json",
+      "sha256": "fc07531afb9f1c074b547e0995d03e1da33ad57732543accefcd1f45c7dd68f8"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/bbeda3b07cd0/result.json",
+      "sha256": "970a5938bdeffc6c14e9a3ecafe2eac7292322954de67b2a700333aaba88b830"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/bbeda3b07cd0/timing.json",
+      "sha256": "07a43fe96f78bc352886f862bd7043f2bb1161b165c37daaf0acb4fe0a3a5b46"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/calibration.json",
+      "sha256": "82b336ce07cb4a7afb7d8fd42e3a7d2dc11b89541b7d6b7df26d18e0f2fd35ec"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/classifier.json",
+      "sha256": "7f44676217be180f9263c12c677ec0c5b4e89886ee508d5801fa9fd7ea57245f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/ddb6d0625ae0/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/ddb6d0625ae0/off-playback.json",
+      "sha256": "8572c5736fbe8d488fa423a4aa0efbd1aa55acb6ee8e288f3224d9cdc20d4fb8"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/ddb6d0625ae0/optical.csv",
+      "sha256": "9a9106a71dbaddca1d653ec2050a142ee16a3a022f4e19bad0890f7439431a86"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/ddb6d0625ae0/result.json",
+      "sha256": "8449a8d9cb6f07c37e67ea5234af305ef4330ab383bb00b7aaebeea1292b6ad1"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/ddb6d0625ae0/timing.json",
+      "sha256": "8d0fe169d1e4faf6a167867ef9b5c7db3767167a1f7d9d8ea92bbd5a0e00dd92"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/doctor.json",
+      "sha256": "825e4aca3ab78f3ca873158545bcafed4f97b2a39b4b8b15ee95eb92d726c3d1"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/events.jsonl",
+      "sha256": "3ae3323297d952f23ddd590639df15bc97a2d708b0a389da7e1186670b931450"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/fab2da8aa271/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/fab2da8aa271/off-playback.json",
+      "sha256": "ca4455938fc0325fde2940b7f42e0bbd3af38e4e3602bb6d35510760bc0c3124"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/fab2da8aa271/optical.csv",
+      "sha256": "ec0c4f1e7fc84d87addf968855855748f7f48530a94da83b6879b4fdcfa2343d"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/fab2da8aa271/result.json",
+      "sha256": "ded2ffd7056942bd45d9d0d0b6b73b7d041b4feb04fcbe2ad5dc1b9da23d1521"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/fab2da8aa271/timing.json",
+      "sha256": "f25484f125439ebe11717b1efe75bd8cbe337207fbf769af949d070d04320b78"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/flipper-1796388243926315900.json",
+      "sha256": "fad81f47acdaefb31c3d8a66cdc907e84e2a51969225b9eaddbc01720e39b968"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/markers-1796388243926315900.json",
+      "sha256": "5fb325751744fdb1d3402e0752a4fea9747177fdd1a9ded1aa7a6ad19c6cbdb9"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/mega-1796388130577011900.jsonl",
+      "sha256": "18a6600aae6a2497fa5c93b4b8733db6849a99d4261ea8799237a9e48fd584ba"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/plan.json",
+      "sha256": "194af0698de7fc886091a7abf1e80ba086d710a99f467ee0ac0aef759ecbdaab"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/plan.sha256",
+      "sha256": "61645e14b68dc44bb4d6f0531e9903b3ec91163daea8d5409648f61ba1c9830f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124046Z-aa83761c/setup.json",
+      "sha256": "cca01f6d378e3438f127a1a9bdd23192f21d6d7ad08f392360489596e5000dd3"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/026fc38c2038/flipper.json",
+      "sha256": "3c8704c1899dde343af8bcd0aa4e51ca237e64b3af0fdec799fa179e96211356"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/026fc38c2038/off-playback.json",
+      "sha256": "36f46d7d711d2addbebdf80cd4d91802979c2b56b5364e9a193889d9264fe88b"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/026fc38c2038/optical.csv",
+      "sha256": "921d8e613f71211e75b38d0230f5b6bd3a3cfb80ae69ca93a8be713fa64a3f2f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/026fc38c2038/playback.json",
+      "sha256": "fb13b8e19cf0a1979a5851b20cf45e254de037a13c49fa9947b5678cd945eef1"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/026fc38c2038/result.json",
+      "sha256": "1344d2892e90e78f3fd927530e91a173ea13b1fb1b403f1c64b5214323f9e521"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/026fc38c2038/timing.json",
+      "sha256": "b4045b7626f8b947fb5c6d558cdb46ffea905bf3bfef0401f4645b5474650dd8"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/314b1cc4da5c/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/314b1cc4da5c/off-playback.json",
+      "sha256": "c2f9d82dd2f55db610b1bd629399fd78547c28ddfda870911efec64a54575e0b"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/314b1cc4da5c/optical.csv",
+      "sha256": "06bd707c6a23054913c2bc0509c971ce880d3a0c735be2a4d1aa9c7ea8f03065"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/314b1cc4da5c/result.json",
+      "sha256": "a73c6f7d97f3707c55bc4a54e643fef21ce6269a65b2fe9cb707cf20df2ec94f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/314b1cc4da5c/timing.json",
+      "sha256": "2e7d19df105507e28df18062266fad75e30916947f075699ba938fe4bf7ec958"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/flipper.json",
+      "sha256": "95f771bb3346e64cbb6560b54d218d81f8dfe4e0ec08dba2922d957741512770"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/off-playback.json",
+      "sha256": "613fec51dd2c9f2461046e7e240f74a5308e847e69436fc2350d06822a70acce"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/optical.csv",
+      "sha256": "7771a8e899b69a97617b261f6b509b6d68cda1751644197212195982cb295fd1"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/playback.json",
+      "sha256": "8711f60c0476649ccd07ed50043ee8eed2f254a236c2d8ae9da22a0e05a5633e"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/result.json",
+      "sha256": "fda567428ba65e37a9142442506b208d07cc24269f9ae326202cf18be8e1e810"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/34cf0acad678/timing.json",
+      "sha256": "bcc65c4c52ae514319ad7f03f663cd25a7cb32213c8c6857ce44d295db324ea6"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/3f872025b9e2/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/3f872025b9e2/off-playback.json",
+      "sha256": "d9260b19fe2f5a78bb351436b8e157efd48e44b1e52e68550309f77010643f33"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/3f872025b9e2/optical.csv",
+      "sha256": "ee7825380973833a454ea06e8939ca88f19b5a1c6df0f859718dd0caba4f72b6"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/3f872025b9e2/result.json",
+      "sha256": "f5a5a0a62532a9c53988d33fe749b4d813c0f2c91bbef7757f874da9533da04d"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/3f872025b9e2/timing.json",
+      "sha256": "06ccbfb348d20dc03dc03d2b6e8f1f9c14b4fc48d3de3f87ddb79f345971dddd"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/4cc89164c6a3/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/4cc89164c6a3/off-playback.json",
+      "sha256": "e105899634b6627590cd924a98ceace589ae0ac9cb65d5531453158f8c75a94a"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/4cc89164c6a3/optical.csv",
+      "sha256": "de5f21188f3f9a961495eef79418a11226375437a5047b8f3a306ab2a57a6ef4"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/4cc89164c6a3/result.json",
+      "sha256": "2e252e3419e89d5cc0dc67d62699c05c7bb9e0054fba12f2f3040d1d29eb3c18"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/4cc89164c6a3/timing.json",
+      "sha256": "53d0cd219316b35627f3fb1e25041fa44cc2d334033674c40cafcaf143d70180"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/5669438e4369/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/5669438e4369/off-playback.json",
+      "sha256": "b129848450abfa9a3d247c7d73ed8ebbc6697e828b27b83093f7ab5b084b6936"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/5669438e4369/optical.csv",
+      "sha256": "d16f13d2299f2130edf9e1b8a579316f2c42ec597941b2b335656a38aa4908ec"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/5669438e4369/result.json",
+      "sha256": "6964f346a26175676e3f5618b19d3a50d0743262776596de58239e6662782a19"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/5669438e4369/timing.json",
+      "sha256": "86611e5fd2224b792a6a37d883eaab06628f59c5bbe143c24be331233f992178"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/flipper.json",
+      "sha256": "966c3b9997d743de258cf1b037cccc7c31af97e9a9f6ebd7ed24f270e18839cd"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/off-playback.json",
+      "sha256": "63e63b1808d354e4686cb4ef303df0a9769ada39a262971a227e2a8e911b9fd9"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/optical.csv",
+      "sha256": "9ae80aa1100045c5c36a478bc56d8229623855938164825bf26085cfa2b38480"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/playback.json",
+      "sha256": "52bac5cb6347b9b482b1865f85bfe5e2d21332feb8348eeac6364e2e504747b0"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/result.json",
+      "sha256": "3b8977822d3c3cc2d6817025068174db967f45d1d843803162ed6fcc56eab9a4"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/5bf48d39e214/timing.json",
+      "sha256": "a8739b1fc7766027d12d9c6354b88240725fbb09241dfe075d603e64b430f1d9"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/flipper.json",
+      "sha256": "ab2631c98c4ad28039a456ccc4b383f84cd00500cad9f5405af253d8f426793f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/off-playback.json",
+      "sha256": "a7645b60fe51404d581d474117e6f775a50d41833d825c33c0c0b3eeeda6c32f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/optical.csv",
+      "sha256": "55c680bdbf80535e5ab0d8e7be855b1961f2695fe9c06186cf0d17f1f5cf6d36"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/playback.json",
+      "sha256": "b72bcd91cf5aa71b77eb4cc9eee6b017ba6de28347a2c992cf7d930511986eb8"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/result.json",
+      "sha256": "749ddc5b302146cd91fd9228974fbee94d6a8fb92249a5f61f5866908f362f79"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/66652a976cd8/timing.json",
+      "sha256": "3dfde9ebc0072def18a04d329ee8a424958b031d215067458d64dd0f12bfe898"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/99b098578a53/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/99b098578a53/off-playback.json",
+      "sha256": "a9e9c314909ad97d2544d8d4402f8b35b4ee19c98eabd63325205afc1dd28e3b"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/99b098578a53/optical.csv",
+      "sha256": "33f732593d0e6142303d76f72d53ba0340e64e395e619f84efeeed969b585179"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/99b098578a53/result.json",
+      "sha256": "db8dbd4b4de119c20cb709f90366c9854a99a8eddef487f01161718a270c93b8"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/99b098578a53/timing.json",
+      "sha256": "4939f0589f609b4672f87c549da82199c410adcd3e2581db9f124734b54b73ca"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/analysis.json",
+      "sha256": "c092af2a7fc7a287c89a80e5afb0ef07448ecbf83485d92c70ad27af9b4b7df4"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/b36a0d1dad89/flipper.json",
+      "sha256": "581c9ff0b30e49f48a75e4884b4876e521fae59e5da04103f2fdbb13bbbec43c"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/b36a0d1dad89/off-playback.json",
+      "sha256": "4284d21ffc4842e70aa069d390faa12e8d9a64cc030fb02510f40ed99800e49e"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/b36a0d1dad89/optical.csv",
+      "sha256": "dc75bba2174a02bd5f58cae0701944c991722a781f1209f59067e2e7676875f3"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/b36a0d1dad89/playback.json",
+      "sha256": "839794e11d2826abdeb86f86c95a60957d2e7361fafe81dd30f3620123a27839"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/b36a0d1dad89/result.json",
+      "sha256": "68571a201ba93942a07fa747f2e7f41739cadd907472d1f6de07a5606eaf1eba"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/b36a0d1dad89/timing.json",
+      "sha256": "2eb3e85d6f013e38df2432b379fb0454f5866d57ee7a18ad8a0491d1742afc9a"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/calibration.json",
+      "sha256": "82b336ce07cb4a7afb7d8fd42e3a7d2dc11b89541b7d6b7df26d18e0f2fd35ec"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/classifier.json",
+      "sha256": "7f44676217be180f9263c12c677ec0c5b4e89886ee508d5801fa9fd7ea57245f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/doctor.json",
+      "sha256": "825e4aca3ab78f3ca873158545bcafed4f97b2a39b4b8b15ee95eb92d726c3d1"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/events.jsonl",
+      "sha256": "7c7d5dd5ae4a75c24fcd68af51d664c445fcd3c0289e2b53623f5f0158497dc6"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/flipper-1796388357446709800.json",
+      "sha256": "2c920e87b4985c4f3a1be4a2fcc14a2379ec9a3029bdc1d34d6f77231f0ac5ea"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/markers-1796388357446709800.json",
+      "sha256": "2fbf5476574bbf5d1f0255860da19a8d562c0ab097279b592304da311bfc5589"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/mega-1796388244205650200.jsonl",
+      "sha256": "4d0a00e88800270dc63c7ceef26cb45b73da25b8e2c35ac1bb42426798fb2104"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/plan.json",
+      "sha256": "ddff2c14a7201ec728c12eb2ad6942ace3d599d4380db96d4997341118e33756"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/plan.sha256",
+      "sha256": "87a0d93e463104b37a693f7b822995bcc339b7f1c8d9924b9a7ad3dfe32bd2bd"
+    },
+    {
+      "path": "runs/ford-field/20261204T124404Z-85eaf677/setup.json",
+      "sha256": "cca01f6d378e3438f127a1a9bdd23192f21d6d7ad08f392360489596e5000dd3"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/4a9f8b52a8bf/flipper.json",
+      "sha256": "cd1c121a7acae9a9a2c714b63e2fb1675913a00af293ff006f246db0d91514e4"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/4a9f8b52a8bf/off-playback.json",
+      "sha256": "70572aa900d65058aa92dd9eaccc39684e41ee3665dffb1e805b3beec1d3ba05"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/4a9f8b52a8bf/optical.csv",
+      "sha256": "1e4f24a96414fed4ed97ee9191db58f92fe0f82f556ea8a3c8e66d15a3509d78"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/4a9f8b52a8bf/playback.json",
+      "sha256": "25d6bccf4fb38e057fa3765d80dfec75872e7becf90dea99d786d647196dc3b9"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/4a9f8b52a8bf/result.json",
+      "sha256": "ad05d94e660f93bce236ea98987868feeac2e825f4c8e8a07d1a4c48fce87d2d"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/4a9f8b52a8bf/timing.json",
+      "sha256": "111e8eb9e58bbc416d548924cda96dbdab88bbe5eb63427e978fbadcebbc89dc"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/83931efca33e/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/83931efca33e/off-playback.json",
+      "sha256": "c5e898b92cdb325994218af9f28d8a048842effe0fe42907ac1c0ff4db998dbd"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/83931efca33e/optical.csv",
+      "sha256": "d66935fde3676cc1d4278d12d4deacf2f6b0e48a0db6e41755f9b5bf689c9646"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/83931efca33e/result.json",
+      "sha256": "e5303a3c46bec9fa4c5cb822477c6799c33367aa0b5d7be6d5bfe2774da1899e"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/83931efca33e/timing.json",
+      "sha256": "adb964d033360c03c93e22263d907e18b5206fe7437772286c8452c5322334ee"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/9c6812f000d0/flipper.json",
+      "sha256": "ff04931715f0722112a26abad96bc19c0246a38c3205d45a3e67cd43a21fc0fa"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/9c6812f000d0/off-playback.json",
+      "sha256": "b23a3e7ae93010fff8058fffbad949e910b328f6f8f6c66d9725b10ff46989ec"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/9c6812f000d0/optical.csv",
+      "sha256": "423a71f8bd5883007dc8d39a8be4dba7b034b47c1294ff4818e4832aca9d1dd2"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/9c6812f000d0/playback.json",
+      "sha256": "c9db5589b3a10b145479fb8f6afc6917f4643113c4b19168da07677df29e2b37"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/9c6812f000d0/result.json",
+      "sha256": "4208bc40ce732fa3410eca456cee2a7425bf3178b7785185716e3787a09011df"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/9c6812f000d0/timing.json",
+      "sha256": "c165b48cf958546d95ed0a11a07cb0688981af1f06451c6ecf1c71d4370e74f2"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/analysis.json",
+      "sha256": "d388b68c42f699479177c8a67d3c5be70365622c0e5656417edca8a93119e952"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/calibration.json",
+      "sha256": "82b336ce07cb4a7afb7d8fd42e3a7d2dc11b89541b7d6b7df26d18e0f2fd35ec"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/classifier.json",
+      "sha256": "7f44676217be180f9263c12c677ec0c5b4e89886ee508d5801fa9fd7ea57245f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/doctor.json",
+      "sha256": "825e4aca3ab78f3ca873158545bcafed4f97b2a39b4b8b15ee95eb92d726c3d1"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/events.jsonl",
+      "sha256": "f26720822b6838f1d0ad8d40c8503823f8da8df057d6ac1f70d57d0e098cfe6c"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/flipper-1796388393869759600.json",
+      "sha256": "3b703cdd5d1a689e5a98c135d4536d1c7e858e8a5d7b139ade24157c63b915ac"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/markers-1796388393869759600.json",
+      "sha256": "3c98d99d44828e2227514d2ccb5dab55e2ad49e63066f15ef89882b981e8339b"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/mega-1796388357740266800.jsonl",
+      "sha256": "c512458996413382d50dcb4d9f5f02a5d61f96545f9e20cc922f3bdef275048b"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/plan.json",
+      "sha256": "e50f173fa5b5989b7696a1ba4023b679e3d3095bcd18217da98146a78aab0360"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/plan.sha256",
+      "sha256": "fe8d3cb5a476fd73c49ff77f7a7389c3744661e01feda6081ff8bdb8619a258e"
+    },
+    {
+      "path": "runs/ford-field/20261204T124557Z-2360d4cb/setup.json",
+      "sha256": "cca01f6d378e3438f127a1a9bdd23192f21d6d7ad08f392360489596e5000dd3"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/1b11b9bc1c16/flipper.json",
+      "sha256": "1802a1242a6144400a286ddbff0b889d24d96cdf0e9625a79d3ba00a03ea320e"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/1b11b9bc1c16/off-playback.json",
+      "sha256": "988f316096a4192f1c23f6e6429854ca0fe9c68b93833bb9c3c09c8b8b05e2ba"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/1b11b9bc1c16/optical.csv",
+      "sha256": "f8795277bbe3c3d3479d72b3ee6c10e851b650159cec7437b05eb95ee8df8ebb"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/1b11b9bc1c16/playback.json",
+      "sha256": "d971b17e0721f3a6c442ddb804bb36dee9a406f5a8b7342da36e1313dbdd16c3"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/1b11b9bc1c16/result.json",
+      "sha256": "00e46f33894b64efb843b4f245c03e3427f45de87b05463dc7c1d1f44bc126ec"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/1b11b9bc1c16/timing.json",
+      "sha256": "dc940dbffbab337ae565a7492ade930dd24237b28340d5c9948f760e931d75c0"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/analysis.json",
+      "sha256": "f11d111fc8d1111f2109b4cbcbab6559c4590fbda3f6fcfc771dc754f4c8cdd6"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/ca4c67d0abd0/flipper.json",
+      "sha256": "e41cdc725f846310bdb6cf64be810dd28ab83209892343495a83ae5a6563076a"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/ca4c67d0abd0/off-playback.json",
+      "sha256": "9c7945a91f36beb793857884d6ff4e1b770fec576a3c0a85d4d1575a9cd05901"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/ca4c67d0abd0/optical.csv",
+      "sha256": "eaf54ea9b762cb173419e0ff22500a9eb9d36bff0da4bfd8096c82aa1d7fa665"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/ca4c67d0abd0/playback.json",
+      "sha256": "96fe7fcd5c728f35cc0cc02857e2323d35d828c66c9fef49fbc2bc6a47936300"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/ca4c67d0abd0/result.json",
+      "sha256": "1f7da4210445b1f2e0d62180db890d3d01f890cf67fc519797ec9c6a14884bf5"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/ca4c67d0abd0/timing.json",
+      "sha256": "32f7303105e712983948141b7fb976ff587a5553c873655f536fe2f8e57778b5"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/calibration.json",
+      "sha256": "82b336ce07cb4a7afb7d8fd42e3a7d2dc11b89541b7d6b7df26d18e0f2fd35ec"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/classifier.json",
+      "sha256": "7f44676217be180f9263c12c677ec0c5b4e89886ee508d5801fa9fd7ea57245f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/doctor.json",
+      "sha256": "825e4aca3ab78f3ca873158545bcafed4f97b2a39b4b8b15ee95eb92d726c3d1"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/e26f1dd1de55/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/e26f1dd1de55/off-playback.json",
+      "sha256": "dceeffc65f49fc982f6b683a1948f77e3ddd0a7adab9cfa87e7385d76763c61b"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/e26f1dd1de55/optical.csv",
+      "sha256": "b8d84a85352c1ee60f2e216c00274625abedb566293aac09e739a2e1522f0a92"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/e26f1dd1de55/result.json",
+      "sha256": "6ff6e3cc19975f360fb8d3347ca428d1325ddfee43ad654f4806d5a0b344310f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/e26f1dd1de55/timing.json",
+      "sha256": "67c5d90b4d9b1c8ea1ca343f568a7ac74ad54b5bed4e485346c820e6ba09a413"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/events.jsonl",
+      "sha256": "84a90977eb87b31be017b9140df507b9354c31a0338ea6b521e9e5e686679cfb"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/flipper-1796388429382365800.json",
+      "sha256": "d27b0da9d705fc5335cf6f674c016e4f407c2db19e7d666815595651707eff49"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/markers-1796388429381366100.json",
+      "sha256": "a5ad8c5ea467c9132bc2b414b4c993fab9a314c75c846d5817cf1e659294b1e7"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/mega-1796388394180190700.jsonl",
+      "sha256": "eb052e13519b43292b83bb498828fd6209b4f0b501e7db298c3546f86243a1d9"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/plan.json",
+      "sha256": "c27c13ae35c2b4763f53458faf1bbbeb67a4bf2d977ae4bedce06d987a7cd8f2"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/plan.sha256",
+      "sha256": "bd59740db50e80a17141cb43eeb664efc650ada360a4ff74a86ad5ec65d1d56f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124634Z-c3696e92/setup.json",
+      "sha256": "cca01f6d378e3438f127a1a9bdd23192f21d6d7ad08f392360489596e5000dd3"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/2f87dd9030db/flipper.json",
+      "sha256": "a822bfd80c66eff4fa0c2094a745cbcbe1752df19d6ececaee2ba052bd44f5d9"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/2f87dd9030db/off-playback.json",
+      "sha256": "bdff3a63576cca103bb5b955aeb481aff3289685c3568142aed08555e434eabc"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/2f87dd9030db/optical.csv",
+      "sha256": "1ab7c84581ac096170afa0256b1d53fbe8c9cb37226d8fa8acc08df6529caf40"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/2f87dd9030db/playback.json",
+      "sha256": "9ee506a06c5dffeb1e1aa0393afc5f11b29258272d5719d491c605c6f1af803b"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/2f87dd9030db/result.json",
+      "sha256": "04730e14c5220bfcbe9d28816194990803da186416f2d4fb49859c57e48d24e9"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/2f87dd9030db/timing.json",
+      "sha256": "aaf27f864656bcc34cea5bb04c60ab6a42c1a049680866151d54641c1b8ae887"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/352a768e6210/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/352a768e6210/off-playback.json",
+      "sha256": "b7c416b3d15d0c6f21fdcb0e5d6960002fe215fd91e06f502cda1f7d2a3eb0c0"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/352a768e6210/optical.csv",
+      "sha256": "aaa9d67b52f2f61aed3245e4893b9ddacd88ff839aaddebd0d6e0a6bd51b498e"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/352a768e6210/result.json",
+      "sha256": "f0cf8764f4aa4e1f400c00f04922d14bbec991ef84e3004c8a1641480aaa5949"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/352a768e6210/timing.json",
+      "sha256": "256bf07c6305600062925146bf8184c6cf1bdf0085e3885e75196b100a0f842a"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/4b824b9dbe36/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/4b824b9dbe36/off-playback.json",
+      "sha256": "5031f3aaa530d7504ef8d305aee683ad2f266684caa163e7ed2dccd3a0169783"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/4b824b9dbe36/optical.csv",
+      "sha256": "7828e6bfd77d8b1c04f662722ca6b16c73ea034f8eb08d87c8d07a5255bde4b4"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/4b824b9dbe36/result.json",
+      "sha256": "175c83f56494984f9c0f6d70a90ae747738b1457231b1da04f944ed976ccfab3"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/4b824b9dbe36/timing.json",
+      "sha256": "c279c619819ed4312920b0dd6957c2bdf62514b345c8d7705df3d3eb91b11a37"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/53d4ec1e082d/flipper.json",
+      "sha256": "c9fe49cd4d12de65a871c42655816c80f2d73f5ef43aed091dd5f567b6e77912"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/53d4ec1e082d/off-playback.json",
+      "sha256": "fd3c13516c008a961f9b74fdbfd3e2dcf63edfb48c917d0090c237c9212ea8b4"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/53d4ec1e082d/optical.csv",
+      "sha256": "c811670697598adc2371dfb7dbf0bf2bef11483b887b9f7cbf8985757f3da379"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/53d4ec1e082d/playback.json",
+      "sha256": "dd8e25963150ae79f44d2528abd546df9d0151894574f4be2081ec164e21ee42"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/53d4ec1e082d/result.json",
+      "sha256": "f8ede2db86156f175595e929f8563daae41a500724032d35a3c8d6bd4301d459"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/53d4ec1e082d/timing.json",
+      "sha256": "05420ec344d72269d0544c971a86eea5be918906cd7c408b6a08ac6a73ba05e0"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/549ac17f8f9f/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/549ac17f8f9f/off-playback.json",
+      "sha256": "5418722fcc7285e390ca9beeb053754c9bc5e37564e5b07c6436875d3f09fd84"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/549ac17f8f9f/optical.csv",
+      "sha256": "57d29a9e686fa3d0bb4d67aeb6fc5d327f8c8f8a5e156128589f8524dae3f2b7"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/549ac17f8f9f/result.json",
+      "sha256": "a0f21c71b562ee3c20b352df411eb84995337bbaa3fb6a8cf95dcffe948fb29d"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/549ac17f8f9f/timing.json",
+      "sha256": "cb972fc694f11f0ea0b16b7bbb337960d2665b3e8b9b2915ce574f4ab5c32aeb"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/88944a0c3649/flipper.json",
+      "sha256": "e324ac794e272a274936cd754508c6e21d32696e26859cbe3b7cffc12ebde2c3"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/88944a0c3649/off-playback.json",
+      "sha256": "2b464973873869524287ea6aa9a99a7aa382cc72721c343cfc4bed4eccd30741"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/88944a0c3649/optical.csv",
+      "sha256": "ba12697ea9d9fb54a40082ca29e01461a6e3e39c4ba7eb076661f4dbe47e591a"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/88944a0c3649/playback.json",
+      "sha256": "99b377e697777157d93d0c0c65f496dddbf591ab5f8853cf37ab05cf25254b7b"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/88944a0c3649/result.json",
+      "sha256": "47c1cfdfa199cace4283652dc87d494cc11e173d7a21e7c03987a2d4295ec034"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/88944a0c3649/timing.json",
+      "sha256": "b75efd621e5f8c3b7d981b435b0551688b7f45062cab604b16f884dc4e1f53da"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/9d12561d154d/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/9d12561d154d/off-playback.json",
+      "sha256": "41fa04b093a015530fc31668838ae761be756d0a4ef7cd045a4bb5b8e96bce6e"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/9d12561d154d/optical.csv",
+      "sha256": "dbdb25c55e54ab603e7142d3ce655a22ef7dcd3fc14b77ae43c36c19ad788946"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/9d12561d154d/result.json",
+      "sha256": "aa990220fffc6bc2e7ce88f87bfa7c0a5991a93f3e0b760bb83a53f117923cd7"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/9d12561d154d/timing.json",
+      "sha256": "6c06e948fcdd99037be13296f50402a3038b96db7995f9bd8eeecbe5d59deab5"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/a0ca40d9f0f0/flipper.json",
+      "sha256": "625ed36700302720885e0d0a50329764c7bd8f6ece1a799c23afe748258d3de3"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/a0ca40d9f0f0/off-playback.json",
+      "sha256": "0f5fe1fcdf411d1255e2af0553c424f4134a0fbf5cca3fc03adee730819d1662"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/a0ca40d9f0f0/optical.csv",
+      "sha256": "b54830a2456e54fdbf7f8c6264378583895c57b5c8d2e105e2fbb8e04e29feee"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/a0ca40d9f0f0/playback.json",
+      "sha256": "fbb4ab0a1026985f1058c899d778bd10666f97cb4989172bd16395e1ae6d0cc0"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/a0ca40d9f0f0/result.json",
+      "sha256": "13a1d1782e9fc24240c25bd75ffeb728cb93083800628168e43390fbfaf7a54e"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/a0ca40d9f0f0/timing.json",
+      "sha256": "e27911facac63951e8fdecbc11d97f14b44a4b5c205c016fbfad395ecc53125c"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/analysis.json",
+      "sha256": "ead0c5bf549009acf6225954ce2b962b255c901c43196bee93a6e7994cce3fed"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/c436fc9b266a/flipper.json",
+      "sha256": "4120749bd11e029adcf4ddcd3eb6cc2a7238e2e93423b523c1f8ac6752de37b8"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/c436fc9b266a/off-playback.json",
+      "sha256": "d9c9ac3976e43eb8180b1a588ac5350dec1be6900266cd7e91a0d2b9392652b1"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/c436fc9b266a/optical.csv",
+      "sha256": "44b24e53aae2e1707467d9596b97ccde95f645ebb1f93767b44696a2623b1f80"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/c436fc9b266a/playback.json",
+      "sha256": "f71afefed48c24882cd8236046de073cc44ffac1314320d1cccdfa6287205f71"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/c436fc9b266a/result.json",
+      "sha256": "bc1b6e4b389cf90169d3a8f2545f2d10072d7512916e9e3e568fff21aa928b8c"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/c436fc9b266a/timing.json",
+      "sha256": "0c34eb5ae63cc2df6215d09c750382cb2c174f7e81b3d736efb183172c1dfae9"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/calibration.json",
+      "sha256": "82b336ce07cb4a7afb7d8fd42e3a7d2dc11b89541b7d6b7df26d18e0f2fd35ec"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/ceb862fc7aef/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/ceb862fc7aef/off-playback.json",
+      "sha256": "18b5e5a0913cc9083177a726ceee26366362352954177ea2c30b825a3975e36c"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/ceb862fc7aef/optical.csv",
+      "sha256": "421ebbe5ae61f256eb97da3fadeba341bf904b80d4ab55905fe030c353b2703c"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/ceb862fc7aef/result.json",
+      "sha256": "79e72c96a35f6b320e161494afac6b5afd513b6ed897eee9869363ae26d25b87"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/ceb862fc7aef/timing.json",
+      "sha256": "26e2a1db73e22a22c4cd2f2c66d5afbcb8f823fcc9e534c12a491f2cafb4fef6"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/classifier.json",
+      "sha256": "7f44676217be180f9263c12c677ec0c5b4e89886ee508d5801fa9fd7ea57245f"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/doctor.json",
+      "sha256": "825e4aca3ab78f3ca873158545bcafed4f97b2a39b4b8b15ee95eb92d726c3d1"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/events.jsonl",
+      "sha256": "084fe62abae9fa293d03ad5815f2d35bcbbfe0f0f8221d4968baa704e7d57093"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/flipper-1796388552780513700.json",
+      "sha256": "756e43f765553d94c6f22697da133cae38a4b45c8756f4f49622c58e7bd09f74"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/followup.json",
+      "sha256": "23b20c0d6df9ce912fbed3607d74c8d513377a48aa9004a73657e658b6b18db5"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/markers-1796388552779971100.json",
+      "sha256": "0d03ab079cd37882c73d29e96695678c352077a71835e09ae9d79acf4f55024e"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/mega-1796388442412574500.jsonl",
+      "sha256": "15ba7f8e0ebd540523b97f83b28923849ddb943437efbb42af69681192221545"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/plan.json",
+      "sha256": "355bc0c676c42c778ee0725d0d663b042f993d1253c0e46acc141405148e92c8"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/plan.sha256",
+      "sha256": "afe8241fa397346b75deedca43a9437662b3315441435a00cb601fae9f799ebb"
+    },
+    {
+      "path": "runs/ford-field/20261204T124722Z-c04183b9/setup.json",
+      "sha256": "cca01f6d378e3438f127a1a9bdd23192f21d6d7ad08f392360489596e5000dd3"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/02e9f8ed4e18/flipper.json",
+      "sha256": "59b541fd54d564759f807567d20a403cdbb93e9e5dbe7a89575da2558e7c6987"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/02e9f8ed4e18/off-playback.json",
+      "sha256": "0b2207c9463e8d9685c065a6278f8538569ef17c8bcc7ecdb9326ff97a8b4a9d"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/02e9f8ed4e18/optical.csv",
+      "sha256": "28c8a5b576dafc9530d03d7bbf11c18cda60f5b0676ed0352b8795bc91e2df36"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/02e9f8ed4e18/playback.json",
+      "sha256": "934b1121e3014541f0005593adef4c5642d662631769d4be153ef5fc3d7ff31b"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/02e9f8ed4e18/result.json",
+      "sha256": "18290d477e6002e65fc4744c959373a50556ab0641c8f06413bdacd979b599ab"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/02e9f8ed4e18/timing.json",
+      "sha256": "dcaa561cf0c90f09de20890192f67aadd40fbd03a326ff54006c78e796913f7a"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/0320d6e0672e/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/0320d6e0672e/off-playback.json",
+      "sha256": "116ad4ecfcd955c7c11d1d07de13880eddd03012b1b3d45bfe1a5d5b2faf9283"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/0320d6e0672e/optical.csv",
+      "sha256": "5c70d68ebfc93534a6fe2f889e214f23a3bde49afa35ae4b79cf300008af3d11"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/0320d6e0672e/result.json",
+      "sha256": "db35c9f9dde297f9d1ed6d3c92fd5ba09d4070288ae05bd81a638e8fc1983401"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/0320d6e0672e/timing.json",
+      "sha256": "2b912e3effe4dbefef688fecbc5750a0f41b0660224379b88470b50095fc49cd"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/20e85cc396c1/flipper.json",
+      "sha256": "863f085b44d22fd0761837b717f91f7f19c140928715729690ae68841e64cce7"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/20e85cc396c1/off-playback.json",
+      "sha256": "f1229de598361c4c03cf2887faa39459966af44422c65bd84910ccb7ea17dba5"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/20e85cc396c1/optical.csv",
+      "sha256": "73f4d870d5650ef0d853719c990059f9684892beefb6d251ee4106394c549e9d"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/20e85cc396c1/playback.json",
+      "sha256": "6d147f8b843f8aa32f9606d44f9c25a746283159fcbb3d54a74189864f6d320b"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/20e85cc396c1/result.json",
+      "sha256": "60655b42b2057a0de612c7a2b9b10d889a8daf3a232904358e9f0d2ee2b13c92"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/20e85cc396c1/timing.json",
+      "sha256": "9149c0ceafdafdbe2a021e76f651046ff0ab6e643f1567d2c49ff27c4bee008f"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/283cd0f7e0cf/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/283cd0f7e0cf/off-playback.json",
+      "sha256": "98f777ecc87d4fc9ba9121d4ac685c441eed0ee4140b52faf6332f9d688ab8e1"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/283cd0f7e0cf/optical.csv",
+      "sha256": "74ea240feb58f94068621fc1d61843eb227ab9c33e53fbabfbf8eea48a77ecd3"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/283cd0f7e0cf/result.json",
+      "sha256": "128e921633599b82b38342339192281ea588cf20333112bc34ed012684de7abf"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/283cd0f7e0cf/timing.json",
+      "sha256": "d904afc79521149ea9687c48c8d7ec14053b9ff53ee53e8d2a478c8f29897644"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/68494ef351e6/flipper.json",
+      "sha256": "9fe14849a5ea3d0b00954daf2db9d60686a33e4c7aff5a1fa9c7a287d3a04fd5"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/68494ef351e6/off-playback.json",
+      "sha256": "ae0a20081dea4372afc7c71432541abaef070d73db5a7d99a94b5d32d1286115"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/68494ef351e6/optical.csv",
+      "sha256": "f76ce819eac6015f4986d733cbcc2442b454e8f8dd0420877a06047426e7c17a"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/68494ef351e6/playback.json",
+      "sha256": "dcb5b251253707f73af340267962f927aaa8efaabedebbb2157c38c1278f4b78"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/68494ef351e6/result.json",
+      "sha256": "f8de45efd3ffe7d577ddd52a86b71a57daae26f99acd64e6b068466f89f8c84e"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/68494ef351e6/timing.json",
+      "sha256": "7d575283d786f8a6c9a0cf73bda22cdac67c4433e5e1a0823d63ef10abfa82b7"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/769ffb6099fa/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/769ffb6099fa/off-playback.json",
+      "sha256": "512f2951522a77c9382c82a56d2a3fad8fcd9d8df2176fac4bbf5cf919bce33d"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/769ffb6099fa/optical.csv",
+      "sha256": "fe43a067d56b434536de7b57297a924423a3469b92746a0ddc41352230da280a"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/769ffb6099fa/result.json",
+      "sha256": "3919ba918117c23addabe9776423abfc160ee1801a2f1ed1176a5005f0f1cbe0"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/769ffb6099fa/timing.json",
+      "sha256": "76b2f55b1de1e9f25a0f22de786a0889833a442fffed5d719cc942c53450ac0c"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/flipper.json",
+      "sha256": "4fd0990cd92627e484b22c5b38a15ea0d4feb432b56460ab8c664f10d3a54eb5"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/off-playback.json",
+      "sha256": "22874d93bb5de70eb26b8564d90bc907f438cc42f0f07a265d45aaab379c1ea2"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/optical.csv",
+      "sha256": "08c539b8c187486f431b13b3f83aae25eb16d3dbdd1c0a886a26751d48eb012c"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/playback.json",
+      "sha256": "d7d83a35e60ea13600032d8c54007ebef0fe047b60b2b357ed46d6e461e77dd9"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/result.json",
+      "sha256": "8d100f13c75082feb9a4e7594e178d1227d49bb3a6d67eea680dcc20845022d9"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/7905aaa81870/timing.json",
+      "sha256": "a79d8db9aef9a7a11badb285e32a68d086bbfa85df1a32374cbcaa19d87f31a1"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/8086f0291850/flipper.json",
+      "sha256": "485ab0e14adc6880ecd44a13311b109efa833220fd596e88c590b8002fe6cb97"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/8086f0291850/off-playback.json",
+      "sha256": "7dddaaef300a47caacbd3bb7484cb2af5ccd399d303d465887a09de89df49fc2"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/8086f0291850/optical.csv",
+      "sha256": "1bb2b7dd1173191b8511a40b2773f5e462b3421c43defcb32173df232a257971"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/8086f0291850/playback.json",
+      "sha256": "f3b623b2c2f1f5497069c52a232686b242818c214c7cccaa13af52ab9c6bf1dc"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/8086f0291850/result.json",
+      "sha256": "aaa59ca2d7eab818e192f60480e924092fe42f6941d61af304a87bd153242c06"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/8086f0291850/timing.json",
+      "sha256": "8f3f4962cd32cf26e0bc5aa4938a7bf8b592995f57a339ab2842d9696eea5039"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/93e4399c13b2/flipper.json",
+      "sha256": "7b723a0e94f7aee9ea51b5c5647702052bab4d70dd37b3e351a56fef690a0746"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/93e4399c13b2/off-playback.json",
+      "sha256": "56857041ccc7f7b177acdd1d15b80b661e1eb7d30e63eda60ef5e8c220a920d2"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/93e4399c13b2/optical.csv",
+      "sha256": "1f4aecde9d2dc6ece8714acfc09cdb4df43c5d1fec3d3802f611e2b72a943925"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/93e4399c13b2/playback.json",
+      "sha256": "5893ed80b6583fb8602114b141c36ab6a3ec17a309cf566e792c485607bee0ca"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/93e4399c13b2/result.json",
+      "sha256": "5932c898e36edbb30d479f857b119580457206e3a8790b730011f4d0599191e1"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/93e4399c13b2/timing.json",
+      "sha256": "33a8a4f638db5b7c9b72b6eb01af03dca025e5fa1a2bf4234d52fa92568fee78"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/969b0aeb9dff/flipper.json",
+      "sha256": "02d94757c55002a8519e479e3ba630e19033446bd0501f5dd098cf3311acfbb6"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/969b0aeb9dff/off-playback.json",
+      "sha256": "92d9a623019e379a7b98ea0b0610627af0392b31de7a0ad26c34d1ddb0fde5b5"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/969b0aeb9dff/optical.csv",
+      "sha256": "9fc1a3a223d33b988d1a4a013d456c7a8a41ec501e2471b08b75e294dcb78f39"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/969b0aeb9dff/playback.json",
+      "sha256": "47ddaf6c5d0462971cd5c13f1728923d850738e612d8bc46c4ea19938c3debd1"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/969b0aeb9dff/result.json",
+      "sha256": "8e75a11eb9936eb80a0a62ac5615c2247b157d2e73c97c94c6be99e370b875c1"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/969b0aeb9dff/timing.json",
+      "sha256": "d6bb79b90ee8f814dca6514e22dc07d277409d7fa2b08231288b927c3965fe88"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/9a3988e1b985/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/9a3988e1b985/off-playback.json",
+      "sha256": "edda471fb5ef74e6d1fc4cbe635b021cfd23ac12b37e0cbade242df481fc42f0"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/9a3988e1b985/optical.csv",
+      "sha256": "0330afb4e5849c5c0685332255e8634b865db3a733753b1145572df65c69b593"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/9a3988e1b985/result.json",
+      "sha256": "c5ec6c77c3084bc6b6bb749769eba1d504f271bd9b64cb7f78c38f02dcce5d48"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/9a3988e1b985/timing.json",
+      "sha256": "e6bf85a33b58c0f96fe9b56f07fc81cece51d147762cb32eb2e66ca6e378a923"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/analysis.json",
+      "sha256": "f0a7714b82f429fe838804885de624e179cbd797c30253323ec1ca4466b8377d"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/calibration.json",
+      "sha256": "8c6124d60da0ee604e59c23a70fc7bb59af709fb96a033d406de67e400f34354"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/classifier.json",
+      "sha256": "d3d188cd080e74bd62429fb134b7afb0a2673be4ba1d61c4e4bd0af6c81c9723"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/doctor.json",
+      "sha256": "3352778aaf498704f5a22faa5d01c2af6e5b720cfe7395cab39467379ec9385a"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/flipper.json",
+      "sha256": "c8b71bb9c9f0eb5a3eada13a77cdc06144d9261baf3b4a1aea2d1bfa998b64a8"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/off-playback.json",
+      "sha256": "24fae5aa6eac707130ffde4583b35460fe2f9d159906ee1ff2e0b6ee1d0ccfea"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/optical.csv",
+      "sha256": "cf3652a6ec3f79fd9e9aabc872b675372044d699f3afb2ec7ec830b85d258302"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/playback.json",
+      "sha256": "fc4b339aa78fd5b0e77392d5ca8cfd82d53ba7c8d76651904444fe5ae255a145"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/result.json",
+      "sha256": "27cbcd97cd31aee0b64f7640463fa9ba3a79c8f6dd9bde884b5f7509d6d6fece"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/e2d3970a092a/timing.json",
+      "sha256": "6ab8506dfd2741b8aa7dba72346f1627b95d978b03d972edd0b893d71c032a4a"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/effect-measurements.json",
+      "sha256": "be8c809a040de0e96b43c7202922f96399baac3b115ef65d52cd1fe1e6b6c38d"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/events.jsonl",
+      "sha256": "6baf9f664b785820a5cd0729177572ecce60c9e9e6064799676d37e91f144cd9"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/flipper-1796389892498196000.json",
+      "sha256": "fbfcb3abe77050dd5c5d921b136c35d55e3bc593c7a0f2340fb6e8e906e90331"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/markers-1796389892497194600.json",
+      "sha256": "d52b5f2390e87560324810c84777be0704db420adccfc771c2f5eb91ad932430"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/mega-1796389757083664600.jsonl",
+      "sha256": "01c95dee9f8cc7511642fdc3e37975be931abcd5717ed20f60c190583608060a"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/phase-measurements.json",
+      "sha256": "68422d82ab1b822dfb470fa771fdde5562e367d49d17f0e123a83d9b2b80e41e"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/plan.json",
+      "sha256": "6d4a05f08dea8651493c4e7d848ff510adb123dfb49cad21c04d3d057a1f0eda"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/plan.sha256",
+      "sha256": "2b3a866873903b2c5b405a08c7778e6caffdee12a6d86edea839be5067a96482"
+    },
+    {
+      "path": "runs/ford-field/20261204T130752Z-c9b2bf97/setup.json",
+      "sha256": "d17f0ee6b3c9ed454896ab4ae42160a5732bdd3ecd705e4523f3b2a915886c3d"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/02ed6cdc0dee/flipper.json",
+      "sha256": "a44c569191c777346cc56e973ec16139b5d28d9f30e161fe844c44356b8f216f"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/02ed6cdc0dee/off-playback.json",
+      "sha256": "6eac7c3a08adca3f7be5e0ec9ae57b44df6c5470480aecc05c7268bb2b46d7a7"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/02ed6cdc0dee/optical.csv",
+      "sha256": "e2bc933667d34c9ecd56b1f3991bfa3cf3f466ea43a34427a0b1803df248bef8"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/02ed6cdc0dee/playback.json",
+      "sha256": "b1b3b22499a60f9222e64160242b9c0c1fe3592929ebb58d3f57c9fd6b9b7641"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/02ed6cdc0dee/result.json",
+      "sha256": "b091fce71a56b416e9148f0e951867a5542530f8c03a84062d30fc75d40fb45c"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/02ed6cdc0dee/timing.json",
+      "sha256": "5e59b5ec97a583ae6b9c0c7b7b37a5b88d38513d13aa9cb6816569a45932403a"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/1e2fa0023457/flipper.json",
+      "sha256": "5a9d060b1dc502af1eae19df8e8b9b29b622c332990f81b70364259421b4430e"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/1e2fa0023457/off-playback.json",
+      "sha256": "941215a4c0b3825b35cda53e17b5439add04b168321218c2a87baf94c213fa39"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/1e2fa0023457/optical.csv",
+      "sha256": "bc95983b083145dedf0f32a5f64361e7eddd4e77eeff2c7075f04f3e2078969f"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/1e2fa0023457/playback.json",
+      "sha256": "68c67b1e3ed32123a70b861c274980f1f0643f32e47a74fd80676e42cb930a6f"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/1e2fa0023457/result.json",
+      "sha256": "5d96a09ca81738856db7429c6a23edab1e31a03d607fdf1f8c6c14193bca188f"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/1e2fa0023457/timing.json",
+      "sha256": "a2c9d3bc15cec585c68ae04c33013024742156ba80fcf435c2010cfe0df296d3"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/1f39400c7618/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/1f39400c7618/off-playback.json",
+      "sha256": "13fb28be7a3b17206b1ce3ebdebcbc27664fe401887ef8c58a1535cd36b8932b"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/1f39400c7618/optical.csv",
+      "sha256": "cbf678535edf6ad5f1350f8ee9fd42433dd09056c816c0a91a9ee59871b937d1"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/1f39400c7618/result.json",
+      "sha256": "b1039aa1b8b57de337d7bd71558dc9a4b61fc559a0dc753657b8bcb7f101576b"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/1f39400c7618/timing.json",
+      "sha256": "a2b7d1f9a2e0a8634464e9f6688953c74398f678685422ffb55474e5a7a942f3"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/20356530755b/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/20356530755b/off-playback.json",
+      "sha256": "d96fda7edb63a092f83b0ff74fda489995664f873ad8c6abb7215bfc0b8d8150"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/20356530755b/optical.csv",
+      "sha256": "a8dee2c6ebf13464792b5f73c2b6c189157b3cb218111c2faa317149e444f702"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/20356530755b/result.json",
+      "sha256": "be50122848829b4634fa009d285d43000ba840c2efcdd6fe59a6d06180253edb"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/20356530755b/timing.json",
+      "sha256": "9341409e13b536bce875e7f488f8c342648bfb22de6eebce9d859f8639b83b11"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/3e29f886f6d7/flipper.json",
+      "sha256": "39b89b540059a2581dde6bc6fe79ace6e5f5453b30606d0bfad3c6c284e9f801"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/3e29f886f6d7/off-playback.json",
+      "sha256": "ab1d27b0a2b4571ee0151e4eda8e7d325f74620d3cd8a8bc6ecfb4a320704f84"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/3e29f886f6d7/optical.csv",
+      "sha256": "16c4ae5ed119e63f4834105858163861e62453df399cb0f289f612cc92455fd2"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/3e29f886f6d7/playback.json",
+      "sha256": "287dde078ff6fba94e1e91548d7cfe9358454c01a7a847f954469ceae4c419a2"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/3e29f886f6d7/result.json",
+      "sha256": "a71722b1105d992b961432a7ee200b35e1ae1dde4277151ebe51287366314e31"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/3e29f886f6d7/timing.json",
+      "sha256": "05c6df5613555e0659a88e7d894aa82aba89bcd5500fab2fa5b3a695959114de"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/44c47121d0b5/flipper.json",
+      "sha256": "13c8c30e4569e0de2c6dd092351c9fcbb6f7d923fc4330a1eb786dd11edc102d"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/44c47121d0b5/off-playback.json",
+      "sha256": "6ae543c49fd7a8d68b480a27a21acc8def6d2c5c30eba08009525fbd4cf5e43d"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/44c47121d0b5/optical.csv",
+      "sha256": "d28872216974a6e40ed3c42564097c7268268546cd90ca0011efcb71e93cd70c"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/44c47121d0b5/playback.json",
+      "sha256": "7e360a7a83de6c3f57c3c5b3aa96c93a52ff79b1d4ddfd10755f197bdd5258d1"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/44c47121d0b5/result.json",
+      "sha256": "d125e1b55a037a8a44a00b5a4abc980324319fd45ce356aca853e5c23ade476d"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/44c47121d0b5/timing.json",
+      "sha256": "1fd7b64ca381816420df297fa768ea9b944453f400be6a52cbe95e5adcc8b3df"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/6145397fc054/flipper.json",
+      "sha256": "833c6f4c0424cc4f6c996ef7b6d4b73dd5ac82fa5cbd846e0caa2ae73b5e9eaf"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/6145397fc054/off-playback.json",
+      "sha256": "9b45b44d26512314a0698196b240cb2faba6135bf6a3a09ba062bbdcabf3abd5"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/6145397fc054/optical.csv",
+      "sha256": "d20b620685901e76877b34aca949931f1319a27a03cbed3094424c3cde0fb600"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/6145397fc054/playback.json",
+      "sha256": "66b6767f764cc523ab98b37f0ecae19ffa06540df3c6bb2dd986567312cb1e32"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/6145397fc054/result.json",
+      "sha256": "f60127a1c84b365df0c08cf10733f5019cf363118136c15d2cece17b57840004"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/6145397fc054/timing.json",
+      "sha256": "4d638ec08f02147defe176676c558ce755bffd8e45d5d11f607d8655a5ffb95a"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/7853193bd888/flipper.json",
+      "sha256": "8e24862d12f5cf8476fc3094dc0fe5a4ef8998c2c4e22eff3fabc6535928716c"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/7853193bd888/off-playback.json",
+      "sha256": "536911c946b6e99680e622491c8e7bd7f7fb3abb1044c62b624a46552bb30e7b"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/7853193bd888/optical.csv",
+      "sha256": "3c6de9cfe1332a8f707bc87237e74ca0dfcca846857d9cad980d8b1382c27196"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/7853193bd888/playback.json",
+      "sha256": "66d67790c3fda467b38a6929d9b4341a007525b3db3f9af01ded6e5be4b3f488"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/7853193bd888/result.json",
+      "sha256": "1a865b2be1c32af47b2d7604c0c4ece84675d1c1525111706151b77b8cf5107a"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/7853193bd888/timing.json",
+      "sha256": "c2354f72997ec84fe6ac5d24ad802881d6efd29e51462f5d04c5eeb66c0dbcc0"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/a3039c28720c/flipper.json",
+      "sha256": "ffd15d36169a5abf132194e9bcb480aaad980159d5b4e0c20eb4a071d1bb29d8"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/a3039c28720c/off-playback.json",
+      "sha256": "55256e06ff03ba09e7d6fba45903d78c47c2337adc0320b540ed05f4dbe3023b"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/a3039c28720c/optical.csv",
+      "sha256": "632d9287cc1137d385f089ce4ad17d80d8c00323939ffae94c573a758d410633"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/a3039c28720c/playback.json",
+      "sha256": "ec50d48f009dc01e15b415444029d6d0bb41cab1a63919befe4c53ffd087df5a"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/a3039c28720c/result.json",
+      "sha256": "c7badd5f4fc7017a98d47f42362fe221b7cc3dd2d9c18ac2f1b9f4ebb1ee7bb7"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/a3039c28720c/timing.json",
+      "sha256": "47744cfd2400da2832a059e5e4b7f3c6b41ed70bcc2c5ea808fadae5359122b4"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/analysis.json",
+      "sha256": "59eab5c050e59c0d21fdb558ee72f84fe838e8594adcc8e188dff61e998ba1b8"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/calibration.json",
+      "sha256": "8c6124d60da0ee604e59c23a70fc7bb59af709fb96a033d406de67e400f34354"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/ce5a98f02b7f/flipper.json",
+      "sha256": "d5a37600d63afca2f9f6f4eb719046750abfba7bc289b6624e498733e04ec4bf"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/ce5a98f02b7f/off-playback.json",
+      "sha256": "dd06de08faa7fad9c141197c4a9ba3cd27333b0be91821cc99711402598b5c3a"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/ce5a98f02b7f/optical.csv",
+      "sha256": "66ee6b92707cd386814b338d6e81b11be96220b59ff332090841112703553b3f"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/ce5a98f02b7f/playback.json",
+      "sha256": "67876cb89b2962f2dc0aaf0b608fdba223701b7669473aae883c10e2e4a80579"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/ce5a98f02b7f/result.json",
+      "sha256": "b26e189000c6698685b139339825b220bb320ed292f0b3696df8fae573c3eed7"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/ce5a98f02b7f/timing.json",
+      "sha256": "3f196b98f3a909593471e02584f628f20d3a8031a3dfa57c4978e622cffd9fbb"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/cf7a37b74ce3/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/cf7a37b74ce3/off-playback.json",
+      "sha256": "07d629b0a51495742f1aec94327dc3da3842c89a742bcd3ab4aa920536d56d79"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/cf7a37b74ce3/optical.csv",
+      "sha256": "7e3d297a32a733f86d6b23ac150df14cd3a0848070bcc63795ee6848fd7b38ef"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/cf7a37b74ce3/result.json",
+      "sha256": "62df141321f7e8ebf53eba9cd75fae3baa2c8f2e14ca249344729370f36281c2"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/cf7a37b74ce3/timing.json",
+      "sha256": "55cb2567dd29347d3d6eefbad596d67acd77739b47247b31cba87e5bd9bc61a0"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/classifier.json",
+      "sha256": "d3d188cd080e74bd62429fb134b7afb0a2673be4ba1d61c4e4bd0af6c81c9723"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/d44601df8bdd/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/d44601df8bdd/off-playback.json",
+      "sha256": "b1a1c70545bceda24ae91100d3200a5667a5d0c57e6bbbdbb872f7d739e2400f"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/d44601df8bdd/optical.csv",
+      "sha256": "297f00bd48c84e55310f7bf313c5c131f434da06d23fb0b75736fe53c77ae04e"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/d44601df8bdd/result.json",
+      "sha256": "5a83aa18b825d7f05b9a2f6c6ac5f9d14aba4d8b5138fdbc3329da36c132c399"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/d44601df8bdd/timing.json",
+      "sha256": "0107e963586c7e8958fb3771f7c329f727fd1d54e27052a1b27920c51f19ac69"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/doctor.json",
+      "sha256": "3352778aaf498704f5a22faa5d01c2af6e5b720cfe7395cab39467379ec9385a"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/events.jsonl",
+      "sha256": "aeb742fb446582f730eb6b9587d44fae016fe5a7b21821b2bf5c6b97a7da4615"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/flipper-1796390036262702100.json",
+      "sha256": "5b0973b11ecb83a6682b6425d44c0763ef323e2ddf6810314768992e8644ffb4"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/markers-1796390036261701200.json",
+      "sha256": "f584b1c773cfdcf28d4ec02ac1eb386896ca3e3c0acd8907ddfdaccc0d4e9d0c"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/mega-1796389902087392900.jsonl",
+      "sha256": "e6ece288fb86ec08fee01c165fbc3d18f011a7a9549682affbd527236ade6e9f"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/phase-measurements.json",
+      "sha256": "c76e84814ee4237b69388de4b4150aa703ccd1ef652f2f8855e26ddcbca5b45e"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/plan.json",
+      "sha256": "fd134392e1880a6576b9df9f71192588d07bcf03492080e2a4b140f0ec147aa0"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/plan.sha256",
+      "sha256": "f487b5b50f1da1133468e7ff11329955861fdeaa7d80b1643fa8aa380f81acf5"
+    },
+    {
+      "path": "runs/ford-field/20261204T131025Z-011a73ed/setup.json",
+      "sha256": "e3e46e11d7b431791f7fefb613c5539edc64fdbe40778a0ec658ea4379213621"
+    },
+    {
+      "path": "runs/ford-field/corpus/frames.jsonl",
+      "sha256": "b4812202cfbbb08511e9bdf141aa065ef0fa8e314d9d339d7ddada11eba4a323"
+    },
+    {
+      "path": "runs/ford-field/corpus/summary.json",
+      "sha256": "0648208f637250655c08e865e72cf9e5f4541578722a03e3bb0fc2deb32d78e9"
+    },
+    {
+      "path": "runs/ford-field/direct-groups/20261204T140312Z-770d738c/doctor.json",
+      "sha256": "5361d42ada8f06ef9638e599ec8bb5bdda48a12855411d74baeb8f7be005472c"
+    },
+    {
+      "path": "runs/ford-field/direct-groups/20261204T140312Z-770d738c/final-dark.json",
+      "sha256": "c21edf41af8e9fd226ebc3a688ab01db43d4ef01f1716e05b46aa84d3511a496"
+    },
+    {
+      "path": "runs/ford-field/direct-groups/20261204T140312Z-770d738c/final-off.json",
+      "sha256": "2f340ac4496260a5f0d9edc72cc23e16633ce3d90687ab7059e5f57f85443b50"
+    },
+    {
+      "path": "runs/ford-field/direct-groups/20261204T140312Z-770d738c/flipper.json",
+      "sha256": "a086a8664565f813c4e451955be748f44bbb9a0030043642058024c7750f277d"
+    },
+    {
+      "path": "runs/ford-field/direct-groups/20261204T140312Z-770d738c/hashes.json",
+      "sha256": "8568fdc330a9ce1be01c2b4f15a15c8f88d524329e515227aceb743393a7671c"
+    },
+    {
+      "path": "runs/ford-field/direct-groups/20261204T140312Z-770d738c/mega.jsonl",
+      "sha256": "9b5d7c5a89a9be732b329266ce125bfe602b52ed4d539dc46fb9b75b296ea41c"
+    },
+    {
+      "path": "runs/ford-field/direct-groups/20261204T140312Z-770d738c/optical.csv",
+      "sha256": "c25bfa73104d75d5a85eb945b797a147898d02bdd6c8a94ef38db722b6da2590"
+    },
+    {
+      "path": "runs/ford-field/direct-groups/20261204T140312Z-770d738c/plan.json",
+      "sha256": "b2f3d585e567590bfc0a28eb36ca530c5ed87cec95458fd7412427c84da8773d"
+    },
+    {
+      "path": "runs/ford-field/direct-groups/20261204T140312Z-770d738c/summary.json",
+      "sha256": "f4fc37fc95ef951e9d4432e23e548fc29290101dcb5c399b5662681061227b06"
+    },
+    {
+      "path": "runs/ford-field/direct-groups/20261204T140312Z-770d738c/trials.json",
+      "sha256": "fbd1cd1b75606267da44c18cf765b5a183754e17fb5bc5d876b2cf7fcb5f47a3"
+    },
+    {
+      "path": "runs/ford-field/flipper-qualification/doctor-1796385357641459300.json",
+      "sha256": "a2529130bc06d98fcd81f8fb638dc8882f618e9743adeb05811d276e1feed263"
+    },
+    {
+      "path": "runs/ford-field/flipper-qualification/doctor-1796386145571967000.json",
+      "sha256": "7970bc0736805a43ec7856584189d517c5acf811d1abae465bb34f0f0e9c05a0"
+    },
+    {
+      "path": "runs/ford-field/flipper-qualification/mock-check.json",
+      "sha256": "a9e9b439111bc736e153cb6569916ab269d1db91c6de9aec39c34bc7b1d8f06e"
+    },
+    {
+      "path": "runs/ford-field/flipper-qualification/recovery.json",
+      "sha256": "b0674b07db36367fd3b3cd5ab8940404473cfd10a732ca3355f81854ae636664"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/01-reference/off.json",
+      "sha256": "52fa9564ef093dc8eb91e405d109310066b37804376d6ed3e5329e1880e8e526"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/01-reference/optical.csv",
+      "sha256": "3cf4a6f1cd07294e975978aeb4f93a467f5c1a705348690c0427a714d2f7674e"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/01-reference/playback.json",
+      "sha256": "d8d306b95cf7667ba6fe9f2bb729285fea379d0b6282e0c76b2b7d988071f96c"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/01-reference/result.json",
+      "sha256": "dda41d7563865c64d1eb375baac815fff76cc5254e5312314669a4823e76e1d1"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/02-reference/off.json",
+      "sha256": "912a0c635d0153b186c75beca893b974cd29b25861132069107ee3d86105f281"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/02-reference/optical.csv",
+      "sha256": "ee6de82b9ebbc3f240f2e308b8d164ba671c4ddd6008b4f99d3603254af562f4"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/02-reference/playback.json",
+      "sha256": "6f268cea17808f1c91ee386351b04db42d6eb4078a01f767bb79e768f4c6815f"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/02-reference/result.json",
+      "sha256": "7cedbe6a2688ae384b0ab598b4890499f2dc5ed0fa055f863ef1a74daa5964e8"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/03-reference/off.json",
+      "sha256": "b36a796e611e762bb8bd993dfa4e05fc9c89f8768d076f9b4cfe915775e45a32"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/03-reference/optical.csv",
+      "sha256": "98f2704e9190906e4af1796191f3b1c7b7ac32d4f46f576741afe090a713002e"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/03-reference/playback.json",
+      "sha256": "5052550c1e1d3f0caf9593c4dad75440861de444e1844bf8548ef0efe0f61244"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/03-reference/result.json",
+      "sha256": "fbc0dee50653195dd902b0901baff79bfe80944a901b5c2bd6a4ef260db0aa28"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/04-blind/off.json",
+      "sha256": "6d2a895a9eb9cb5a44ad29d84ab199d2b2f20d584871d0314b2ad29bf8f814de"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/04-blind/optical.csv",
+      "sha256": "cb9a7049be11927f5ac057ba6da7233d049b8ba692179d5437805f9f6ece2c22"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/04-blind/playback.json",
+      "sha256": "2751e0b5dcf866c2185838c5b27a361ca97ab772df9c08b826ae2db16ef501d1"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/04-blind/result.json",
+      "sha256": "9dfa80b2e61531ac0a7abd1dac3dba740e18729b981991d09a5ab54ae50b3c06"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/05-blind/off.json",
+      "sha256": "13d6bc1ae11ea8a5d1519d3a971fa76e9e9ae6110624bae2157bf61c96c479d8"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/05-blind/optical.csv",
+      "sha256": "1e3cd73b5771bb02c7853826e6531d49484ba076aedbc13d04cbab5924a55423"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/05-blind/result.json",
+      "sha256": "f6e44fbf25fd1b7d71feac21e63705e6f66a9653cadb68e2c0752fcba10816fd"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/06-blind/off.json",
+      "sha256": "429fc210778fcfffe77d0bf393618446efdbc27e52f87b6c54d16a9474d842bc"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/06-blind/optical.csv",
+      "sha256": "ffc27661815ade4a8e8426f34d785b3ce1640eb32c82b9ee3696f883a5ecbf2d"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/06-blind/playback.json",
+      "sha256": "7936ff102ba617687f9aa0dc42cfa29994dcd0321815f5f9ab728fe0162b0cb6"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/06-blind/result.json",
+      "sha256": "4ba98ee57a8ce721ee32061931fc124898fe9e7c8c1e74d67cc94e5abe3d9934"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/07-blind/off.json",
+      "sha256": "f97424efdf08de1a553d54f25d9a4609a781c672192a2423ff305e8eaddae2ab"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/07-blind/optical.csv",
+      "sha256": "f778022d2e62237ff50fb73648668eafe44d01ec00b32144d7d7bcd8d5b07080"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/07-blind/playback.json",
+      "sha256": "deb440445ad06cb2601c98fb670f91001d5b086fdacdb3305a336e455aa9a598"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/07-blind/result.json",
+      "sha256": "63cc49258a18fd39e2382d1d87ea61424216ca6e7d7e253fc5eb2f641679c62c"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/08-blind/off.json",
+      "sha256": "48eb4780153bc5507a36725e56ce610c6525794ebfd0a87d5c04ae0b0b443cce"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/08-blind/optical.csv",
+      "sha256": "7f342e95ed4b18ca2d2aa14a3f7129e78159ae6168688912636fbe5a8d79c3e6"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/08-blind/playback.json",
+      "sha256": "63b3beca2bc9d40b564244c72b13a7f46e284eeb81793042af6f9b6370c6e5d4"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/08-blind/result.json",
+      "sha256": "9dfc9668cf195bf40d26b3d6793a8bb9828a555cdd029265e4b945b38c35ea24"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/09-blind/off.json",
+      "sha256": "295503a77c8e6ea9fcdb674311b2dae5ecc809dfc9d604f95c42adbbace9b6c4"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/09-blind/optical.csv",
+      "sha256": "6b9c7f1f96ccec0d2e0226121996623e73d8c45ee0296a77870b037e32a3b356"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/09-blind/result.json",
+      "sha256": "8f02b631daaa4d368ecbdc6a42353d92ff4d78ea74f09859892887d9da7868d7"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/10-blind/off.json",
+      "sha256": "709bef441f1cf599d756c7e188a993db6f1d03e6079c4d64dcf7da735f6a7393"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/10-blind/optical.csv",
+      "sha256": "a3d77551c1894b4e981b13390417ed89675333e20828abe2d6d810bc054a3cb8"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/10-blind/result.json",
+      "sha256": "282d2135fae46596a70178e0bd9d5b8e3ee16e6e2173906a5a2f0b6082dcf11d"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/11-blind/off.json",
+      "sha256": "d005dbd990c89c83621ba93008926c43effaed2ffae24015894fa365963a7e8d"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/11-blind/optical.csv",
+      "sha256": "2aba9ca3f7026bd47c8841a97541425e40ad3a3cb1570754be24a0c29496a81f"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/11-blind/playback.json",
+      "sha256": "3741f960ad59d7e9daacd4796fbf3871a70979bf6a990fedd6cb320e7d672cdb"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/11-blind/result.json",
+      "sha256": "4e8a72bc99ebc3f82d88162b7a5910c3d0503ea25d80db68b85f5cff82cde12e"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/12-blind/off.json",
+      "sha256": "daa1370e4c7222d74ea91a7f42fc1ef0ccbb68893c5d6533f22a4f6bfe566d52"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/12-blind/optical.csv",
+      "sha256": "f24db75de291ee8a040b708ff23b2ae2f57c684a0f8823c02acca5be3f4f4ba1"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/12-blind/playback.json",
+      "sha256": "ade8c11446d47b66fc158172f6f7345c14d1cc1ff176bef3355bce007ae0690e"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/12-blind/result.json",
+      "sha256": "078f0a94c37595fac3d59c2d4982ea9bfd83750221c400185f3f8f576c53f3eb"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/13-drift/off.json",
+      "sha256": "8154a7e55ee2699c9622d13386929182de215338f303c4dc09a6dd2e9edb44da"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/13-drift/optical.csv",
+      "sha256": "daca559f8ee7e4b3f91dc5710416e536b85e8d3f29a20093d71f48eef062a33d"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/13-drift/playback.json",
+      "sha256": "6499676eae1f2d1df4f53d2fb704d799557323bbdf5b01b8bdfe255550283973"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/13-drift/result.json",
+      "sha256": "097173525a4ee16d5a49d033e7b6cdd1e6542e11be503a8fe86c0e698e298851"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/14-drift/off.json",
+      "sha256": "70cf95e9eb6bdb731e8882506ba750e7c6e3aab1838c03cd1c79c566afdac132"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/14-drift/optical.csv",
+      "sha256": "489ecaee7e1ea8e810f76be3b8ad1141613b89133364e0ece5f66c4b718f2f76"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/14-drift/playback.json",
+      "sha256": "c29eb12ca25fa40b7fd2deb4800e27b48886e2e795339097421431806ba9f945"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/14-drift/result.json",
+      "sha256": "a0ab37f99f03a25c721f6f12909d75ce22631c9d6c42852ee4747dff7ee245ce"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/15-drift/off.json",
+      "sha256": "2a3a5151de6e852543639d0618a3e954ddc904ae3ed27be6a9f166c591d79464"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/15-drift/optical.csv",
+      "sha256": "a04af6f21107fbfa57acc2322f0c40239aa67689a7ab44162f134e3349b5f544"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/15-drift/playback.json",
+      "sha256": "3efe9154b19f4192fd33f2f99e6da4d199e891a6f5c1dc9ee8607f34cf268ef5"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/15-drift/result.json",
+      "sha256": "7eb621e3c9fe4b3eda04ec67174a444dc99c87b4c2bdfb3531524c16a48e3b5e"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/basis.json",
+      "sha256": "635bfd954a4efe65239a4974f0cd744fbf86daabb26a261177f768cad58d978b"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/cleanup/off.json",
+      "sha256": "3b4957126a2801383b202fc75292a4842f9cb4c147be3edf52757abba78d05a6"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/doctor.json",
+      "sha256": "a9b61b94a8cb4f3189cb3553cfb60bbd1434c079633a05528fc20361aab4aef7"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/events.jsonl",
+      "sha256": "3a81ada1e3faadc65fc71ef950bc0f0d3a8f4b6956cccc523804610a8b8e064c"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/flipper.json",
+      "sha256": "cd3929069cbcb036770810ec79661ab9a69e1ebcc81f3e8c60023ce00d4987d7"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/optical.jsonl",
+      "sha256": "d59b60a2d894766f72b1742c1bb13dd79129149197108d4332df9f5d087ceb59"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/plan.json",
+      "sha256": "c71058294c9b89f0608cf78863acf448f2c8151b7dfad6c73e778ecc62d15162"
+    },
+    {
+      "path": "runs/ford-field/palette/20261204T125459Z-31b45d27/summary.json",
+      "sha256": "58e90bf4218e539b35e4704f9766f15884fa3927608d699d598546b398ba9b6b"
+    },
+    {
+      "path": "runs/ford-field/palette-install/chase-20261204T135219Z.json",
+      "sha256": "b0de9a03b94a3ca314b3bdd944e1ba34c77dd553285ea6e1491769f431b80e82"
+    },
+    {
+      "path": "runs/ford-field/rf-metrology/20261204T124236Z/availability.json",
+      "sha256": "c1ed495b1296da30309ac00c8c79e80d971b32551d8692d13e1d1e7dbf2fdf0f"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification/bootstrap-reset.jsonl",
+      "sha256": "67062a4258adc6039d3161ba6b7b04996f78f821afea56adceca82e12600ff48"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification/calibration.json",
+      "sha256": "5c14ab7607b0e59399bfbcef6f278681d4588f3ffffe73125bd7bc1f82e8243f"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification/compile.txt",
+      "sha256": "9954dce1b8d2a3b3000f918a0b57b870eba8ed6e92b88722539cb35c6c313f74"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification/dark-controls/1796385571497038400/dark/flipper.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification/dark-controls/1796385571497038400/dark/optical.csv",
+      "sha256": "32e680fdc761e3d8defdb7cfaff29fb17c4d71ba1b68a0c056bde2475633905f"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification/dark-controls/1796385571497038400/dark/timing.json",
+      "sha256": "f5ea09f60e9193153b445b24efe8239c78d66d258a0dfbc537f2d126e12bfbf9"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification/dark-controls/1796385571497038400/events.jsonl",
+      "sha256": "977a3ad98402ba4015f2793f79298af640f08123ff63a1e3b040137fcd404c9c"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification/dark-controls/1796385571497038400/markers.json",
+      "sha256": "79f11e112aa0d80622c3b89f47cd100f640f7702204e597dca60644758b282d9"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification/dark-controls/1796385571497038400/raw.jsonl",
+      "sha256": "79427e1539c49a4904eeecb17db2bc9f441cfce379b390a0419a0b83fc461307"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification/dark-controls/1796385571497038400/result.json",
+      "sha256": "f72e4c3df0efccbd7fed315226d9efaafe073a599eb0e6b2d9177714f866eb6c"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification/optical-raw.jsonl",
+      "sha256": "a89124eb38b5933112f5bd15607c2b7b2b36539a96484f2f5d862f629d90e8f1"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification/upload.txt",
+      "sha256": "a99f06ae503adaff7c148c008a71393aff87c75758b948ead58c9977197026ac"
+    },
+    {
+      "path": "runs/ford-field/rig-qualification-timing-20261204T130724Z/calibration.json",
+      "sha256": "247b9f3cb7274dacb9f8da7364193e8361c4438c24cefe34ce68f66971ae8e11"
+    },
+    {
+      "path": "runs/ford-field/visual-observation/20261204T140131Z/blue.json",
+      "sha256": "1c977d27e7037759cdfe639522469a38d9452b4297db59703457768b70b76293"
+    },
+    {
+      "path": "runs/ford-field/visual-observation/20261204T140131Z/doctor.json",
+      "sha256": "5361d42ada8f06ef9638e599ec8bb5bdda48a12855411d74baeb8f7be005472c"
+    },
+    {
+      "path": "runs/ford-field/visual-observation/20261204T140131Z/hashes.json",
+      "sha256": "776379c0bc7f8ea7aebcf52d5a9e9552bfb34f90b4827efc6a0154cc16de0093"
+    },
+    {
+      "path": "runs/ford-field/visual-observation/20261204T140131Z/observation.json",
+      "sha256": "331440e4bd03d01cb91c81172555bbfbe4eee57eddbe6a8e7950e87eb3a39da1"
+    },
+    {
+      "path": "runs/ford-field/visual-observation/20261204T140131Z/off.json",
+      "sha256": "ec2134163371d0793b1109eaf44f63aa9a712cc1c2d7f1a177b219ede80e102d"
+    },
+    {
+      "path": "runs/ford-field/visual-observation/20261204T140131Z/red.json",
+      "sha256": "3975e3bd5af896345041086ffd81cd1d2b5e6a3e0d775925ba2d85fe976de9a4"
+    }
+  ]
+}

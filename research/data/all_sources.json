@@ -1,0 +1,2358 @@
+[
+  {
+    "id": "SUP01",
+    "title": "PixMob Waveband product",
+    "url": "https://pixmob.com/products/led-wristbands/waveband",
+    "kind": "manufacturer",
+    "language": "en",
+    "access_status": "full_page_read",
+    "key_findings": "Manufacturer explicitly identifies Waveband as RF; current listing describes two RGB LEDs.",
+    "limitations": "Marketing family page, not Tourmaline pinout or packet specification.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP02",
+    "title": "PixMob Waveband 4 product",
+    "url": "https://pixmob.com/products/led-wristbands/waveband4",
+    "kind": "manufacturer",
+    "language": "en",
+    "access_status": "page_opened_relevant_extract_read",
+    "key_findings": "RF product family, useful identification context.",
+    "limitations": "Does not establish exact PCB, crystal, or regional packet compatibility.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP03",
+    "title": "CMT2210LH datasheet v0.7",
+    "url": "https://www.hoperf.com/uploads/CMT2210LH_Datasheet_EN-V0.7-250915_1757984208.pdf",
+    "kind": "manufacturer_datasheet",
+    "language": "en",
+    "access_status": "full_pdf_retrieved",
+    "key_findings": "OOK receiver; crystal table pairs 26.1522 MHz with nominal 915 MHz; pin and RF reference information.",
+    "limitations": "The local U3 identification remains probable rather than proven; do not promote datasheet pinout to verified local connectivity.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP04",
+    "title": "CC1101 product and datasheet",
+    "url": "https://www.ti.com/product/CC1101",
+    "kind": "manufacturer_datasheet",
+    "language": "en",
+    "access_status": "full_page_read",
+    "key_findings": "Chip supports ASK/OOK and 779-928 MHz among its ranges.",
+    "limitations": "Module matching network and antenna can be band-specific; chip capability alone does not qualify a board.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP05",
+    "title": "SX1276 product",
+    "url": "https://www.semtech.com/products/wireless-rf/lora-connect/sx1276",
+    "kind": "manufacturer_datasheet",
+    "language": "en",
+    "access_status": "full_page_read",
+    "key_findings": "Modulation options include OOK as well as LoRa.",
+    "limitations": "An RFM95 demonstration does not imply the PixMob protocol uses LoRa.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP06",
+    "title": "US10863607B2 projection systems patent",
+    "url": "https://patents.google.com/patent/US10863607B2/en",
+    "kind": "patent_primary_document",
+    "language": "en",
+    "access_status": "relevant_sections_read",
+    "key_findings": "Optical signaling example derives 694.44 us at 1440 bit/s with 38 kHz carrier; run-length constraints discussed.",
+    "limitations": "Patent describes alternatives and illustrative embodiments, not a complete shipping protocol or RF decoder specification.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP07",
+    "title": "PixMob School protocol slides",
+    "url": "https://academy.uat.pixmob.com/app/uploads/2022/05/2.PixMob-School-Intro-to-PixMob-Part-2-PM-Protocol-Reduce.pdf",
+    "kind": "manufacturer_training",
+    "language": "en",
+    "access_status": "search_excerpt_only_fetch_failed",
+    "key_findings": "Indexed excerpt describes command-based light pulses with each cue carrying sufficient parameters; slide revision June 16 2020.",
+    "limitations": "Web fetch returned 502 and direct download failed. Full slides not reviewed; not a raw packet specification.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP08",
+    "title": "WaveNode FCC filing",
+    "url": "https://fccid.io/2ADS4WAVENODE",
+    "kind": "manufacturer_regulatory_filing_mirror",
+    "language": "en",
+    "access_status": "filing_index_read",
+    "key_findings": "915 MHz transmitter filing; manual, internal photographs and report linked.",
+    "limitations": "Index is a mirror of primary filing. Different device from receiver wristband. Confidential exhibits not retrieved.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP09",
+    "title": "Adjustable Wave Node FCC filing",
+    "url": "https://fccid.io/2ADS4-ADJWAVENODE",
+    "kind": "manufacturer_regulatory_filing_mirror",
+    "language": "en",
+    "access_status": "filing_index_read",
+    "key_findings": "915.2 MHz transmitter filing; manual and test-report landing pages inspected.",
+    "limitations": "Transmitter identity/frequency does not prove the target receiver center frequency.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP10",
+    "title": "WaveNode Gen 2 FCC filing",
+    "url": "https://fccid.io/2ADS4WAVENODEG2",
+    "kind": "manufacturer_regulatory_filing_mirror",
+    "language": "en",
+    "access_status": "filing_index_read",
+    "key_findings": "922.3 MHz transmitter filing and exhibit pointers.",
+    "limitations": "Does not establish 922 MHz for the target's 26.1522 MHz crystal.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP11",
+    "title": "Wave Node user manual exhibit",
+    "url": "https://fccid.io/2ADS4-ADJWAVENODE/User-Manual/Users-Manual-6586277",
+    "kind": "manufacturer_regulatory_manual",
+    "language": "en",
+    "access_status": "landing_page_read",
+    "key_findings": "Pointer to manufacturer operating manual.",
+    "limitations": "Full PDF not reviewed.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP12",
+    "title": "Wave Node test report exhibit",
+    "url": "https://fccid.io/2ADS4-ADJWAVENODE/Test-Report/Test-Report-6586273",
+    "kind": "regulatory_test_report",
+    "language": "en",
+    "access_status": "landing_page_read",
+    "key_findings": "Pointer to RF emissions/test evidence.",
+    "limitations": "Full report not reviewed; not a decoder.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP13",
+    "title": "PixMob WASH 3.5 user guide",
+    "url": "https://fccid.io/m/dc1f57eee54c9f2431a92cb856890f91ffcec19eb17ce9b400a5278abdf024dc.pdf",
+    "kind": "manufacturer_manual",
+    "language": "en",
+    "access_status": "search_excerpt_only",
+    "key_findings": "IR fixture guide includes Auto/Pro2 mode selection.",
+    "limitations": "Manual for transmitter controls, not a verified wristband packet decoder.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP14",
+    "title": "PixMob controllers brochure",
+    "url": "https://exhibitorsearch.messefrankfurt.com/images/original/mics/10000005202401/0015034692/1705949668189_1320080405.pdf",
+    "kind": "manufacturer_brochure",
+    "language": "en",
+    "access_status": "search_excerpt_only",
+    "key_findings": "Separates DMX-controlled IR wash/moving heads and RF nodes.",
+    "limitations": "Catalog context only; full brochure not reviewed.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP15",
+    "title": "Wristbandito CrowdSync reverse engineering",
+    "url": "https://fkfd.me/projects/wristbandito/",
+    "kind": "first_person_adjacent_project",
+    "language": "en",
+    "access_status": "search_excerpt_read",
+    "key_findings": "Separate-brand example identifies CMT2210LH with a 27.1412 MHz crystal.",
+    "limitations": "CrowdSync, not PixMob. Useful anti-conflation pointer; no compatibility claim.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP16",
+    "title": "OpenAI model selection",
+    "url": "https://learn.chatgpt.com/docs/model-selection",
+    "kind": "workflow_guidance",
+    "language": "en",
+    "access_status": "full_page_read",
+    "key_findings": "Used Astra for demanding protocol analysis and Sol for multi-source research.",
+    "limitations": "Guidance informed staffing; not PixMob evidence.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP17",
+    "title": "OpenAI subagents guidance",
+    "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+    "kind": "workflow_guidance",
+    "language": "en",
+    "access_status": "page_opened",
+    "key_findings": "Reference for delegated independent subtasks and supervisor workflow.",
+    "limitations": "Not PixMob evidence.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP18",
+    "title": "SkyThes XIAO ESP32-C6 controller",
+    "url": "https://github.com/SkyThes/PixMob-bracelet-ESP32-C6-Controller",
+    "kind": "implementation_readme",
+    "language": "en",
+    "access_status": "full_readme_read",
+    "key_findings": "Reports a SPI initialization/detection issue on ESP32-C6 and an 868.49 MHz CEMENT controller.",
+    "limitations": "Frequency is an implementation setting, not a universal EU center; no independent bench retest.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP19",
+    "title": "Finnish PixMob goal lights",
+    "url": "https://github.com/KalleLan/PixmobOhjaus",
+    "kind": "implementation_readme",
+    "language": "fi",
+    "access_status": "full_readme_read_translated",
+    "key_findings": "CEMENT V1.1r3, 24.8117 MHz crystal, 868.415 MHz ESP32/CC1101 goal-light controller; derives from existing protocol work.",
+    "limitations": "Wake duration and radio policy statements are project-specific; not validated here.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP20",
+    "title": "GitHub PixMob repository search",
+    "url": "https://api.github.com/search/repositories?q=pixmob&per_page=100&sort=stars",
+    "kind": "discovery_inventory",
+    "language": "en",
+    "access_status": "full_api_response_saved",
+    "key_findings": "63 non-fork search matches at collection time, including unrelated name collisions.",
+    "limitations": "Search matches are not 63 independent successful projects.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "SUP21",
+    "title": "GitHub PixMob forks search",
+    "url": "https://api.github.com/search/repositories?q=pixmob+fork%3Aonly&per_page=100&sort=updated",
+    "kind": "discovery_inventory",
+    "language": "en",
+    "access_status": "two_api_pages_saved",
+    "key_findings": "127 fork matches inventoried in two pages.",
+    "limitations": "Metadata only; forks are not independently read, tested, or credited as separate discoveries.",
+    "accessed_date": "2026-11-28",
+    "registry_file": "data/supervisor_sources.json"
+  },
+  {
+    "id": "tourmaline-59",
+    "title": "PIXMOB TOURMALINE V0.5.0 (RF) [Shakira Americas]",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/59",
+    "kind": "GitHub issue",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Same named PCB revision, related Americas SKU ending AA-1-2. European respondent reports receiver output and visible flash at about 868.4 MHz, plus a duty-cycled standby profile.",
+    "limitations": "No Americas receiver output or replay. The 914.6 MHz calculation uses 26.1322 MHz, a contested reading contradicted by the local 26.1522 marking. Receiver identity remains a hypothesis.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "tourmaline-eu-v052",
+    "title": "Add Tourmaline band support — issue #2",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/issues/2",
+    "kind": "GitHub issue and attached code",
+    "language": "en",
+    "access_status": "opened issue body; attachment links found",
+    "key_findings": "Reports European V0.5.2 control with generated 868.41 MHz files. Standard Wave2 files failed. On its tested setup, flash wake followed immediately by color failed, while inserting a pause worked. Author corrects apparent Americas crystal reading to 26.1522.",
+    "limitations": "European V0.5.2 sample only. Issue explicitly has no live venue capture or Americas test. Wake duration and bit-time changes were not isolated. Attachment tests are author-reported software checks.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "tourmaline-crystal-datasheet",
+    "title": "HopeRF CMT2210LH datasheet V0.7",
+    "url": "https://www.hoperf.com/uploads/CMT2210LH_Datasheet_EN-V0.7-250915_1757984208.pdf",
+    "kind": "manufacturer datasheet",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Pairs a 26.1522 MHz crystal with nominal 915 MHz operation for CMT2210LH.",
+    "limitations": "Candidate receiver datasheet. Does not prove local IC identity, its pin connections or exact tuned carrier.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "shakira-oem",
+    "title": "Shakira — Inmersión total: Contigo, mi vida",
+    "url": "https://pixmob.com/es/proyectos/shakira",
+    "kind": "manufacturer case study",
+    "language": "es",
+    "access_status": "opened",
+    "key_findings": "PixMob reports Waveband 4 wristbands and an RF node on the Shakira stadium tour.",
+    "limitations": "No board revision, SKU, per-show carrier or waveform.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "pixmob-family",
+    "title": "Pulseras LED para experiencias inmersivas favoritas de los fanáticos",
+    "url": "https://www.pixmob.com/es/productos/todas-pulseras",
+    "kind": "manufacturer catalog",
+    "language": "es",
+    "access_status": "search snippet only; direct open timed out",
+    "key_findings": "Separates X infrared models from Waveband RF models.",
+    "limitations": "Appearance alone does not assign firmware or radio settings.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "cement-na",
+    "title": "Reverse engineering a PixMob RF LED wristband to work with ESPHome",
+    "url": "https://smarthomesellout.com/blog/2026-09-01-reverse-engineering-a-pixmob-rf-wristband/",
+    "kind": "first-person maker blog",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Reports 915.33 MHz CEMENT V1.1/W2 Gen3 control, high-brightness battery brownouts, and poorer range from the 433 MHz-tuned module.",
+    "limitations": "One sample, one home and separate PCB family. Carrier for other deployments is not individually verified here.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "cement-esphome",
+    "title": "bharvey88/esphome-pixmob",
+    "url": "https://github.com/bharvey88/esphome-pixmob",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "ESPHome component with Waveband encoder and CC1101 control; companion to the same CEMENT V1.1 validation.",
+    "limitations": "Same test lineage as the maker blog; results limited to the author’s unit.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "waveband-encoder",
+    "title": "sueppchen/PixMob_waveband",
+    "url": "https://github.com/sueppchen/PixMob_waveband",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Arduino/CC1101 implementation, checksum and 6b/8b notes, photos and EEPROM material for the CEMENT Waveband project.",
+    "limitations": "Credits Weidman and Abouhatab. Exact Tourmaline compatibility needs testing.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "waveband-captures",
+    "title": "Weidman RF capture and playback notes",
+    "url": "https://raw.githubusercontent.com/danielweidman/pixmob-ir-reverse-engineering/main/rf/README.md",
+    "kind": "repository documentation",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Recorded and cleaned Waveband RF captures; participant reports a Frankfurt sample responding around 868–869 MHz close up and 868.000 MHz at 10 m.",
+    "limitations": "Author reports first-pass sweep on one donated band and generic 915 MHz range, not a crystal-derived carrier or Tourmaline identification; README retains older open questions.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "waveband-early-hackster",
+    "title": "Reusing PIXMOB Waveband Without Flipper Zero",
+    "url": "https://www.hackster.io/abouhatab/reusing-pixmob-waveband-without-flipper-zero-040f3a",
+    "kind": "maker tutorial",
+    "language": "en",
+    "access_status": "search snippet only; direct open 403",
+    "key_findings": "Early Waveband reuse article indexed with a later CC1101 follow-up. Sueppchen credits it.",
+    "limitations": "No technical finding depends on the restricted page.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "waveband-early-code",
+    "title": "Controlling PIXMOB Waveband with WeMos D1 Mini and CC1101",
+    "url": "https://github.com/MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Waveband implementation cited by SkyThes as the source for a port.",
+    "limitations": "Source lineage link. Do not count it as separate verification of the port.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "wave2-flipper",
+    "title": "weeknds/pixmob-wave2-flipper-zero",
+    "url": "https://raw.githubusercontent.com/weeknds/pixmob-wave2-flipper-zero/main/README.md",
+    "kind": "repository documentation",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "European Wave2 868.415 MHz group-0 persistent control. Reports corrected CRC and line-code orientation and publishes wake-plus-action versus quick files with tests.",
+    "limitations": "Tests validate frame generation; documentation is one project’s RF claim and offers no Americas Tourmaline test.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "wave2-protocol",
+    "title": "weeknds Wave2 RF protocol",
+    "url": "https://raw.githubusercontent.com/weeknds/pixmob-wave2-flipper-zero/main/PROTOCOL.md",
+    "kind": "repository protocol notes",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Publishes known vectors, CRC-12, line coding, wake behavior and waveform timing.",
+    "limitations": "Same project as wave2-flipper. Values scoped to tested European Wave2.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "wave2-live-fr",
+    "title": "Atomik31/Pixmob-live",
+    "url": "https://raw.githubusercontent.com/Atomik31/Pixmob-live/main/README.md",
+    "kind": "repository documentation",
+    "language": "fr",
+    "access_status": "opened",
+    "key_findings": "French Wave2 project describes a web UI connected through XIAO ESP32-S3 UART to a Flipper CC1101 at 868.41 MHz. Troubleshooting covers double power supply and wake.",
+    "limitations": "Test-web mode tests UI without RF hardware. README’s US frequency is not a Tourmaline measurement.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "cement-debug-fr",
+    "title": "Journal de débogage — rf-light-pixmob-waveband",
+    "url": "https://raw.githubusercontent.com/My5t3r10us/rf-light-pixmob-waveband/main/docs/04-journal-debogage.md",
+    "kind": "first-person debugging log",
+    "language": "fr",
+    "access_status": "opened",
+    "key_findings": "Documents ESP32-C3 boot strap conflict, floating SPI, false CC1101 detection, 10 effect repeats failing where a longer sequence derived from a capture worked, and wrong-frequency transmissions. Sample is CEMENT V1.1r3.",
+    "limitations": "Board-specific wiring and wake repetitions; debug journal does not test Tourmaline.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "cement-debug-rf",
+    "title": "My5t3r10us/rf-light-pixmob-waveband",
+    "url": "https://github.com/My5t3r10us/rf-light-pixmob-waveband",
+    "kind": "repository",
+    "language": "fr",
+    "access_status": "opened",
+    "key_findings": "CC1101 control of CEMENT V1.1r3 with source and captures.",
+    "limitations": "Same work as cement-debug-fr.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "cement-c6",
+    "title": "SkyThes/PixMob-bracelet-ESP32-C6-Controller",
+    "url": "https://github.com/SkyThes/PixMob-bracelet-ESP32-C6-Controller",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "XIAO ESP32-C6 port for CEMENT V1.1; documents SPI library initializing wrong pins, and lists 868.49 MHz as its operating setting.",
+    "limitations": "Sample and sender port specific; derivative of Abouhatab.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "wave2-fi",
+    "title": "KalleLan/PixmobOhjaus",
+    "url": "https://github.com/KalleLan/PixmobOhjaus",
+    "kind": "repository",
+    "language": "fi",
+    "access_status": "opened",
+    "key_findings": "Uses an EU CEMENT V1.1r3 Wave2 sample as a goal light with ESP32 plus CC1101.",
+    "limitations": "One implementation lineage; no Americas or Tourmaline evidence.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "nrf905-forum",
+    "title": "Pixmob OOK Project using nRF905",
+    "url": "https://forum.arduino.cc/t/pixmob-ook-project-using-nrf905/1252427",
+    "kind": "Arduino forum",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Forum identifies modulation mismatch between nRF905 GFSK and OOK payload; CC1101 is suggested.",
+    "limitations": "No demonstrated replay, sample SKU or documented follow-up.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "argentina-phone",
+    "title": "Using IR blaster from an Android phone",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/10",
+    "kind": "GitHub issue",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Argentina Coldplay wristband worked with new batteries and Arduino Nano/raw IR, then with custom irplus file on Redmi Note 7. Contributor found Hisense app incompatibility.",
+    "limitations": "The Hisense model/API failure mechanism is unspecified. A built-in blaster alone proves neither app access nor correct payload.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "redmi-phone",
+    "title": "Pixmob irplus remote example",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/13",
+    "kind": "GitHub issue",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Redmi Note 9 user made a palette and fades from the prior custom-code guide.",
+    "limitations": "Short effects require repeated activations in this file. No RF compatibility.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "irplus-one-shot",
+    "title": "Constantly blinking irplus remote instead of clicking each button",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/50",
+    "kind": "GitHub issue",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Independent user says imported colors work one at a time and asks for automatic cycling.",
+    "limitations": "No continuous show mode or phone model reported.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "toronto-phone",
+    "title": "Pixmob wristband from Imagine Dragons’ Mercury Concert — Toronto 2022",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/1",
+    "kind": "GitHub issue",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Participant tried about 50 preset remotes without response. Collaborator points out the need for the actual raw protocol and describes a different unit that briefly responded after battery reinsertion.",
+    "limitations": "Report alone does not identify the Toronto receiver, frequency, or cause of the nonresponse.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "ir-capture",
+    "title": "Weidman IR reverse-engineering project",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Flipper concert IR captures, targeted experiments, working effect library and opaque recordings. Multiple 2014–2021 units tested.",
+    "limitations": "Three immediate initial responses among over 100 captures; configuration interpretation was a hypothesis. IR findings are hardware-specific.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "ir-codecs",
+    "title": "jamesw343/PixMob_IR protocol notes",
+    "url": "https://raw.githubusercontent.com/jamesw343/PixMob_IR/master/docs/ir_protocol.md",
+    "kind": "repository protocol notes",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Firmware-derived IR command and group/configuration descriptions with concrete fields.",
+    "limitations": "Scope is decoded IR firmware, not Tourmaline RF or every newer badge.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "ir-eeprom-16",
+    "title": "Something Interesting… EEPROM",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/16",
+    "kind": "GitHub issue",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Publishes a 24C02 dump. Character decoding and binwalk did not reveal a useful interpretation in the initial analysis.",
+    "limitations": "Dump contents alone do not establish field meanings.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "ir-eeprom-cra0",
+    "title": "cra0/Pixmob-IR-Reversing",
+    "url": "https://github.com/cra0/Pixmob-IR-Reversing",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Bus Pirate EEPROM dumps from multiple IR boards and observations of MCU initialization/configuration behavior.",
+    "limitations": "IR device evidence. A suspected write-back or reset on an IR band does not establish RF persistence.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "ir-pot-hackaday",
+    "title": "PixMob Wristband Protocol Reverse-Engineering Groundwork — comments",
+    "url": "https://hackaday.com/2022/08/06/pixmob-wristband-protocol-reverse-engineering-groundwork/#comments",
+    "kind": "article comments",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Self-identified PixMob developer describes preassigned group IDs for global IR. Other commenters report failed generic RF replay on different CrowdLED hardware.",
+    "limitations": "Identity not independently verified. Group comment concerns IR. Separate CrowdLED comment branch is a cross-vendor comparison.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "ndp-2016",
+    "title": "yeokm1/reverse-engineering-ndp2016-wristband",
+    "url": "https://github.com/yeokm1/reverse-engineering-ndp2016-wristband",
+    "kind": "repository",
+    "language": "en-SG",
+    "access_status": "opened",
+    "key_findings": "Singapore NDP 2016 IR board schematic plus unsuccessful blind brute force due to scan time and search space.",
+    "limitations": "Original control waveform was unavailable to this attempt. Code included without completed scan.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "ndp-isp",
+    "title": "Hacking the NDP Pixmob bands — How I got the LED band to run my code",
+    "url": "https://jg.sn.sg/ndp-pixmob-1/",
+    "kind": "first-person maker blog",
+    "language": "en-SG",
+    "access_status": "opened",
+    "key_findings": "Custom ISP programmer and Arduino integration for NDP 2016 ABOV MC81F4204; vendor programmer sourcing and flash limitations documented.",
+    "limitations": "MCU reprogramming is a different achievement from original IR recovery.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "ndp-2019",
+    "title": "Teardown of NDP2019 LED wristband",
+    "url": "https://yeokhengmeng.com/2019/08/teardown-of-ndp2019-led-wristband/",
+    "kind": "first-person teardown",
+    "language": "en-SG",
+    "access_status": "opened",
+    "key_findings": "Teardown and schematic for Singapore NDP 2019 IR wristband; attempted power observation without an event capture.",
+    "limitations": "Author labels unmarked MCU and U2 EEPROM identifications as tentative.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "peru-esp8266",
+    "title": "Sincronizar la pulsera de los conciertos (PixMob) con música utilizando un ESP8266",
+    "url": "https://carlosganoza.com/2022/11/30/sincronizar-pulsera-de-los-conciertos-pximob-con-musica-utilizando-un-esp8266/",
+    "kind": "first-person maker blog",
+    "language": "es",
+    "access_status": "opened",
+    "key_findings": "Bad Bunny IR band; ESP8266 substitutes for undelivered Flipper; transistor-driven emitter and reused IR code work in music project.",
+    "limitations": "The source reports weak light with a directly connected LED. Specific IR hardware and application.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "peru-esp8266-code",
+    "title": "drneox/pixmob-music-rhythm",
+    "url": "https://github.com/drneox/pixmob-music-rhythm",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Code linked by the original ESP8266 build author.",
+    "limitations": "Companion to peru-esp8266; no new replication claimed.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "camarita-phone",
+    "title": "LiminalEcho/pixmob-camarita-bad-bunny",
+    "url": "https://github.com/LiminalEcho/pixmob-camarita-bad-bunny",
+    "kind": "repository",
+    "language": "es/en",
+    "access_status": "opened",
+    "key_findings": "Author reports Xiaomi 14T Pro / irplus control on a Bad Bunny DTMF camera badge and distinguishes it from unavailable autonomous loop.",
+    "limitations": "Sample SKU and firmware unspecified. Xiaomi crash workaround listed, not independently tested.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "camarita-failure",
+    "title": "Reverse engineering Pixmob from Bad Bunny DtMf Concert",
+    "url": "https://rntlab.com/question/reverse-engineering-pixmob-from-bad-bunny-dtmf-concert/",
+    "kind": "RNT Lab forum",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Poster reports no response after recursive .ir replay on B-1-RGB-100-AA-0-2, with post-show autonomous flashing previously observed.",
+    "limitations": "No confirmed cause or recovery. Contrasting badge successes lack matching complete identification.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "camarita-madrid",
+    "title": "xv0rtex/bb-pixmob-home",
+    "url": "https://github.com/xv0rtex/bb-pixmob-home",
+    "kind": "repository",
+    "language": "es",
+    "access_status": "opened",
+    "key_findings": "Madrid attendee reports working ESP32/KY-005 raw IR, Home Assistant and HomeKit pipeline; repeats transmissions for reliability.",
+    "limitations": "Code reuse of known IR patterns. Warning about fixed-NEC hardware is a design diagnosis, not a measured failure in the README.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "camarita-uninitialized",
+    "title": "Uninitialized Bad Bunny DTMF 2026 PixMob Camera Badge available for testing",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/65",
+    "kind": "GitHub issue",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Reports an apparently uninitialized B-1-RGB-100-AA-0-2 sample available for comparative testing.",
+    "limitations": "Owner’s history and hypothesis, with no evidence of confirmed initialization mechanism or payload.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "mexico-cross-claim",
+    "title": "Configura la cámara del concierto de Bad Bunny",
+    "url": "https://www.tvazteca.com/aztecauno/estilo-de/configurar-camara-del-concierto-de-bad-bunny-desde-celular-ks-notas/",
+    "kind": "media report",
+    "language": "es-MX",
+    "access_status": "opened",
+    "key_findings": "Attributes badge IR instructions to Diemzey and generalizes them to Shakira bands.",
+    "limitations": "No Shakira model or replay proof. For Shakira’s RF Waveband 4 use the manufacturer case study.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "chile-dtmf",
+    "title": "Regalo sorpresa en show de Bad Bunny en Chile causa furor",
+    "url": "https://www.radioagricultura.cl/entretencion/regalo-sorpresa-en-show-de-bad-bunny-en-chile-causa-furor-como-se-apaga-esto_20260112/",
+    "kind": "media report",
+    "language": "es-CL",
+    "access_status": "opened",
+    "key_findings": "Reports Santiago attendees asking how to stop post-show flashing and trying covers.",
+    "limitations": "No circuit ID, IR characterization or reproducible command; evidence of attendee reports.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "brazil-wristband",
+    "title": "Jovem faz gambiarra para reativar pulseira do Coldplay — e consegue!",
+    "url": "https://www.uol.com.br/splash/noticias/2023/04/02/estudante-de-engenharia-faz-pulseira-da-banda-coldplay-funcionar-apos-show.amp.htm",
+    "kind": "maker interview",
+    "language": "pt-BR",
+    "access_status": "opened",
+    "key_findings": "Interview reports Coldplay band color control with transistor, Arduino and IR emitter.",
+    "limitations": "No repository, raw timing, board revision or independent reproduction. News video not watched.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "japan-nature",
+    "title": "NatureRemo × IR制御 × PIXMOB",
+    "url": "https://zenn.dev/dateshim/articles/a690637f31b358",
+    "kind": "first-person maker tutorial",
+    "language": "ja",
+    "access_status": "opened",
+    "key_findings": "Japanese author reports sending converted raw IR pulses from Nature Remo 2 Local API to PixMob and describes API-response versus receiver troubleshooting.",
+    "limitations": "Uses community IR signals. No Tourmaline test.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "japan-atoms3",
+    "title": "AtomS3系でPIXMOBを光らせるIRコントローラー",
+    "url": "https://zenn.dev/dateshim/articles/91fb95fc2cda45",
+    "kind": "first-person maker tutorial",
+    "language": "ja",
+    "access_status": "opened",
+    "key_findings": "Same author tested M5Stack AtomS3, AtomS3 Lite and AtomS3R built-in IR outputs against an X2; pin assignments differ.",
+    "limitations": "A second transmitter implementation by the same person, using existing IR code.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "japan-tiny",
+    "title": "goldeye1972/Tiny-PixMob-IR",
+    "url": "https://github.com/goldeye1972/Tiny-PixMob-IR",
+    "kind": "repository",
+    "language": "ja",
+    "access_status": "opened",
+    "key_findings": "Japanese README describes a megaTinyCore port of the James IR library.",
+    "limitations": "Port scope, without Tourmaline or RF applicability.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "hfo4-audio",
+    "title": "HFO4/pixmob-web-controller",
+    "url": "https://github.com/HFO4/pixmob-web-controller",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Web UI generates audio waveforms for a compatible external IR emitter; no built-in Android or iPhone emitter is required by the stated audio path.",
+    "limitations": "README is English. Recommended iPhone dongle compatibility is author guidance, not exhaustive device testing.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "broadlink-demo",
+    "title": "Coldplay LED Wristbands — Jack Devonshire",
+    "url": "https://jackdevonshire.co.uk/portfolio/coldplay-wristband",
+    "kind": "first-person maker portfolio",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Author uses Python and Broadlink RM4 Pro to synchronize community IR codes with music; links to actual source.",
+    "limitations": "One build lineage, related Reddit post need not be counted as a separate replication.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "broadlink-code",
+    "title": "jackdevonshire/PixMob-Coldplay",
+    "url": "https://github.com/jackdevonshire/PixMob-Coldplay",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Source for the Broadlink implementation and timing examples.",
+    "limitations": "Same lineage as broadlink-demo.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "coldplay-reddit",
+    "title": "I got the bracelet working!",
+    "url": "https://www.reddit.com/r/Coldplay/comments/1nd84vs/i_got_the_bracelet_working/",
+    "kind": "Reddit thread",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Poster reports music sync with Python and a Broadlink RM4 Pro.",
+    "limitations": "Treat as dependent when paired with the matching Broadlink project; no board ID.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "eras-reset",
+    "title": "How to reset a PIXMOB braclet?",
+    "url": "https://www.reddit.com/r/arduino/comments/14run4r/how_to_reset_a_pixmob_braclet/",
+    "kind": "Reddit thread",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "User reports Flipper color control then loss of autonomous rainbow effect; a reply links an Arduino IR-effects tool.",
+    "limitations": "No confirmed restore or payload diagnosis.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "deus-video",
+    "title": "The Secret Behind Interactive LED Wristbands at Concerts and Shows",
+    "url": "https://www.youtube.com/watch?v=JGP98IDCrTc",
+    "kind": "YouTube creator description",
+    "language": "fr; indexed metadata en",
+    "access_status": "indexed description only; direct fetch failed",
+    "key_findings": "Creator chapters describe a Flipper reactivation, analysis of circuit and IR receiver, and simplified diagram.",
+    "limitations": "Video and transcript not reviewed; metadata alone does not establish board identity or exact procedure.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "clive-video",
+    "title": "IR controlled concert LED wristband",
+    "url": "https://www.youtube.com/watch?v=tkHmD0BZK04",
+    "kind": "YouTube creator description",
+    "language": "en",
+    "access_status": "indexed description only; direct fetch failed",
+    "key_findings": "Author says fresh AAA cells produced no self-test in the IR PixMob unit.",
+    "limitations": "Observation from description only. DIAMOND V2.3 attribution comes from the German forum, not independently checked here.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "german-boards",
+    "title": "Wie funktioniert dieses Leuchtarmband von einem Konzert?",
+    "url": "https://www.mikrocontroller.net/topic/567613",
+    "kind": "electronics forum",
+    "language": "de",
+    "access_status": "opened",
+    "key_findings": "Forum shares DIAMOND V4.4A and DIAMOND V2.3 markings and debates unidentified U2.",
+    "limitations": "Mixed hardware and forum inference, with no confirmation of U2 or equivalence to Tourmaline.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "german-coldplay",
+    "title": "Wie funktioniert diese Funkübertragung?",
+    "url": "https://www.mikrocontroller.net/topic/540684",
+    "kind": "electronics forum",
+    "language": "de",
+    "access_status": "opened",
+    "key_findings": "Forum covers Coldplay-era IR/RF ambiguity and points readers to original community work.",
+    "limitations": "Discussion mostly explanatory, with no Tourmaline measurement.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "heise-paywall",
+    "title": "Arduino-Projekt: LED-Armband vom Taylor-Swift-Konzert wieder leuchten lassen",
+    "url": "https://www.heise.de/ratgeber/Arduino-Projekt-LED-Armband-vom-Tailor-Swift-Konzert-wieder-leuchten-lassen-10003035.html",
+    "kind": "maker magazine",
+    "language": "de",
+    "access_status": "search lead; direct access restricted",
+    "key_findings": "German Arduino IR project linked from Mikrocontroller.net.",
+    "limitations": "Full source not consulted; forum-attached printout not used.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "xyloshield",
+    "title": "StefanKrupop/XyloShield",
+    "url": "https://github.com/StefanKrupop/XyloShield",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Dedicated RFM26W / Arduino / DMX project studying Xylobands’ RF packets.",
+    "limitations": "Separate vendor, board, and protocol.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "waveband4-reddit",
+    "title": "Can a Pixmod wristband be re-used?",
+    "url": "https://www.reddit.com/r/AskElectronics/comments/1q4hakw/can_a_pixmod_wristband_be_reused/",
+    "kind": "Reddit thread",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "Poster calls their board Waveband 4 and asks about reusing the LEDs with ESPHome.",
+    "limitations": "Comments speculate about LED pinout and control; no reported result or independently verified revision.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "komaden-jp",
+    "title": "PIXMOB — Komaden product catalog",
+    "url": "https://www.komaden.co.jp/wp/wp-content/uploads/2017/05/komaden_catalog_pixmob-3.pdf",
+    "kind": "vendor catalog",
+    "language": "ja",
+    "access_status": "search discovery only",
+    "key_findings": "Japanese PixMob commercial/event material.",
+    "limitations": "No firsthand protocol or reuse finding drawn from it.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "live-lab-kr",
+    "title": "Live Lab PixMob presentation",
+    "url": "https://www.live-lab.com/en/_files/ugd/16713b_c9a6208e09e7447a9e427bd818eda891.pdf",
+    "kind": "vendor deck",
+    "language": "ko/en metadata",
+    "access_status": "search discovery only",
+    "key_findings": "Regional PixMob event material surfaced by Korean queries.",
+    "limitations": "No independent maker test found through this lead.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "remaya-my",
+    "title": "Tahniah! Malaysia Antara Negara Tertinggi Pulangkan Gelang Xylobands Setelah Selesai Konsert Coldplay",
+    "url": "https://www.remaja.my/tahniah-malaysia-antara-negara-tertinggi-pulangkan-gelang-xylobands-setelah-selesai-konsert-coldplay/",
+    "kind": "event media",
+    "language": "ms",
+    "access_status": "search discovery only",
+    "key_findings": "Malay Coldplay article surfaced as a bracelet-return story and calls the products Xylobands.",
+    "limitations": "No teardown, identity check, capture or reuse result.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "githot-mirror",
+    "title": "GitHot mirror of Weidman project",
+    "url": "https://githot.net/projects/danielweidman/pixmob-ir-reverse-engineering",
+    "kind": "repository mirror",
+    "language": "en",
+    "access_status": "search discovery only",
+    "key_findings": "Cross-link lead for original source.",
+    "limitations": "Duplicate of Weidman repository. No independent reproduction.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "french-diamond-57",
+    "title": "Stand-alone controller. Can I help?",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/57",
+    "kind": "GitHub issue",
+    "language": "en",
+    "access_status": "search discovery only",
+    "key_findings": "French event attendee identifies an Indochine IR Diamond V4.4A and describes a portable IR sender.",
+    "limitations": "No measurement or claimed venue result relied on; demo not reviewed.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "dtmf-model-only",
+    "title": "flane12/Resusitate-Bad-Bunny-DtMF-pixmob",
+    "url": "https://github.com/flane12/Resusitate-Bad-Bunny-DtMF-pixmob",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "opened",
+    "key_findings": "README identifies B-1-RGB-100-AA-0-2 on a Bad Bunny 2026 item.",
+    "limitations": "Readme contains no substantive procedure or outcome.",
+    "registry_file": "agents/community_sources.json"
+  },
+  {
+    "id": "ndp16-article",
+    "title": "NDP 2016 partial reverse engineering",
+    "url": "https://yeokhengmeng.com/2016/08/partial-reverse-engineering-the-ndp-2016-led-wristband/",
+    "kind": "author article",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Teardown, ABOV board schematic, trial apparatus and the reason unconstrained brute force stopped.",
+    "limitations": "No accepted IR code or MCU image.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "ndp16-repo",
+    "title": "NDP 2016 wristband schematics and brute force",
+    "url": "https://github.com/yeokm1/reverse-engineering-ndp2016-wristband",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "KiCad and Arduino/MicroView files. Photocell provides an automated visible-light trigger.",
+    "limitations": "Brute-force run incomplete.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "abov-article",
+    "title": "How the NDP LED band ran custom code",
+    "url": "https://jg.sn.sg/ndp-pixmob-1/",
+    "kind": "author article",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Successful 81F4204 firmware replacement, failed programmer leads, short flash-write endurance and example experiments.",
+    "limitations": "Custom firmware used direct ISP. No production IR decoder or stock dump.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "abov-repo",
+    "title": "ABOVISP board, firmware, software and examples",
+    "url": "https://github.com/jglim/ABOVISP",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Arduino Pro Micro programmer and Arduino IDE support for the ABOV MC81F4204 board.",
+    "limitations": "Specific to the identified NDP 2016 MCU and fixture.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "abov-demo",
+    "title": "Hackware NDP 2016 firmware demo",
+    "url": "https://www.youtube.com/watch?v=50LL-n7xZp8",
+    "kind": "video",
+    "language": "en",
+    "access_status": "discovered-not-viewed",
+    "key_findings": "Companion demonstration identified by author and search results.",
+    "limitations": "Video playback was outside the review.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "ndp19-article",
+    "title": "NDP 2019 LED wristband teardown",
+    "url": "https://yeokhengmeng.com/2019/08/teardown-of-ndp2019-led-wristband/",
+    "kind": "author article",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "2019 board photos, schematic, LED checks and likely emitter sighting.",
+    "limitations": "Unmarked MCU identity tentative.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "ndp19-repo",
+    "title": "NDP 2019 teardown KiCad files",
+    "url": "https://github.com/yeokm1/ndp2019-wristband-teardown",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Documents the circuit and possible ABOV part, along with a pinout discrepancy.",
+    "limitations": "No control protocol established.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-primary",
+    "title": "PixMob IR and RF Reverse Engineering Project",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Live IR capture and targeted search, raw code definitions, sender implementations and integration notes.",
+    "limitations": "Historical capture interpretation predates the firmware-derived codec. Separate rf folder.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-cli",
+    "title": "Interactive serial effect CLI",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/pull/47",
+    "kind": "pull request",
+    "language": "en",
+    "access_status": "linked-not-reviewed",
+    "key_findings": "Upstream interactive serial frontend contribution identified by the maintainer.",
+    "limitations": "Patch and reviews were outside the selected issue reading.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-1",
+    "title": "Imagine Dragons startup and Mega sender troubleshooting",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/1",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Board blinked after inactivity. A separate initial Arduino Mega failure progressed to working serial and Python control.",
+    "limitations": "Device state and exact fix are user-reported.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-2",
+    "title": "Color hold and an ESP8266 failure report",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/2",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Older 60-second behavior; continuous basic-color refresh; range-related strobing and unresolved ESP8266 report.",
+    "limitations": "Other IR revisions can behave differently.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-5",
+    "title": "Vixen/DMX integration and RGB confusion",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/5",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Arduino used nearest catalog colors for serial Vixen cues; ESP32 adaptation needed different IR library handling.",
+    "limitations": "Uses pre-codec lookup approach.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-6",
+    "title": "Compile, send and serial setup troubleshooting",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/6",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Incorrect pasted source or pin setting and later serial Python setup issues, followed by a working report.",
+    "limitations": "A user thread, with device and setup specifics.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-8",
+    "title": "Color mixing, color sensor and targeted brute force",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/8",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Early RGB/CMY questions, expanded search, repeated-send sensor script success and single-shot blank logs.",
+    "limitations": "Experiments and color estimates from contributors.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-10",
+    "title": "Android IR and conversion to irplus",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/10",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Initial converter mismatch. Converted irplus code worked on a tested Coldplay band.",
+    "limitations": "This requires a compatible physical IR blaster.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-11",
+    "title": "Imagine Dragons raw signal recordings",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/11",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "IR receiver + Pico and Scoppy captures contributed to upstream.",
+    "limitations": "External capture collection, not all samples decoded.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-13",
+    "title": "Android irplus remote and Pronto reports",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/13",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Additional irplus test devices and conversions. Philips Pronto demonstration link.",
+    "limitations": "Cloud-hosted attachment contents and video playback outside review.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-15",
+    "title": "Raw timing conversion",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/15",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Shows how an emitter output was read back and used with sendRaw, then links a direct conversion function.",
+    "limitations": "No general protocol decoder by itself.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-16",
+    "title": "24C02 EEPROM extraction",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/16",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "24C02-like external EEPROM read via Arduino, then placed in a fork.",
+    "limitations": "Early hypotheses about common MCU and control families were speculative.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-37",
+    "title": "Post-show intermittent loop and working test",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/37",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Contributor-confirmed live test of some persistent effects.",
+    "limitations": "Applicability depends on model and settings.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-38",
+    "title": "Raspberry Pi PWM sender",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/38",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "BCM2835 project first reported no response, later reported working.",
+    "limitations": "Exact failure cause reported only as user error.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-46",
+    "title": "Strobing despite keep-sending mode",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/46",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Repeated sending failed to sustain some colors for the poster.",
+    "limitations": "No broadly verified remedy in the thread.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-52",
+    "title": "Persistent Flipper effects",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/52",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Persistent pulse results on one unit, failed trials on a different unit.",
+    "limitations": "No general indefinite solid-color claim.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-56",
+    "title": "Diamond IR hardware photos",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/56",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Karol G Europe specimen identified as X4 Gen 3.1 Diamond with 4 RGB LEDs, IR receiver and AAA cells.",
+    "limitations": "Firsthand sample report.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-57",
+    "title": "Diamond V4.4A ESP32 standalone controller",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/57",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Contributor reports IR success and shares button/Wi-Fi captive-portal prototype.",
+    "limitations": "Prototype on a specific Diamond revision.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-58",
+    "title": "Legacy effect list decode and web generator",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/58",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Contributor reports identified, generic and error categories.",
+    "limitations": "Spreadsheet and HTML attachments not inspected.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "weid-65",
+    "title": "Uninitialized DTMF camera badge",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/65",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Unactivated sample offered for research after an event cancellation.",
+    "limitations": "No resulting experiment established by issue.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "dcfurs",
+    "title": "Making Friends (Out of Thin Air), PixMob background",
+    "url": "https://resmer.co.za/ch/posts/def-con-33/DCFurs-Slides.pdf",
+    "kind": "author slides",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Early capture, analysis and targeted search recounted by project authors.",
+    "limitations": "Most slides focus on Tamagotchis.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "flip",
+    "title": "Flipper PixMob IR remote files",
+    "url": "https://github.com/danielweidman/flipper-pixmob-ir-codes",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Raw preset remotes. Offline audit checked all 84 main entries.",
+    "limitations": "Raw captured/reconstructed data include checksum mismatches and stateful commands.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "flip-broadlink",
+    "title": "Broadlink conversion",
+    "url": "https://github.com/danielweidman/flipper-pixmob-ir-codes/issues/1",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Working raw-to-base64 conversion via irgen and bulk remotes reported.",
+    "limitations": "IR transport even on hardware also capable of sub-GHz.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "firmware",
+    "title": "PixMob IR firmware analysis",
+    "url": "https://github.com/jamesw343/PixMob_IR",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "NY8A054ES8 models, firmware-derived formats, usage examples and reference codec.",
+    "limitations": "Firmware versions vary and may have documentation label discrepancies.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "firmware-protocol",
+    "title": "Firmware-derived infrared packet structure",
+    "url": "https://github.com/jamesw343/PixMob_IR/blob/master/docs/ir_protocol.md",
+    "kind": "technical documentation",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "6/9-byte layouts, lookup mapping, checksums, commands and timed/grouped effects.",
+    "limitations": "Some flags, revision-specific support and special timing remain uncertain.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "firmware-operation",
+    "title": "Firmware-derived operation",
+    "url": "https://github.com/jamesw343/PixMob_IR/blob/master/docs/operation.md",
+    "kind": "technical documentation",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "RAM staging, active effects, startup storage, EEPROM persistence and LED drive model.",
+    "limitations": "Describes analyzed IR firmware.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "firmware-codec",
+    "title": "PixMob IR reference codec",
+    "url": "https://github.com/jamesw343/PixMob_IR/blob/master/pixmob_ir_protocol.py",
+    "kind": "source code",
+    "language": "code",
+    "access_status": "read",
+    "key_findings": "Executable mapping, checksum, serialization and decoder.",
+    "limitations": "Generic packets still possible after structural validation.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "firmware-dumper",
+    "title": "Nyquest EPROM reader",
+    "url": "https://github.com/jamesw343/PixMob_IR/tree/master/ny8_dumper",
+    "kind": "repository directory",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Reports firmware readout on several PALM/VIC models, in simple and Vpp modes.",
+    "limitations": "A read tool. No claim of OTP reprogramming or of compatibility with unknown Tourmaline U2.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "firmware-ghidra",
+    "title": "NY8A054E Ghidra processor module",
+    "url": "https://github.com/jamesw343/Ghidra_NY8A054E",
+    "kind": "repository",
+    "language": "code",
+    "access_status": "read",
+    "key_findings": "Processor module makes disassembly available for the identified Nyquest architecture.",
+    "limitations": "No physical acquisition of data by itself.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "firmware-legacy-decode",
+    "title": "Historical command set codec comparison",
+    "url": "https://github.com/jamesw343/PixMob_IR/issues/2",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Derivative classification of legacy commands and partially working web tool.",
+    "limitations": "Issue text reviewed. Attachments not checked.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "firmware-programming",
+    "title": "NY8A054ES8 programming question",
+    "url": "https://github.com/jamesw343/PixMob_IR/issues/3",
+    "kind": "issue thread",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Question about iterating beyond documented dump.",
+    "limitations": "No answer available in inspected thread.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "ny8-capture",
+    "title": "NY8 OTP Writer logic capture lead",
+    "url": "https://www.eevblog.com/forum/blog/eevblog-1144-padauk-programmer-reverse-engineering/msg4434847/#msg4434847",
+    "kind": "forum post",
+    "language": "en",
+    "access_status": "unavailable",
+    "key_findings": "Original capture lead credited by the dumper author.",
+    "limitations": "No validation of the capture artifact in this review.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "cra0-article",
+    "title": "PixMob LED Concert Bracelets, part one",
+    "url": "https://cra0.net/blog/posts/reverse-engineering-pixmob-led-concert-bracelets-p1/",
+    "kind": "author article",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "IR replay on the author's band, teardown, Bus Pirate and EEPROM/I²C experiments.",
+    "limitations": "The blog calls IR files .sub in passing. Use upstream .ir and .sub extensions according to transport.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "cra0-repo",
+    "title": "PixMob IR EEPROM data and experiments",
+    "url": "https://github.com/cra0/Pixmob-IR-Reversing",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Dumps, EEPROM templates and default/memory-mode findings.",
+    "limitations": "Tested IR revisions and MCU discovery do not identify the RF Tourmaline U2.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "patent",
+    "title": "US10863607B2 optical projection patent",
+    "url": "https://patents.google.com/patent/US10863607B2/en",
+    "kind": "patent",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "38 kHz carrier and 694.44 µs bit interval as an embodiment example, with discussion of constrained run lengths.",
+    "limitations": "Patent example corroborates timing plausibility without proving a particular firmware or RF frame.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "wash",
+    "title": "PixMob Wash infrared transmitter user guide in FCC filing",
+    "url": "https://fccid.io/2ADS4WASH/User-Manual/Users-Manual-4434103.pdf#page=3",
+    "kind": "filing exhibit mirror",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "User guide gives 940 nm optical output in its specification table.",
+    "limitations": "Filing concerns a transmitter, not this wristband.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "hackaday-2019-hardware",
+    "title": "Hackaday on NDP 2019 teardown",
+    "url": "https://hackaday.com/2019/11/26/pixmob-led-wristband-teardown-plus-ir-emitters-and-how-to-spot-them/",
+    "kind": "secondary article",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Contemporaneous coverage linking the original teardown.",
+    "limitations": "Use the original for technical details.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "hackaday-2019-firmware",
+    "title": "Hackaday on the ABOV toolchain",
+    "url": "https://hackaday.com/2019/10/15/hacking-pixmob-bands-and-finding-a-toolchain/",
+    "kind": "secondary article",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Contemporaneous coverage of jglim's ISP and custom firmware.",
+    "limitations": "The original article establishes chip, write issues and scope.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "hackaday-2022",
+    "title": "Hackaday on infrared replay groundwork",
+    "url": "https://hackaday.com/2022/08/06/pixmob-wristband-protocol-reverse-engineering-groundwork/",
+    "kind": "secondary article and primary comments",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Original project recap and a self-identified PixMob engineer's grouping explanation.",
+    "limitations": "Commenter's affiliation independently unverified.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "hackster-rf",
+    "title": "Reusing PIXMOB Waveband Without Flipper Zero",
+    "url": "https://www.hackster.io/abouhatab/reusing-pixmob-waveband-without-flipper-zero-040f3a",
+    "kind": "author project",
+    "language": "en",
+    "access_status": "blocked-403",
+    "key_findings": "Author's RF Waveband controller indexed in search.",
+    "limitations": "The Hackster page denied access. An author-owned GitHub mirror is available.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "hackster-rf-mirror",
+    "title": "Author GitHub RF Waveband guide",
+    "url": "https://github.com/MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "linked-not-reviewed",
+    "key_findings": "GitHub fallback for the Hackster project.",
+    "limitations": "RF follow-up reviewed outside this branch.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "web-serial",
+    "title": "IvanR3D LED Lights Wristband Effects",
+    "url": "https://ivanr3d.com/tools/led-wristband/",
+    "kind": "app and documentation",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Web Serial frontend for the Weidman Arduino sender.",
+    "limitations": "Browser/USB hardware not exercised.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "web-audio",
+    "title": "HFO4 PixMob Web Controller",
+    "url": "https://github.com/HFO4/pixmob-web-controller",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Browser emits audio for external audio-driven infrared adapters.",
+    "limitations": "Test target board unspecified.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "pixxy",
+    "title": "Pixxy physical IR transmitter",
+    "url": "https://github.com/wouterdedroog/pixxy",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "KiCad RP2040 and Pico variants, physical RGB controls, repeat and serial, X2-specific modes.",
+    "limitations": "Consult source branch for MicroPython. Effect support depends on band firmware.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "pixxy-web",
+    "title": "Pixxy companion WebSerial tool",
+    "url": "https://wissenhinterdenkulissen.de/armband/",
+    "kind": "app",
+    "language": "de",
+    "access_status": "partially-read",
+    "key_findings": "German site linked as a Pixxy serial control frontend.",
+    "limitations": "Indexed page appeared as podcast shell; interface not exercised.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "arduino-port",
+    "title": "Standalone C++ IR command generator",
+    "url": "https://github.com/cja1/PixMob-Arduino-IR-Transmitter",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Ports firmware-derived command encoding and transmission onto Arduino.",
+    "limitations": "Independent hardware coverage unspecified in inspected excerpt.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "esp-pocket",
+    "title": "Handheld M5StickC/ESP32 IR control",
+    "url": "https://github.com/PlastiBots/PixmobLEDWristBandControl",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Pocket implementation with GPIO IR, existing effect definitions and UI.",
+    "limitations": "Some code and tail combinations fail per author.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "console",
+    "title": "PIXMOD desktop console",
+    "url": "https://github.com/sean1983/PIXMOD-Console",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Uses a compatible Arduino or ESP-family device to generate and send IR sequences.",
+    "limitations": "Hardware applicability limited to IR targets.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "pi-py-ir",
+    "title": "Raspberry Pi GPIO IR transmitter",
+    "url": "https://github.com/sean1983/Pi_Py_Ir",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Python module, demos and CLI using Pi GPIO.",
+    "limitations": "No physical retest.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "ha-broadlink",
+    "title": "Home Assistant Broadlink IR scripts",
+    "url": "https://github.com/RikyUnreal/pixmob-homeassistant-broadlink",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Confirmed X2 Gen 3 test plus detailed checksum and color-name pitfalls.",
+    "limitations": "Four identified mismatches were a static finding in the original report.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "coldplay-broadlink",
+    "title": "Broadlink Coldplay show scheduler",
+    "url": "https://github.com/jackdevonshire/PixMob-Coldplay",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Python song timeline and reported Broadlink RM4 Pro operation.",
+    "limitations": "Author reports variable latency, broad compatibility claim lacks PCB matrix.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "mqtt",
+    "title": "Tasmota MQTT IR bridge",
+    "url": "https://github.com/denizkoekden/pixmob2mqtt",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Raw .ir to MQTT IRSend with cue scheduling. X4 Gen 3.1 and S06 tested by author.",
+    "limitations": "Uses legacy raw code catalog.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "dtmf-irplus",
+    "title": "Bad Bunny DTMF IRPlus badge project",
+    "url": "https://github.com/LiminalEcho/pixmob-camarita-bad-bunny",
+    "kind": "repository",
+    "language": "en/es",
+    "access_status": "read",
+    "key_findings": "Badge and Xiaomi 14T Pro test reported.",
+    "limitations": "Different camera badge or uninitialized sample may react differently.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "dtmf-esphome",
+    "title": "Bad Bunny DTMF ESPHome and Apple Home",
+    "url": "https://github.com/xv0rtex/bb-pixmob-home",
+    "kind": "repository",
+    "language": "es",
+    "access_status": "read",
+    "key_findings": "ESP32, KY-005, ESPHome and HA HomeKit Bridge, with repeated IR cues.",
+    "limitations": "Color command map described as provisional.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "android-native",
+    "title": "Kotlin Android hardware IR controller",
+    "url": "https://github.com/flaaaashly/pixmob-android-controller",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Uses built-in ConsumerIrManager to transmit raw pulses.",
+    "limitations": "No model matrix or test outcome established by inspected README.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "esp-8266-audio",
+    "title": "PixMob Music Rhythm",
+    "url": "https://github.com/drneox/pixmob-music-rhythm",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "ESP8266 and KY-038 audio-triggered IR project with author video.",
+    "limitations": "Legacy raw preset database.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "arduino-audio",
+    "title": "Arduino sound-controlled variations",
+    "url": "https://github.com/s-v-x/pixmob_wristband_music",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Threshold selection and random-trigger variants based on earlier sound project.",
+    "limitations": "Legacy raw preset database.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "esp32-audio",
+    "title": "ESP32 PixMob IR AudioSync",
+    "url": "https://github.com/jdeeduk/ESP32-Pixmob-IR-Audiosync",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Sound and Bluetooth Classic inputs with infrared output.",
+    "limitations": "Bluetooth is to the controller, not from it to a BLE bracelet.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "instructables-audio",
+    "title": "Sync PixMob Wristband With Music",
+    "url": "https://www.instructables.com/Sync-PixMob-Wristband-With-Music/",
+    "kind": "author project",
+    "language": "en",
+    "access_status": "unreadable-original",
+    "key_findings": "Direct Instructables page serves no readable extracted text.",
+    "limitations": "Readable PDF mirror follows.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "instructables-mirror",
+    "title": "Sync PixMob Wristband With Music PDF",
+    "url": "https://device.report/m/3d88ec9379f7e70b6aa89ecaf7dbfaa733680960b7757ecca13ec21a6a798e05.pdf",
+    "kind": "author project mirror",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Detailed raw IR timing and an audio-synced Arduino example.",
+    "limitations": "Retrieved via Device.report mirror.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "midi",
+    "title": "PixMob MIDI controller",
+    "url": "https://github.com/xfapeh/PixMob-MIDI",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "MIDI keyboard, Nano/Uno-style sender and an Aurora v1.7 in demo.",
+    "limitations": "Compatible IR hardware required.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "wled",
+    "title": "WLED PixMob receiver usermod",
+    "url": "https://github.com/SquallLHeart/PixMob_Receiver",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Receives IR modeled after NOVA, decodes command and controls WLED LEDs.",
+    "limitations": "Prototype reverse direction. No verified venue validation.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "esphome-rf",
+    "title": "ESPHome PixMob Cement RF integration",
+    "url": "https://github.com/bharvey88/esphome-pixmob",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "RF Home Assistant light based on timed refresh.",
+    "limitations": "Specific Cement RF design and band support.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "rf-sx1276",
+    "title": "ESP32 plus SX1276 Cement RF controller",
+    "url": "https://github.com/gijsn/esp32_pixmob_tx",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "RF Cement transmitter port from CC1101 to SX1276.",
+    "limitations": "Author reports EU board; Americas claim is not confirmation on Tourmaline.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "ble",
+    "title": "PIXMOB BLE Reverse Engineering Results",
+    "url": "https://github.com/MustBeArt/PIXMOB-reversing",
+    "kind": "repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": "Firmware and bench tests describe advertisement formats, RGB, modes, probability and groups.",
+    "limitations": "Specific BLE wristbands. Some flags remain unknown.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "tv-remote",
+    "title": "TV remote anecdote linked by original IR project",
+    "url": "https://www.youtube.com/watch?v=N1cR-x_0YAw",
+    "kind": "video",
+    "language": "en",
+    "access_status": "unreadable",
+    "key_findings": "Original project describes limited color changes from an unspecified remote.",
+    "limitations": "Playback unavailable in this review and no independent reproduction established.",
+    "registry_file": "agents/ir_sources.json"
+  },
+  {
+    "id": "RF-T59",
+    "title": "Americas Tourmaline V0.5.0 photos and label",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/59",
+    "kind": "field issue",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "-009A-AA-1-2 Shakira band photographed."
+    ],
+    "limitations": [
+      "Different suffix from target. Opening post asks for help."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-T59E",
+    "title": "poolster’s EU current profile, receiver and flash test",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/59#issuecomment-4537780849",
+    "kind": "bench report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Pin-5 square wave at 868.4 MHz, current profile, RFM95 FIFO bytes and flash."
+    ],
+    "limitations": [
+      "Author gives no full EU label or calibrated passband. US crystal transcription disputed."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-T2",
+    "title": "Spain Tourmaline V0.5.2 tests and experiment matrix",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/issues/2",
+    "kind": "bench report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Negative Wave2 result, positive red with pause, all 20 quick files tested."
+    ],
+    "limitations": [
+      "One European band, no venue capture, no US hardware, one-press colors incompletely tested."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-TGEN",
+    "title": "Tourmaline issue attachment, generator",
+    "url": "https://github.com/user-attachments/files/34555763/tourmaline.py",
+    "kind": "source attachment",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Wave2 encoder reused, 510 µs, black wake, repeated color and explicit low interval."
+    ],
+    "limitations": [
+      "Docstring model conflicts with personal hardware identification in issue."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-TZIP",
+    "title": "Tourmaline issue attachment, generated 868.410 MHz files",
+    "url": "https://github.com/user-attachments/files/34555758/tourmaline_868.zip",
+    "kind": "waveform artifact",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "41 generated Flipper files, 520 wake frames or 20 action frames."
+    ],
+    "limitations": [
+      "No raw event recordings and no US receiver proof."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-TTEST",
+    "title": "Tourmaline issue attachment, test vectors",
+    "url": "https://github.com/user-attachments/files/34555765/test_tourmaline.py",
+    "kind": "test attachment",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Tests bit alignment and generated files programmatically."
+    ],
+    "limitations": [
+      "Software-only."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-WNOTE",
+    "title": "European Wave2 release protocol",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/blob/74abc500488eed85fc02632726f4482cbba9be2a/PROTOCOL.md",
+    "kind": "protocol documentation",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "90 bits, reversed CRC, persistent mode and 336-frame wake."
+    ],
+    "limitations": [
+      "Wave2 timings differ from Tourmaline issue tests."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-WGEN",
+    "title": "Wave2 generator and symbol table",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/blob/74abc500488eed85fc02632726f4482cbba9be2a/generator/generate.py",
+    "kind": "source code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "On-air byte orientation, encoder, decoder, presets."
+    ],
+    "limitations": [
+      "Performs no RF measurement."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-WTEST",
+    "title": "Wave2 README hardware qualification",
+    "url": "https://github.com/weeknds/pixmob-wave2-flipper-zero/blob/74abc500488eed85fc02632726f4482cbba9be2a/README.md",
+    "kind": "implementation report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Specifies tested group-0 persistent red and European-only targeting."
+    ],
+    "limitations": [
+      "Preset availability exceeds explicitly confirmed red."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-CMAIN",
+    "title": "Cement V1.1 physical identification",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/README.md",
+    "kind": "teardown and repository",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Two LEDs and separate EEPROM on European Cement V1.1."
+    ],
+    "limitations": [
+      "Different PCB from Tourmaline."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-CRF",
+    "title": "Cement receiver photographs",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/RF",
+    "kind": "hardware wiki",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "CMT2210LH marking on some parts, crystal multiplier estimate, switched supply."
+    ],
+    "limitations": [
+      "No US characterization in this source."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-CCODE",
+    "title": "Cement 6b/8b line code",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/6b8b-line-code",
+    "kind": "protocol wiki",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Both byte orientations and symbol constraints."
+    ],
+    "limitations": [
+      "Packing conventions must be specified."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-CFR",
+    "title": "Cement frame diagram",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/transmission",
+    "kind": "protocol wiki",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "18-bit prefix, 8+8+48+8 encoded bits."
+    ],
+    "limitations": [
+      "Applies to investigated family."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-CCRC",
+    "title": "CRC derivation and algorithm",
+    "url": "https://github.com/sueppchen/PixMob_waveband/issues/4#issuecomment-2096480721",
+    "kind": "derivation and code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Reversed/forward parameters and recurrence over encoded bytes."
+    ],
+    "limitations": [
+      "Earlier thread posts include discarded hypotheses."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-C9",
+    "title": "Tourmaline orientation correction",
+    "url": "https://github.com/sueppchen/PixMob_waveband/issues/9",
+    "kind": "implementation report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Known waveforms worked while generated CRC initially failed. Author gives working byte conventions."
+    ],
+    "limitations": [
+      "Same contributor as #59, so these reports are correlated."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-CSRC",
+    "title": "Cement library implementation",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/Pixmob_cement/pixmob_cement.cpp",
+    "kind": "source code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "LSB-first code, group mask, mode wrappers, memory controls."
+    ],
+    "limitations": [
+      "Source behavior is distinct from hardware proof."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-CMODE",
+    "title": "Cement mode and timing observations",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/mode",
+    "kind": "protocol wiki",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Modes, envelope fields, dual-flash and partial memory map."
+    ],
+    "limitations": [
+      "Some bits explicitly unknown. Timings are generation-specific."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-CMEM",
+    "title": "Cement EEPROM observations",
+    "url": "https://github.com/sueppchen/PixMob_waveband/wiki/EEprom",
+    "kind": "hardware wiki",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Group registers and sixteen color slots documented."
+    ],
+    "limitations": [
+      "Physical memory architecture differs from target."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-CVALID",
+    "title": "Cement colorBrute input format and experiment method",
+    "url": "https://github.com/sueppchen/PixMob_waveband/blob/82f370d6db40da070f9b525e7914d0498a3fd638/colorBrute/readme.md",
+    "kind": "dataset methodology",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Binary validity labels, constrained mode, group and envelope."
+    ],
+    "limitations": [
+      "Invalid may mean missing data or dark photometric result."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-CDATA",
+    "title": "Cement response-labelled data",
+    "url": "https://github.com/sueppchen/PixMob_waveband/tree/82f370d6db40da070f9b525e7914d0498a3fd638/colorBrute",
+    "kind": "experimental data",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Two 32,768-row lists available for CRC cross-check."
+    ],
+    "limitations": [
+      "These are CEMENT experiments, concentrated at fixed fields."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-DRAW",
+    "title": "Original venue data and replay notes",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/tree/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures",
+    "kind": "capture archive",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Three venues/game folders with Flipper RAW timing files."
+    ],
+    "limitations": [
+      "Baseband timing files with tuning metadata, not calibrated RF spectra."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-DCAV",
+    "title": "Original Cleveland April playoff replay outcomes",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/raw_wild_rf_captures/cavs_2023_playoffs_game_1_915Mhz/README.md",
+    "kind": "bench report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Mixed replay results and amod duplicate trim explanation."
+    ],
+    "limitations": [
+      "Some file headers describe unsuccessful 315/433.92 settings."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-DED",
+    "title": "Edited 915 MHz single-frame library",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/tree/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz",
+    "kind": "edited captures",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "16 root single-frame files and a separate repeats subfolder."
+    ],
+    "limitations": [
+      "Manual isolation, quantization and trailing lows complicate inversion."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-DGOLD",
+    "title": "Edited American gold fade waveform",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/edited_rf_captures/915Mhz/gold_fade_in.sub",
+    "kind": "edited capture",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Same encoded payload as the EU Tourmaline RFM95 example."
+    ],
+    "limitations": [
+      "Tuning label and bytes do not establish our unit’s reception."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-DRF",
+    "title": "Early US captures, European carrier comparison",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/blob/b372420e1e1ff818a8d25ba50f0c71e97e62f138/rf/README.md",
+    "kind": "field and bench reports",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "UK/EU donor band reported effective at 868.0 MHz at 10 m, close-range responses over wider frequencies."
+    ],
+    "limitations": [
+      "Contrast with later Cement and Tourmaline boards."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-C7",
+    "title": "Cement weak-range reproduction and author’s frequency caveat",
+    "url": "https://github.com/sueppchen/PixMob_waveband/issues/7",
+    "kind": "troubleshooting log",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Replacement radio/level shifter gave spotty 10–20 cm. Author calls times-crystal an estimate."
+    ],
+    "limitations": [
+      "Cause not established."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-USA",
+    "title": "US Cement ESPHome frequency and continuous refresh",
+    "url": "https://github.com/bharvey88/esphome-pixmob/blob/f10f4d19ff2639eb4b1d13de38b4e5943bb51e74/docs/protocol.md",
+    "kind": "bench report and protocol documentation",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "915.33 MHz worked, 915.0 reported ineffective on one Cement V1.1 W2 Gen3."
+    ],
+    "limitations": [
+      "Cannot assign same center to Tourmaline."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-USB",
+    "title": "US Cement transmitter hardware and battery comparison",
+    "url": "https://smarthomesellout.com/blog/2026-09-01-reverse-engineering-a-pixmob-rf-wristband/",
+    "kind": "firsthand technical article",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Near/far module comparison, fresh batteries resolved color flicker."
+    ],
+    "limitations": [
+      "One house and target."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-AP",
+    "title": "Wave2 Gen 3 CEMENT V1.1r3 at 922.36 MHz",
+    "url": "https://github.com/sueppchen/PixMob_waveband/issues/10",
+    "kind": "bench report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "One owner reports 922.36 MHz at up to 3 m and offers offset-aware formula."
+    ],
+    "limitations": [
+      "One high-band frequency, one trial per distance, no SDR or center measurement."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-APLOG",
+    "title": "RF control and confounder log",
+    "url": "https://github.com/ximloke/pixmob-studio/blob/cbda0d6a214a8e1cf212e71cf3ff1d7c3eaf3425/docs/VERIFICATION.md",
+    "kind": "bench log",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "RF/IR controls, wiring fault, waking inconsistencies and distance tests."
+    ],
+    "limitations": [
+      "Conditions vary by run."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-GU",
+    "title": "Shakira 4-LED HackRF capture replay",
+    "url": "https://github.com/Guus245/pixmob-rf-controller/blob/5ad7716d36a2c146e75e52e2baba46694701257f/README.md",
+    "kind": "bench and implementation report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Working named capture replays and unsuccessful checksum reuse/I2C work."
+    ],
+    "limitations": [
+      "Proposed CRC-16 contradicted by saved pulses, no exact Tourmaline PCB ID."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-GRAW",
+    "title": "Shakira HackRF named waveform arrays",
+    "url": "https://github.com/Guus245/pixmob-rf-controller/blob/5ad7716d36a2c146e75e52e2baba46694701257f/pixmob_hackrf.py",
+    "kind": "source data",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Contains 17 named single-color arrays that decode with established CRC-12."
+    ],
+    "limitations": [
+      "Reused data are not independent venue recordings."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-GCODE",
+    "title": "Shakira project decoder map",
+    "url": "https://github.com/Guus245/pixmob-rf-controller/blob/5ad7716d36a2c146e75e52e2baba46694701257f/rf_codec.py",
+    "kind": "source code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Uses a differently permuted value table to interpret waveforms."
+    ],
+    "limitations": [
+      "Complicates comparison of fields and purported checksum."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-RFDS",
+    "title": "HopeRF CMT2210LH V0.7 crystalline specifications",
+    "url": "https://www.hoperf.com/uploads/CMT2210LH_Datasheet_EN-V0.7-250915_1757984208.pdf",
+    "kind": "manufacturer datasheet",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Table 5 lists 26.1522 MHz at nominal 915 MHz; default IF bandwidth 240 kHz at bands other than 433.92."
+    ],
+    "limitations": [
+      "Candidate part only."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-GIS",
+    "title": "ESP32 and HopeRF96 on EU Cement",
+    "url": "https://github.com/gijsn/esp32_pixmob_tx/blob/31ac70a262faffb17eff8ef7ddc288fd06017a8d/README.md",
+    "kind": "bench port",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Author reports 868 MHz CEMENT V1.1 using a non-CC1101 radio."
+    ],
+    "limitations": [
+      "915 suggestion lacks a corresponding test."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-MAJ",
+    "title": "Original 915 MHz OOK radio port",
+    "url": "https://github.com/MajedAbouhatab/Reusing-PIXMOB-Waveband-Without-Flipper-Zero/blob/695644e3f0d7762f0994c52ff48990f5f22d4829/main.cpp",
+    "kind": "source code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "RadioLib sets 915.0 MHz and OOK explicitly."
+    ],
+    "limitations": [
+      "Source setpoint is not a sensitivity sweep."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-MAJ2",
+    "title": "Cement WeMos D1 mini port",
+    "url": "https://github.com/MajedAbouhatab/Controlling-PIXMOB-Waveband-with-WeMos-D1-Mini-and-CC1101/blob/6d4475d3eacfb2bf72dca02d0962445a4d8c251c/main.cpp",
+    "kind": "source code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "915 MHz option and an application for Cement commands."
+    ],
+    "limitations": [
+      "No proof for Tourmaline."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-MAJR",
+    "title": "Author’s report of successful waveform reuse",
+    "url": "https://github.com/danielweidman/pixmob-ir-reverse-engineering/issues/43#issuecomment-1769797180",
+    "kind": "firsthand report",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "LoRa-capable board controlled a PixMob using OOK signals."
+    ],
+    "limitations": [
+      "No model match or field-strength measurement."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-FRC",
+    "title": "French CEMENT V1.1r3 bench, 868 and 915 comparison",
+    "url": "https://github.com/My5t3r10us/rf-light-pixmob-waveband/blob/0932d73de89eb26fb8d1b6aa05417edd2b2605dc/docs/02-protocole-pixmob.md",
+    "kind": "bench report",
+    "language": "fr",
+    "access_status": "read",
+    "key_findings": [
+      "Only 868 MHz passed alternating-frequency trial. Repeats mattered for this author's replay setup."
+    ],
+    "limitations": [
+      "Claim of unknown CRC superseded by older independent work."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-FRL",
+    "title": "PixMob Live French Wave2 controller",
+    "url": "https://github.com/Atomik31/Pixmob-live/blob/9e48775374ea0221d7699ff9fa059cd6a1a2b9ca/README.md",
+    "kind": "implementation report",
+    "language": "fr",
+    "access_status": "read",
+    "key_findings": [
+      "868.41 MHz ESP32 and Flipper bridge with Wi-Fi UI."
+    ],
+    "limitations": [
+      "No comparable per-unit trial matrix."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-SKY",
+    "title": "XIAO C6 Cement controller",
+    "url": "https://github.com/SkyThes/PixMob-bracelet-ESP32-C6-Controller/blob/dc025d9f03fb485edf8f31fb53bcc4fd96ec5795/README.md",
+    "kind": "implementation port",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Derivative Cement port and matched 868 radio."
+    ],
+    "limitations": [
+      "Not independent protocol derivation."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  },
+  {
+    "id": "RF-LES",
+    "title": "AtomS3 IR-only experiment",
+    "url": "https://github.com/lescai/pixmob-playground/blob/9ca68900b7291c24b70e16abc04053bf5e890d48/main.py",
+    "kind": "source code",
+    "language": "en",
+    "access_status": "read",
+    "key_findings": [
+      "Reads like a general wristband repo but implements IR pulse output."
+    ],
+    "limitations": [
+      "Exclude from RF evidence."
+    ],
+    "registry_file": "agents/rf_sources.json"
+  }
+]

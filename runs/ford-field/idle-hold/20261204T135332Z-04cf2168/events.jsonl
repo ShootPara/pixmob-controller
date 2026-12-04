@@ -1,0 +1,3 @@
+{"utc": "2026-12-04T13:53:36.967485+00:00", "host_ns": 868385437000000, "event": "dispatch-red", "trial": null}
+{"utc": "2026-12-04T13:58:38.924856+00:00", "host_ns": 868687390000000, "event": "dispatch-blue", "trial": null}
+{"utc": "2026-12-04T13:58:40.841344+00:00", "host_ns": 868689296000000, "event": "dispatch-final-off", "trial": null}

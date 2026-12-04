@@ -1,0 +1,8 @@
+{
+  "status": "cli_complete",
+  "start_ns": 863415203000000,
+  "end_ns": 863417140000000,
+  "rf_independently_observed": null,
+  "sha256": "5d5051690cf7a8eed59f3a52db6c3a38883f3e95cf8a0b66788be8603ce9f1d6",
+  "cli_output": "subghz tx_from_file /ext/subghz/pixmob_bench/5d5051690cf7a8eed59f3a52db6c3a38883f3e95cf8a0b66788be8603ce9f1d6.sub 1 0\r\nLoad_keystore keeloq_mfcodes OK\r\nLoad_keystore keeloq_mfcodes_user Absent\r\nListening at /ext/subghz/pixmob_bench/5d5051690cf7a8eed59f3a52db6c3a38883f3e95cf8a0b66788be8603ce9f1d6.sub. Frequency=915200000, Protocol=RAW\r\n\r\nPress CTRL+C to stop\r\n\r\n....\r\n>: "
+}
